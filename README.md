@@ -1,4 +1,4 @@
-# LCP — Pre-season ceramics briefing tool
+# IAA_LCP — Pre-season ceramics briefing tool
 
 A tool built on the [Levantine Ceramics Project (LCP)](https://www.levantineceramics.org/) database that helps an excavation team prepare for a new digging season.
 
