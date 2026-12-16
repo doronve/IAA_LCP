@@ -1,0 +1,7355 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.45524048,
+     32.50454457
+    ]
+   },
+   "properties": {
+    "lcp_id": 1096,
+    "name": "Tel Amal",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age II, Iron Age IIA",
+    "url": "https://www.levantineceramics.org/sites/1096-tel-amal",
+    "lcp_updated_at": "2018-11-27T13:21:01.119Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.91503301,
+     32.61596812
+    ]
+   },
+   "properties": {
+    "lcp_id": 1097,
+    "name": "Tel Dor",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel coastal plain",
+    "periods_attested": "Late Bronze Age II, Late Bronze Age III, Iron Age IA, Iron Age, Iron Age I, Iron Age IB, Iron Age IIA, Iron Age II, Iron Age IIB, Iron Age IIC, Achaemenid Persian, Hellenistic, Early Hellenistic, Hellenistic I, Middle Hellenistic, Late Hellenistic, Roman, Early Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1097-tel-dor",
+    "lcp_updated_at": "2021-09-19T08:31:57.605Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.92577132,
+     32.53351007
+    ]
+   },
+   "properties": {
+    "lcp_id": 1098,
+    "name": "Tel Mevorakh",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel coastal plain",
+    "periods_attested": "Middle Bronze Age, Middle Bronze Age II",
+    "url": "https://www.levantineceramics.org/sites/1098-tel-mevorakh",
+    "lcp_updated_at": "2023-09-12T08:34:06.615Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.04518,
+     32.61936207
+    ]
+   },
+   "properties": {
+    "lcp_id": 1099,
+    "name": "'Ein Hagit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Iron Age I, Iron Age IB, Iron Age IIA",
+    "url": "https://www.levantineceramics.org/sites/1099-ein-hagit",
+    "lcp_updated_at": "2019-11-13T18:37:21.778Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.08029181,
+     32.56887009
+    ]
+   },
+   "properties": {
+    "lcp_id": 1100,
+    "name": "Khirbet Arisa",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1100-khirbet-arisa",
+    "lcp_updated_at": "2018-11-27T13:21:01.356Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.9573099,
+     32.73131503
+    ]
+   },
+   "properties": {
+    "lcp_id": 1101,
+    "name": "Megadim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Achaemenid Persian",
+    "url": "https://www.levantineceramics.org/sites/1101-megadim",
+    "lcp_updated_at": "2018-11-27T13:21:01.416Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.973,
+     32.801
+    ]
+   },
+   "properties": {
+    "lcp_id": 1102,
+    "name": "Mt. Carmel, St. Mary",
+    "secondary_name": "St. Mary",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1102-mt-carmel-st-mary",
+    "lcp_updated_at": "2026-11-05T02:47:48.124Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.04486866,
+     32.60951294
+    ]
+   },
+   "properties": {
+    "lcp_id": 1103,
+    "name": "Nahal Hagit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1103-nahal-hagit",
+    "lcp_updated_at": "2018-11-27T13:21:01.564Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.95062602,
+     32.55055761
+    ]
+   },
+   "properties": {
+    "lcp_id": 1104,
+    "name": "Ramat HaNadiv, Horvat 'Eleq",
+    "secondary_name": "Horvat 'Eleq",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Achaemenid Persian, Hellenistic, Late Hellenistic, Early Roman",
+    "url": "https://www.levantineceramics.org/sites/1104-ramat-hanadiv-horvat-eleq",
+    "lcp_updated_at": "2018-11-27T13:21:01.658Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.95498581,
+     32.82462833
+    ]
+   },
+   "properties": {
+    "lcp_id": 1105,
+    "name": "Shiqmona",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Late Bronze Age III, Iron Age I, Iron Age IIA, Iron Age IIB, Iron Age IIC, Achaemenid Persian, Early Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1105-shiqmona",
+    "lcp_updated_at": "2021-10-10T10:07:47.304Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.11103342,
+     32.64514833
+    ]
+   },
+   "properties": {
+    "lcp_id": 1106,
+    "name": "Tel Qiri",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Iron Age I, Iron Age IB, Iron Age IIC, Early Roman, Middle Roman, Late Roman",
+    "url": "https://www.levantineceramics.org/sites/1106-tel-qiri",
+    "lcp_updated_at": "2020-03-24T07:27:17.007Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.02576451,
+     32.80091898
+    ]
+   },
+   "properties": {
+    "lcp_id": 1107,
+    "name": "Tell Abu Hawam",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Late Bronze Age",
+    "url": "https://www.levantineceramics.org/sites/1107-tell-abu-hawam",
+    "lcp_updated_at": "2018-11-27T13:21:01.915Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.80581151,
+     32.1948481
+    ]
+   },
+   "properties": {
+    "lcp_id": 1109,
+    "name": "Apollonia, Arsuf",
+    "secondary_name": "Arsuf",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Achaemenid Persian, Roman, Late Roman, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1109-apollonia-arsuf",
+    "lcp_updated_at": "2019-04-02T22:31:12.014Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.8033796,
+     32.02523529
+    ]
+   },
+   "properties": {
+    "lcp_id": 1110,
+    "name": "Azor",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Early Bronze Age I, Iron Age, Iron Age IIB",
+    "url": "https://www.levantineceramics.org/sites/1110-azor",
+    "lcp_updated_at": "2018-11-27T13:21:02.192Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.91129192,
+     32.61035397
+    ]
+   },
+   "properties": {
+    "lcp_id": 1111,
+    "name": "Dor, Shipwreck 06-1",
+    "secondary_name": "Shipwreck 06-1",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel coastal plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1111-dor-shipwreck-06-1",
+    "lcp_updated_at": "2019-04-04T12:49:17.445Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.75175002,
+     32.05379085
+    ]
+   },
+   "properties": {
+    "lcp_id": 1112,
+    "name": "Jaffa",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Achaemenid Persian, Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/1112-jaffa",
+    "lcp_updated_at": "2025-02-13T17:28:15.632Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.79732287,
+     32.15858904
+    ]
+   },
+   "properties": {
+    "lcp_id": 1113,
+    "name": "Tel Michal",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Achaemenid Persian",
+    "url": "https://www.levantineceramics.org/sites/1113-tel-michal",
+    "lcp_updated_at": "2018-11-27T13:21:02.500Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.97209427,
+     32.42872162
+    ]
+   },
+   "properties": {
+    "lcp_id": 1114,
+    "name": "Tel Zeror",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Iron Age I",
+    "url": "https://www.levantineceramics.org/sites/1114-tel-zeror",
+    "lcp_updated_at": "2021-08-26T08:22:54.331Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.79485782,
+     32.10113891
+    ]
+   },
+   "properties": {
+    "lcp_id": 1115,
+    "name": "Tell Qasile",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Iron Age IA, Iron Age I, Iron Age IB, Iron Age IIA, Achaemenid Persian, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1115-tell-qasile",
+    "lcp_updated_at": "2022-04-28T14:15:45.108Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.16757191,
+     32.90920952
+    ]
+   },
+   "properties": {
+    "lcp_id": 1133,
+    "name": "Ahihud",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1133-ahihud",
+    "lcp_updated_at": "2021-01-04T13:38:00.810Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.24593716,
+     32.68254126
+    ]
+   },
+   "properties": {
+    "lcp_id": 1134,
+    "name": "Ain el-Hilu",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Iron Age I",
+    "url": "https://www.levantineceramics.org/sites/1134-ain-el-hilu",
+    "lcp_updated_at": "2018-11-27T13:21:04.130Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.33667215,
+     32.84981986
+    ]
+   },
+   "properties": {
+    "lcp_id": 1135,
+    "name": "Araba",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1135-araba",
+    "lcp_updated_at": "2018-11-27T13:21:04.187Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.15502062,
+     32.97124051
+    ]
+   },
+   "properties": {
+    "lcp_id": 1136,
+    "name": "Asherat",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1136-asherat",
+    "lcp_updated_at": "2018-11-27T13:21:04.262Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.21657172,
+     33.02185085
+    ]
+   },
+   "properties": {
+    "lcp_id": 1137,
+    "name": "Beit Znita",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1137-beit-znita",
+    "lcp_updated_at": "2018-11-27T13:21:04.332Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.37175409,
+     32.69024269
+    ]
+   },
+   "properties": {
+    "lcp_id": 1138,
+    "name": "Daburiya",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle Bronze Age, Iron Age, Iron Age I, Iron Age IIB, Achaemenid Persian, Hellenistic, Early Roman, Roman, Middle Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1138-daburiya",
+    "lcp_updated_at": "2021-01-07T13:58:14.627Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.42635642,
+     32.93852226
+    ]
+   },
+   "properties": {
+    "lcp_id": 1139,
+    "name": "Gal Ytro",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Bronze Age I, Early Bronze Age II, Intermediate Bronze Age (Early Bronze Age IV)",
+    "url": "https://www.levantineceramics.org/sites/1139-gal-ytro",
+    "lcp_updated_at": "2018-11-27T13:21:04.617Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.73749387,
+     32.90012909
+    ]
+   },
+   "properties": {
+    "lcp_id": 1140,
+    "name": "Gamla",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "Hellenistic, Late Hellenistic, Early Roman",
+    "url": "https://www.levantineceramics.org/sites/1140-gamla",
+    "lcp_updated_at": "2021-12-07T12:35:18.205Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.44506996,
+     33.02487012
+    ]
+   },
+   "properties": {
+    "lcp_id": 1141,
+    "name": "Tel Gush Halav",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle Hellenistic, Crusader-Frankish/Ayyubid/early Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1141-tel-gush-halav",
+    "lcp_updated_at": "2021-01-07T14:27:39.312Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.21585784,
+     32.92306904
+    ]
+   },
+   "properties": {
+    "lcp_id": 1142,
+    "name": "Hayonim Cave",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1142-hayonim-cave",
+    "lcp_updated_at": "2018-11-27T13:21:04.847Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1730588,
+     32.90365308
+    ]
+   },
+   "properties": {
+    "lcp_id": 1143,
+    "name": "Hilazon Tahtit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1143-hilazon-tahtit",
+    "lcp_updated_at": "2018-11-27T13:21:04.923Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.20708787,
+     32.8517666
+    ]
+   },
+   "properties": {
+    "lcp_id": 1144,
+    "name": "Tirat Tamra",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Achaemenid Persian",
+    "url": "https://www.levantineceramics.org/sites/1144-tirat-tamra",
+    "lcp_updated_at": "2022-04-04T15:08:17.265Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.20909657,
+     32.86728971
+    ]
+   },
+   "properties": {
+    "lcp_id": 1145,
+    "name": "Kabul",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1145-kabul",
+    "lcp_updated_at": "2021-01-05T15:37:42.713Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.29529203,
+     32.91172955
+    ]
+   },
+   "properties": {
+    "lcp_id": 1146,
+    "name": "Karmiel",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Iron Age I",
+    "url": "https://www.levantineceramics.org/sites/1146-karmiel",
+    "lcp_updated_at": "2018-11-27T13:21:05.095Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.33321248,
+     32.74984027
+    ]
+   },
+   "properties": {
+    "lcp_id": 1147,
+    "name": "Kfar Kanna, Karm er-Ras",
+    "secondary_name": "Karm er-Ras",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Iron Age II, Iron Age IIA, Iron Age IIB, Achaemenid Persian, Hellenistic, Late Hellenistic, Roman, Early Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/1147-kfar-kanna-karm-er-ras",
+    "lcp_updated_at": "2022-10-23T15:01:59.966Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.13795856,
+     32.9300568
+    ]
+   },
+   "properties": {
+    "lcp_id": 1148,
+    "name": "Kfar Maker",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1148-kfar-maker",
+    "lcp_updated_at": "2018-11-27T13:21:05.222Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.41051917,
+     32.99428899
+    ]
+   },
+   "properties": {
+    "lcp_id": 1149,
+    "name": "Khirbet Afayim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1149-khirbet-afayim",
+    "lcp_updated_at": "2018-11-27T13:21:05.281Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.45220368,
+     32.8029605
+    ]
+   },
+   "properties": {
+    "lcp_id": 1150,
+    "name": "Khirbet el-'Eika",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Hellenistic, Middle Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1150-khirbet-el-eika",
+    "lcp_updated_at": "2018-11-27T13:21:05.339Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.36718618,
+     32.97163418
+    ]
+   },
+   "properties": {
+    "lcp_id": 1151,
+    "name": "Khirbet Sadir",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1151-khirbet-sadir",
+    "lcp_updated_at": "2018-11-27T13:21:05.386Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.17595795,
+     33.06599315
+    ]
+   },
+   "properties": {
+    "lcp_id": 1152,
+    "name": "Khirbet Umm Tuma",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle Bronze Age II",
+    "url": "https://www.levantineceramics.org/sites/1152-khirbet-umm-tuma",
+    "lcp_updated_at": "2018-11-27T13:21:05.426Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.24527274,
+     32.87555194
+    ]
+   },
+   "properties": {
+    "lcp_id": 1153,
+    "name": "Mei'ar",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Achaemenid Persian, Middle Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1153-mei-ar",
+    "lcp_updated_at": "2018-11-27T13:21:05.550Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.46053601,
+     32.9377701
+    ]
+   },
+   "properties": {
+    "lcp_id": 1154,
+    "name": "Mizpe Yammim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Iron Age, Iron Age IIB, Iron Age IIC, Achaemenid Persian",
+    "url": "https://www.levantineceramics.org/sites/1154-mizpe-yammim",
+    "lcp_updated_at": "2018-11-27T13:21:05.584Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.15009029,
+     33.07043376
+    ]
+   },
+   "properties": {
+    "lcp_id": 1155,
+    "name": "Ovesh",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1155-ovesh",
+    "lcp_updated_at": "2018-11-27T13:21:05.627Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.22789568,
+     32.87883653
+    ]
+   },
+   "properties": {
+    "lcp_id": 1156,
+    "name": "Rosh Zayit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Iron Age IIA, Iron Age II",
+    "url": "https://www.levantineceramics.org/sites/1156-rosh-zayit",
+    "lcp_updated_at": "2018-11-27T13:21:05.678Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.27296941,
+     32.76768337
+    ]
+   },
+   "properties": {
+    "lcp_id": 1157,
+    "name": "Shikhin",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman, Early Roman, Middle Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1157-shikhin",
+    "lcp_updated_at": "2023-02-21T06:37:24.564Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.6297225,
+     32.68324097
+    ]
+   },
+   "properties": {
+    "lcp_id": 1158,
+    "name": "Tel Dover",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1158-tel-dover",
+    "lcp_updated_at": "2018-11-27T13:21:05.786Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.40545484,
+     32.75872939
+    ]
+   },
+   "properties": {
+    "lcp_id": 1160,
+    "name": "Tel Qishron",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age I, Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1160-tel-qishron",
+    "lcp_updated_at": "2018-11-27T13:21:05.892Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.46577096,
+     32.65275939
+    ]
+   },
+   "properties": {
+    "lcp_id": 1161,
+    "name": "Tel Rechesh",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1161-tel-rechesh",
+    "lcp_updated_at": "2018-11-27T13:21:05.946Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.54247316,
+     32.78494188
+    ]
+   },
+   "properties": {
+    "lcp_id": 1163,
+    "name": "Tiberias",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1163-tiberias",
+    "lcp_updated_at": "2021-10-06T17:01:05.205Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.12061197,
+     33.00635792
+    ]
+   },
+   "properties": {
+    "lcp_id": 1164,
+    "name": "Umm al-Faraj",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1164-umm-al-faraj",
+    "lcp_updated_at": "2019-04-03T17:36:01.475Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.48875179,
+     32.82687768
+    ]
+   },
+   "properties": {
+    "lcp_id": 1165,
+    "name": "Wadi Hammam",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1165-wadi-hammam",
+    "lcp_updated_at": "2018-11-27T13:21:06.198Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.22973271,
+     32.75544252
+    ]
+   },
+   "properties": {
+    "lcp_id": 1166,
+    "name": "Yiftahel",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Pottery Neolithic, Early Bronze Age I, Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age, Iron Age I",
+    "url": "https://www.levantineceramics.org/sites/1166-yiftahel",
+    "lcp_updated_at": "2018-11-27T13:21:06.258Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.27683164,
+     32.83166454
+    ]
+   },
+   "properties": {
+    "lcp_id": 1167,
+    "name": "Yodefat",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle Hellenistic, Early Roman",
+    "url": "https://www.levantineceramics.org/sites/1167-yodefat",
+    "lcp_updated_at": "2018-11-27T13:21:06.345Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.69382132,
+     33.24848186
+    ]
+   },
+   "properties": {
+    "lcp_id": 1169,
+    "name": "Banias/Paneas",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "Roman, Byzantine, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1169-banias-paneas",
+    "lcp_updated_at": "2021-01-04T13:39:08.132Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.66498313,
+     32.97880124
+    ]
+   },
+   "properties": {
+    "lcp_id": 1170,
+    "name": "Golan Survey",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1170-golan-survey",
+    "lcp_updated_at": "2018-11-27T13:21:06.667Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.64539563,
+     33.0895546
+    ]
+   },
+   "properties": {
+    "lcp_id": 1171,
+    "name": "Khirbet el-Dabsha",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "Middle Bronze Age II",
+    "url": "https://www.levantineceramics.org/sites/1171-khirbet-el-dabsha",
+    "lcp_updated_at": "2018-11-27T13:21:06.726Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.74173633,
+     33.23499138
+    ]
+   },
+   "properties": {
+    "lcp_id": 1172,
+    "name": "Khirbet el-Hawarit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "Middle Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1172-khirbet-el-hawarit",
+    "lcp_updated_at": "2018-11-27T13:21:06.790Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.32857128,
+     32.97481603
+    ]
+   },
+   "properties": {
+    "lcp_id": 1173,
+    "name": "Peqi'in",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "Chalcolithic",
+    "url": "https://www.levantineceramics.org/sites/1173-peqi-in",
+    "lcp_updated_at": "2018-11-27T13:21:06.818Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.5695812,
+     33.14582862
+    ]
+   },
+   "properties": {
+    "lcp_id": 1174,
+    "name": "Batiya",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1174-batiya",
+    "lcp_updated_at": "2018-11-27T13:21:06.868Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.62359685,
+     33.22142987
+    ]
+   },
+   "properties": {
+    "lcp_id": 1175,
+    "name": "Hagoshrim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Middle Bronze Age I, Late Hellenistic-Early Roman",
+    "url": "https://www.levantineceramics.org/sites/1175-hagoshrim",
+    "lcp_updated_at": "2018-11-27T13:21:06.928Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.56768581,
+     33.01711645
+    ]
+   },
+   "properties": {
+    "lcp_id": 1176,
+    "name": "Hazor",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age I, Middle Bronze Age, Late Bronze Age, Late Bronze Age II, Iron Age IIA, Iron Age IIB, Iron Age IIC, Achaemenid Persian",
+    "url": "https://www.levantineceramics.org/sites/1176-hazor",
+    "lcp_updated_at": "2021-09-30T05:16:53.099Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.60336694,
+     32.6867084
+    ]
+   },
+   "properties": {
+    "lcp_id": 1177,
+    "name": "Sha'ar Hagolan",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "Pottery Neolithic",
+    "url": "https://www.levantineceramics.org/sites/1177-sha-ar-hagolan",
+    "lcp_updated_at": "2022-09-08T13:43:48.412Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.636429,
+     33.174125
+    ]
+   },
+   "properties": {
+    "lcp_id": 1178,
+    "name": "Tel Anafa",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Achaemenid Persian, Early Hellenistic, Middle Hellenistic, Late Hellenistic, Late Hellenistic-Early Roman, Early Roman, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1178-tel-anafa",
+    "lcp_updated_at": "2026-05-20T15:46:00.943Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.65236364,
+     33.24869998
+    ]
+   },
+   "properties": {
+    "lcp_id": 1179,
+    "name": "Tel Dan",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Late Bronze Age I, Late Bronze Age II, Iron Age I, Iron Age IA, Iron Age IIB",
+    "url": "https://www.levantineceramics.org/sites/1179-tel-dan",
+    "lcp_updated_at": "2018-11-27T13:21:07.183Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.59427055,
+     33.174912
+    ]
+   },
+   "properties": {
+    "lcp_id": 1180,
+    "name": "Tel Na'ama",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Middle Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1180-tel-na-ama",
+    "lcp_updated_at": "2018-11-27T13:21:07.249Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.28833226,
+     32.6093831
+    ]
+   },
+   "properties": {
+    "lcp_id": 1181,
+    "name": "Afula",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Bronze Age I, Early Bronze Age, Early Bronze Age III, Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age, Late Bronze Age, Iron Age I, Iron Age II, Achaemenid Persian, Hellenistic, Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1181-afula",
+    "lcp_updated_at": "2021-01-07T01:31:42.971Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1863785,
+     32.575288
+    ]
+   },
+   "properties": {
+    "lcp_id": 1182,
+    "name": "Legio/Lejjun",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Roman, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1182-legio-lejjun",
+    "lcp_updated_at": "2026-10-23T18:00:42.765Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.183494,
+     32.584622
+    ]
+   },
+   "properties": {
+    "lcp_id": 1183,
+    "name": "Tell Megiddo",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Chalcolithic, Early Bronze Age, Early Bronze Age I, Early Bronze Age II, Early Bronze Age III, Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age, Middle Bronze Age I, Middle Bronze Age II, Middle Bronze Age III, Late Bronze Age, Late Bronze Age I, Late Bronze Age II, Late Bronze Age III, Iron Age I, Iron Age IA, Iron Age, Iron Age IB, Iron Age IIA, Iron Age II, Iron Age IIB, Iron Age IIC, Achaemenid Persian, Roman",
+    "url": "https://www.levantineceramics.org/sites/1183-tell-megiddo",
+    "lcp_updated_at": "2024-09-15T13:19:33.539Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.40256803,
+     32.63376343
+    ]
+   },
+   "properties": {
+    "lcp_id": 1184,
+    "name": "Tamra",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Iron Age I, Iron Age II, Achaemenid Persian, Hellenistic, Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Late Mamluk-Early Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1184-tamra",
+    "lcp_updated_at": "2021-01-07T16:03:56.966Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.10854037,
+     32.6847657
+    ]
+   },
+   "properties": {
+    "lcp_id": 1185,
+    "name": "Tel Qashish",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Chalcolithic, Early Bronze Age I, Early Bronze Age, Early Bronze Age II, Early Bronze Age III, Middle Bronze Age, Late Bronze Age, Late Bronze Age III, Iron Age, Iron Age I, Achaemenid Persian, Hellenistic, Late Hellenistic-Early Roman, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1185-tel-qashish",
+    "lcp_updated_at": "2026-10-26T16:21:19.823Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.10810737,
+     32.66395246
+    ]
+   },
+   "properties": {
+    "lcp_id": 1186,
+    "name": "Tel Yoqneam",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Iron Age I, Iron Age, Iron Age IIA, Iron Age IIB, Achaemenid Persian, Hellenistic, Early Roman, Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1186-tel-yoqneam",
+    "lcp_updated_at": "2021-01-13T01:49:55.351Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.63666981,
+     32.78294452
+    ]
+   },
+   "properties": {
+    "lcp_id": 1187,
+    "name": "Ein Gev",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "Iron Age II",
+    "url": "https://www.levantineceramics.org/sites/1187-ein-gev",
+    "lcp_updated_at": "2022-09-08T13:44:18.919Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.55975689,
+     32.70060602
+    ]
+   },
+   "properties": {
+    "lcp_id": 1192,
+    "name": "Tel Ali",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "Chalcolithic",
+    "url": "https://www.levantineceramics.org/sites/1192-tel-ali",
+    "lcp_updated_at": "2022-09-08T13:46:22.017Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.4999104,
+     32.37303575
+    ]
+   },
+   "properties": {
+    "lcp_id": 1193,
+    "name": "Tel Hama",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "Iron Age IIA",
+    "url": "https://www.levantineceramics.org/sites/1193-tel-hama",
+    "lcp_updated_at": "2022-09-08T13:46:41.516Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.49735499,
+     32.45659944
+    ]
+   },
+   "properties": {
+    "lcp_id": 1194,
+    "name": "Tel Rehov",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "Iron Age I, Iron Age IIA",
+    "url": "https://www.levantineceramics.org/sites/1194-tel-rehov",
+    "lcp_updated_at": "2022-09-08T13:43:33.636Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.55030957,
+     32.4062369
+    ]
+   },
+   "properties": {
+    "lcp_id": 1195,
+    "name": "Tel Tsaf",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "Chalcolithic",
+    "url": "https://www.levantineceramics.org/sites/1195-tel-tsaf",
+    "lcp_updated_at": "2022-09-08T13:47:21.814Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.21234744,
+     31.25887601
+    ]
+   },
+   "properties": {
+    "lcp_id": 1196,
+    "name": "Arad",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Iron Age IIA, Iron Age IIB, Iron Age IIC",
+    "url": "https://www.levantineceramics.org/sites/1196-arad",
+    "lcp_updated_at": "2018-11-27T13:21:08.138Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.84006488,
+     31.24450821
+    ]
+   },
+   "properties": {
+    "lcp_id": 1197,
+    "name": "Beer Sheva",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1197-beer-sheva",
+    "lcp_updated_at": "2018-11-27T13:21:08.192Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.24568298,
+     30.80855085
+    ]
+   },
+   "properties": {
+    "lcp_id": 1198,
+    "name": "Ein Hazeva",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Iron Age",
+    "url": "https://www.levantineceramics.org/sites/1198-ein-hazeva",
+    "lcp_updated_at": "2018-11-27T13:21:08.250Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.71051586,
+     30.87330722
+    ]
+   },
+   "properties": {
+    "lcp_id": 1199,
+    "name": "Har Boqer",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1199-har-boqer",
+    "lcp_updated_at": "2018-11-27T13:21:08.308Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.82280639,
+     30.71133555
+    ]
+   },
+   "properties": {
+    "lcp_id": 1200,
+    "name": "Har Sa'ad",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Iron Age IIA",
+    "url": "https://www.levantineceramics.org/sites/1200-har-sa-ad",
+    "lcp_updated_at": "2018-11-27T13:21:08.366Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.95699094,
+     30.92831174
+    ]
+   },
+   "properties": {
+    "lcp_id": 1201,
+    "name": "Hatira",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1201-hatira",
+    "lcp_updated_at": "2018-11-27T13:21:08.470Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.80095722,
+     30.88926461
+    ]
+   },
+   "properties": {
+    "lcp_id": 1202,
+    "name": "Horvat Haluqim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1202-horvat-haluqim",
+    "lcp_updated_at": "2018-11-27T13:21:08.546Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.02692098,
+     31.04868942
+    ]
+   },
+   "properties": {
+    "lcp_id": 1203,
+    "name": "Horvat Rahba",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1203-horvat-rahba",
+    "lcp_updated_at": "2018-11-27T13:21:08.592Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.93177349,
+     31.28675072
+    ]
+   },
+   "properties": {
+    "lcp_id": 1204,
+    "name": "Khirbet Hur",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Middle Bronze Age II, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1204-khirbet-hur",
+    "lcp_updated_at": "2018-11-27T13:21:08.652Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.35314213,
+     31.31634342
+    ]
+   },
+   "properties": {
+    "lcp_id": 1205,
+    "name": "Masada",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Early Roman, Herodian",
+    "url": "https://www.levantineceramics.org/sites/1205-masada",
+    "lcp_updated_at": "2018-11-27T13:21:08.745Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.77697036,
+     30.90095003
+    ]
+   },
+   "properties": {
+    "lcp_id": 1206,
+    "name": "Nahal Boqer",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1206-nahal-boqer",
+    "lcp_updated_at": "2018-11-27T13:21:08.865Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.69865613,
+     30.66309632
+    ]
+   },
+   "properties": {
+    "lcp_id": 1207,
+    "name": "Nahal Ela",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1207-nahal-ela",
+    "lcp_updated_at": "2018-11-27T13:21:08.930Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.66997613,
+     30.73019132
+    ]
+   },
+   "properties": {
+    "lcp_id": 1208,
+    "name": "Nahal La'ana",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1208-nahal-la-ana",
+    "lcp_updated_at": "2018-11-27T13:21:09.010Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.53196525,
+     30.708852
+    ]
+   },
+   "properties": {
+    "lcp_id": 1209,
+    "name": "Nahal Sirpad",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1209-nahal-sirpad",
+    "lcp_updated_at": "2018-11-27T13:21:09.090Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.68405296,
+     30.76415599
+    ]
+   },
+   "properties": {
+    "lcp_id": 1210,
+    "name": "Ramat Matred",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1210-ramat-matred",
+    "lcp_updated_at": "2018-11-27T13:21:09.142Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.98267131,
+     30.99671676
+    ]
+   },
+   "properties": {
+    "lcp_id": 1211,
+    "name": "Refed",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1211-refed",
+    "lcp_updated_at": "2018-11-27T13:21:09.193Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.02763119,
+     31.21400409
+    ]
+   },
+   "properties": {
+    "lcp_id": 1212,
+    "name": "Tel Malhata",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Iron Age IIC",
+    "url": "https://www.levantineceramics.org/sites/1212-tel-malhata",
+    "lcp_updated_at": "2018-11-27T13:21:09.267Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.96758691,
+     31.21441475
+    ]
+   },
+   "properties": {
+    "lcp_id": 1213,
+    "name": "Tel Masos",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1213-tel-masos",
+    "lcp_updated_at": "2018-11-27T13:21:09.334Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.68375209,
+     31.38388699
+    ]
+   },
+   "properties": {
+    "lcp_id": 1214,
+    "name": "Tel Sera",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Late Bronze Age II",
+    "url": "https://www.levantineceramics.org/sites/1214-tel-sera",
+    "lcp_updated_at": "2018-11-27T13:21:09.421Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.01918227,
+     31.35177352
+    ]
+   },
+   "properties": {
+    "lcp_id": 1215,
+    "name": "Yatir",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1215-yatir",
+    "lcp_updated_at": "2018-11-27T13:21:09.503Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.10196145,
+     33.05150648
+    ]
+   },
+   "properties": {
+    "lcp_id": 1216,
+    "name": "el-Buqbaq",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Middle Bronze Age II, Late Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1216-el-buqbaq",
+    "lcp_updated_at": "2020-08-04T14:39:13.843Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.10196145,
+     33.05150648
+    ]
+   },
+   "properties": {
+    "lcp_id": 1217,
+    "name": "Achziv",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Late Bronze Age, Iron Age, Roman",
+    "url": "https://www.levantineceramics.org/sites/1217-achziv",
+    "lcp_updated_at": "2018-11-27T13:21:09.739Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.06774953,
+     32.92105712
+    ]
+   },
+   "properties": {
+    "lcp_id": 1224,
+    "name": "'Akko/Acre",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Late Bronze Age, Achaemenid Persian, Hellenistic, Early Hellenistic, Roman, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1224-akko-acre",
+    "lcp_updated_at": "2020-03-25T18:19:46.066Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.17082498,
+     32.89718441
+    ]
+   },
+   "properties": {
+    "lcp_id": 1225,
+    "name": "Ard el Samra",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Pottery Neolithic",
+    "url": "https://www.levantineceramics.org/sites/1225-ard-el-samra",
+    "lcp_updated_at": "2018-11-27T13:21:10.238Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.17451626,
+     33.08827917
+    ]
+   },
+   "properties": {
+    "lcp_id": 1226,
+    "name": "Hanita",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Middle Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1226-hanita",
+    "lcp_updated_at": "2018-11-27T13:21:10.333Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.10695973,
+     33.08647402
+    ]
+   },
+   "properties": {
+    "lcp_id": 1227,
+    "name": "Horvat Masref",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1227-horvat-masref",
+    "lcp_updated_at": "2018-11-27T13:21:10.381Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.140732644,
+     33.0091379698
+    ]
+   },
+   "properties": {
+    "lcp_id": 1228,
+    "name": "Tel Kabri",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Middle Bronze Age I, Middle Bronze Age II, Iron Age IIC",
+    "url": "https://www.levantineceramics.org/sites/1228-tel-kabri",
+    "lcp_updated_at": "2021-09-23T10:35:25.964Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.10496946,
+     33.09244123
+    ]
+   },
+   "properties": {
+    "lcp_id": 1229,
+    "name": "Rosh Haniqra",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1229-rosh-haniqra",
+    "lcp_updated_at": "2018-11-27T13:21:10.563Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.07819626,
+     32.98142972
+    ]
+   },
+   "properties": {
+    "lcp_id": 1230,
+    "name": "Shavei Zion, Shipwreck",
+    "secondary_name": "Shipwreck",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1230-shavei-zion-shipwreck",
+    "lcp_updated_at": "2018-11-27T13:21:10.697Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.15029157,
+     32.87269347
+    ]
+   },
+   "properties": {
+    "lcp_id": 1231,
+    "name": "Tell Keisan",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Late Bronze Age III, Iron Age I, Iron Age IA, Iron Age IB, Iron Age IIA, Iron Age IIB, Achaemenid Persian, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1231-tell-keisan",
+    "lcp_updated_at": "2018-11-27T13:21:10.790Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.98254113,
+     31.69965063
+    ]
+   },
+   "properties": {
+    "lcp_id": 1232,
+    "name": "Beit Nattif",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Late Roman",
+    "url": "https://www.levantineceramics.org/sites/1232-beit-nattif",
+    "lcp_updated_at": "2018-11-27T13:21:10.884Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.93598787,
+     31.65632031
+    ]
+   },
+   "properties": {
+    "lcp_id": 1233,
+    "name": "Horvat Midras",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1233-horvat-midras",
+    "lcp_updated_at": "2018-11-27T13:21:10.968Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.83388085,
+     31.73040076
+    ]
+   },
+   "properties": {
+    "lcp_id": 1234,
+    "name": "Kfar Menahem",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1234-kfar-menahem",
+    "lcp_updated_at": "2018-11-27T13:21:11.016Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.95666437,
+     31.69602039
+    ]
+   },
+   "properties": {
+    "lcp_id": 1235,
+    "name": "Khirbet Qeiyafa",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Iron Age I, Iron Age IIA, Achaemenid Persian, Early Hellenistic, Hellenistic, Late Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1235-khirbet-qeiyafa",
+    "lcp_updated_at": "2018-11-27T13:21:11.114Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.89714083,
+     31.82385167
+    ]
+   },
+   "properties": {
+    "lcp_id": 1236,
+    "name": "Mishmar David",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Late Roman, Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/1236-mishmar-david",
+    "lcp_updated_at": "2023-07-27T11:16:10.901Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.97388078,
+     31.68198721
+    ]
+   },
+   "properties": {
+    "lcp_id": 1237,
+    "name": "Sochoh",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Iron Age, Iron Age IIA, Iron Age IIB",
+    "url": "https://www.levantineceramics.org/sites/1237-sochoh",
+    "lcp_updated_at": "2018-11-27T13:21:11.275Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.92733284,
+     31.48986499
+    ]
+   },
+   "properties": {
+    "lcp_id": 1238,
+    "name": "Tel 'Eton",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Iron Age I, Iron Age IIA, Iron Age IIB, Iron Age IIC, Achaemenid Persian, Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1238-tel-eton",
+    "lcp_updated_at": "2018-11-27T13:21:11.303Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.93598352,
+     31.70024956
+    ]
+   },
+   "properties": {
+    "lcp_id": 1239,
+    "name": "Tel Azekah",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Middle Bronze Age, Middle Bronze Age I, Middle Bronze Age II, Late Bronze Age, Late Bronze Age II, Late Bronze Age III, Iron Age IA, Achaemenid Persian, Early Hellenistic, Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1239-tel-azekah",
+    "lcp_updated_at": "2021-08-31T06:43:17.536Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.9112401,
+     31.78464666
+    ]
+   },
+   "properties": {
+    "lcp_id": 1240,
+    "name": "Tel Batash",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Middle Bronze Age II, Middle Bronze Age III, Late Bronze Age I, Late Bronze Age II",
+    "url": "https://www.levantineceramics.org/sites/1240-tel-batash",
+    "lcp_updated_at": "2018-11-27T13:21:11.422Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.91046579,
+     31.45561075
+    ]
+   },
+   "properties": {
+    "lcp_id": 1241,
+    "name": "Tel Beit Mirsim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1241-tel-beit-mirsim",
+    "lcp_updated_at": "2018-11-27T13:21:11.502Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.86784337,
+     31.63378318
+    ]
+   },
+   "properties": {
+    "lcp_id": 1242,
+    "name": "Tel Burna",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Late Bronze Age II, Late Bronze Age III, Iron Age IIB",
+    "url": "https://www.levantineceramics.org/sites/1242-tel-burna",
+    "lcp_updated_at": "2018-11-27T13:21:11.568Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.85026677,
+     31.778799
+    ]
+   },
+   "properties": {
+    "lcp_id": 1243,
+    "name": "Tel Miqne/Ekron",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Iron Age IA, Iron Age I, Iron Age II, Iron Age IIC",
+    "url": "https://www.levantineceramics.org/sites/1243-tel-miqne-ekron",
+    "lcp_updated_at": "2018-11-27T13:21:11.632Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.76313805,
+     31.5407482
+    ]
+   },
+   "properties": {
+    "lcp_id": 1244,
+    "name": "Tel Qeshet",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1244-tel-qeshet",
+    "lcp_updated_at": "2018-11-27T13:21:11.715Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.8571637,
+     31.69888445
+    ]
+   },
+   "properties": {
+    "lcp_id": 1245,
+    "name": "Tell es-Safi, Survey",
+    "secondary_name": "Survey",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1245-tell-es-safi-survey",
+    "lcp_updated_at": "2018-11-27T13:21:11.788Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.54547471,
+     31.66224884
+    ]
+   },
+   "properties": {
+    "lcp_id": 1247,
+    "name": "Ashkelon",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Southern Coastal Plain",
+    "periods_attested": "Middle Bronze Age II, Late Bronze Age, Late Bronze Age I, Late Bronze Age II, Late Bronze Age III, Iron Age I, Iron Age IA, Iron Age II, Iron Age IIC, Achaemenid Persian, Early Hellenistic, Hellenistic, Middle Hellenistic, Late Hellenistic, Early Roman, Middle Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1247-ashkelon",
+    "lcp_updated_at": "2025-12-18T11:46:13.963Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.5033129,
+     32.5043698
+    ]
+   },
+   "properties": {
+    "lcp_id": 1506,
+    "name": "Beth She'an, Scythopolis",
+    "secondary_name": "Scythopolis",
+    "alternate_names": "Beth Shan; Tell Beth She'an",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "Chalcolithic, Late Bronze Age, Late Bronze Age II, Late Bronze Age III, Iron Age I, Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Late Mamluk-Early Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1506-beth-she-an-scythopolis",
+    "lcp_updated_at": "2021-01-07T16:54:05.212Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.9224975,
+     31.8597211
+    ]
+   },
+   "properties": {
+    "lcp_id": 1509,
+    "name": "Gezer",
+    "secondary_name": "",
+    "alternate_names": "Tel Gezer",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Iron Age I, Iron Age IB, Iron Age IIA, Iron Age II, Iron Age IIB, Achaemenid Persian, Early Hellenistic, Hellenistic, Middle Hellenistic, Late Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1509-gezer",
+    "lcp_updated_at": "2023-05-23T09:51:26.511Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.4315,
+     32.954139
+    ]
+   },
+   "properties": {
+    "lcp_id": 1521,
+    "name": "Khirbet Samura",
+    "secondary_name": "",
+    "alternate_names": "Kh. Samura",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1521-khirbet-samura",
+    "lcp_updated_at": "2020-09-13T16:59:08.942Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.849191,
+     31.5655204
+    ]
+   },
+   "properties": {
+    "lcp_id": 1523,
+    "name": "Lachish",
+    "secondary_name": "",
+    "alternate_names": "Tel Lachish; Tel Lakhish",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Middle Bronze Age III, Late Bronze Age, Late Bronze Age II, Late Bronze Age III, Iron Age IA",
+    "url": "https://www.levantineceramics.org/sites/1523-lachish",
+    "lcp_updated_at": "2018-12-01T02:16:25.019Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.5304471,
+     33.11071425
+    ]
+   },
+   "properties": {
+    "lcp_id": 1525,
+    "name": "Qedesh/Kedesh",
+    "secondary_name": "",
+    "alternate_names": "Qedesh; Tel Kedesh; Tel Qedesh",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle Bronze Age, Middle Bronze Age I, Middle Bronze Age II, Iron Age, Iron Age IIA, Iron Age IIB, Iron Age IIC, Achaemenid Persian, Hellenistic, Early Hellenistic, Middle Hellenistic, Late Hellenistic, Middle Roman",
+    "url": "https://www.levantineceramics.org/sites/1525-qedesh-kedesh",
+    "lcp_updated_at": "2025-05-17T17:29:11.819Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.773981,
+     30.902069
+    ]
+   },
+   "properties": {
+    "lcp_id": 1528,
+    "name": "Horvat Ritma",
+    "secondary_name": "",
+    "alternate_names": "H. Ritma; Horvat Ritma",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Iron Age IIA",
+    "url": "https://www.levantineceramics.org/sites/1528-horvat-ritma",
+    "lcp_updated_at": "2019-04-04T18:45:25.072Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.5046743,
+     32.5079995
+    ]
+   },
+   "properties": {
+    "lcp_id": 1529,
+    "name": "Tel Istabbah",
+    "secondary_name": "",
+    "alternate_names": "Tell el-Iztab",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "Early Bronze Age I, Early Bronze Age II, Early Bronze Age III, Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age I, Achaemenid Persian, Hellenistic, Middle Hellenistic, Late Hellenistic, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1529-tel-istabbah",
+    "lcp_updated_at": "2021-01-11T21:17:34.251Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.589,
+     33.0536
+    ]
+   },
+   "properties": {
+    "lcp_id": 1531,
+    "name": "Yesud HaMa'ala",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1531-yesud-hama-ala",
+    "lcp_updated_at": "2020-08-01T04:52:14.388Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.40737268,
+     32.6886729
+    ]
+   },
+   "properties": {
+    "lcp_id": 1532,
+    "name": "Horbat Zelef",
+    "secondary_name": "",
+    "alternate_names": "H. Zelef; Horvat Zelef; Zuk-al Fuqeini",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Bronze Age, Early Bronze Age I, Early Bronze Age III, Middle Bronze Age, Hellenistic, Early Roman, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1532-horbat-zelef",
+    "lcp_updated_at": "2021-01-12T16:38:48.144Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.083444,
+     32.927652
+    ]
+   },
+   "properties": {
+    "lcp_id": 1534,
+    "name": "'Akko, Railway Station",
+    "secondary_name": "Railway Station",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Achaemenid Persian, Late Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1534-akko-railway-station",
+    "lcp_updated_at": "2020-03-25T20:09:59.302Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.059841,
+     32.623328
+    ]
+   },
+   "properties": {
+    "lcp_id": 1583,
+    "name": "Nahal Tut",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1583-nahal-tut",
+    "lcp_updated_at": "2019-04-02T20:33:25.735Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.498333,
+     32.965833
+    ]
+   },
+   "properties": {
+    "lcp_id": 1584,
+    "name": "Safed",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1584-safed",
+    "lcp_updated_at": "2021-01-06T16:21:31.207Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.917778,
+     32.609444
+    ]
+   },
+   "properties": {
+    "lcp_id": 1586,
+    "name": "Dor, Tantura E",
+    "secondary_name": "Tantura E",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel coastal plain",
+    "periods_attested": "Early Islamic - Umayyad/Abbasid/Fatimid, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1586-dor-tantura-e",
+    "lcp_updated_at": "2019-04-04T12:08:13.716Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.917778,
+     32.609444
+    ]
+   },
+   "properties": {
+    "lcp_id": 1587,
+    "name": "Dor, Tantura B",
+    "secondary_name": "Tantura B",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel coastal plain",
+    "periods_attested": "Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1587-dor-tantura-b",
+    "lcp_updated_at": "2019-04-04T12:48:36.338Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.536411,
+     32.880297
+    ]
+   },
+   "properties": {
+    "lcp_id": 1594,
+    "name": "Horvat Kur",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1594-horvat-kur",
+    "lcp_updated_at": "2019-05-06T12:12:31.360Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.539085388183594,
+     32.870025634765625
+    ]
+   },
+   "properties": {
+    "lcp_id": 1606,
+    "name": "Tel Kinrot, Tell el-‘Oreimeh",
+    "secondary_name": "Tell el-‘Oreimeh",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Iron Age IB",
+    "url": "https://www.levantineceramics.org/sites/1606-tel-kinrot-tell-el-oreimeh",
+    "lcp_updated_at": "2020-05-16T10:01:20.608Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.905886,
+     32.555278
+    ]
+   },
+   "properties": {
+    "lcp_id": 1609,
+    "name": "Ma'agan Mikhael B Shipwreck",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel coastal plain",
+    "periods_attested": "Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/1609-ma-agan-mikhael-b-shipwreck",
+    "lcp_updated_at": "2024-11-28T10:26:41.147Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.0,
+     32.0
+    ]
+   },
+   "properties": {
+    "lcp_id": 1610,
+    "name": "Caesarea Maritima",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Hellenistic, Late Hellenistic, Late Hellenistic-Early Roman, Roman, Early Roman, Middle Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1610-caesarea-maritima",
+    "lcp_updated_at": "2022-04-27T09:12:40.303Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.918383,
+     32.600603
+    ]
+   },
+   "properties": {
+    "lcp_id": 1611,
+    "name": "Dor South",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel coastal plain",
+    "periods_attested": "Chalcolithic, Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1611-dor-south",
+    "lcp_updated_at": "2019-06-04T11:06:17.939Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.259444,
+     33.025278
+    ]
+   },
+   "properties": {
+    "lcp_id": 1618,
+    "name": "Mi'ilya, Castrum Regis",
+    "secondary_name": "Castrum Regis",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Crusader-Frankish/Ayyubid/early Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1618-mi-ilya-castrum-regis",
+    "lcp_updated_at": "2020-12-08T00:39:30.308Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.6584878,
+     33.2116726
+    ]
+   },
+   "properties": {
+    "lcp_id": 1620,
+    "name": "Horvat Omrit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Early Roman, Roman, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1620-horvat-omrit",
+    "lcp_updated_at": "2019-06-17T13:23:08.571Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.866667,
+     31.933333
+    ]
+   },
+   "properties": {
+    "lcp_id": 1621,
+    "name": "Ramla",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Early Islamic - Umayyad/Abbasid/Fatimid, Late Mamluk-Early Ottoman, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1621-ramla",
+    "lcp_updated_at": "2021-08-26T07:19:57.065Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.86578,
+     31.38291
+    ]
+   },
+   "properties": {
+    "lcp_id": 1622,
+    "name": "Tel Halif/Lahav, Halif Terrace, Site 101",
+    "secondary_name": "Halif Terrace, Site 101",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1622-tel-halif-lahav-halif-terrace-site-101",
+    "lcp_updated_at": "2019-06-21T07:05:21.967Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.898241,
+     31.592963
+    ]
+   },
+   "properties": {
+    "lcp_id": 1624,
+    "name": "Maresha/Marisa",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Early Hellenistic, Middle Hellenistic, Late Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1624-maresha-marisa",
+    "lcp_updated_at": "2019-06-30T19:16:14.570Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.6597945,
+     32.7786705
+    ]
+   },
+   "properties": {
+    "lcp_id": 1625,
+    "name": "Hippos-Sussita",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1625-hippos-sussita",
+    "lcp_updated_at": "2025-02-13T17:02:17.822Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.161551,
+     33.083212
+    ]
+   },
+   "properties": {
+    "lcp_id": 1626,
+    "name": "Kokhim Cave",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1626-kokhim-cave",
+    "lcp_updated_at": "2025-06-21T05:20:12.859Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.917778,
+     32.609444
+    ]
+   },
+   "properties": {
+    "lcp_id": 1631,
+    "name": "Dor, Tanturah F shipwreck",
+    "secondary_name": "Tanturah F shipwreck",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel coastal plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1631-dor-tanturah-f-shipwreck",
+    "lcp_updated_at": "2019-11-06T11:38:26.521Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.969543,
+     32.063826
+    ]
+   },
+   "properties": {
+    "lcp_id": 1634,
+    "name": "Horvat Zikhrin",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Late Roman",
+    "url": "https://www.levantineceramics.org/sites/1634-horvat-zikhrin",
+    "lcp_updated_at": "2019-11-10T16:45:03.870Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.827278,
+     32.108988
+    ]
+   },
+   "properties": {
+    "lcp_id": 1638,
+    "name": "Khirbet al-Hadra",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1638-khirbet-al-hadra",
+    "lcp_updated_at": "2019-11-10T16:38:11.395Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.959892,
+     32.202973
+    ]
+   },
+   "properties": {
+    "lcp_id": 1640,
+    "name": "Khirbet Ibreica",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1640-khirbet-ibreica",
+    "lcp_updated_at": "2019-11-10T16:35:26.471Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.903575,
+     30.984756
+    ]
+   },
+   "properties": {
+    "lcp_id": 1642,
+    "name": "Mezad Yerouham",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1642-mezad-yerouham",
+    "lcp_updated_at": "2019-11-10T16:33:39.398Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.808703,
+     32.129367
+    ]
+   },
+   "properties": {
+    "lcp_id": 1645,
+    "name": "Tel Barukh",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1645-tel-barukh",
+    "lcp_updated_at": "2019-11-10T16:32:38.617Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.819941,
+     32.107712
+    ]
+   },
+   "properties": {
+    "lcp_id": 1647,
+    "name": "Tel Aviv, Hadar Yosef",
+    "secondary_name": "Hadar Yosef",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1647-tel-aviv-hadar-yosef",
+    "lcp_updated_at": "2019-11-10T16:39:30.359Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.978646,
+     31.705027
+    ]
+   },
+   "properties": {
+    "lcp_id": 1696,
+    "name": "RBS 248.1, Nahal Yarmuth",
+    "secondary_name": "Nahal Yarmuth",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV)",
+    "url": "https://www.levantineceramics.org/sites/1696-rbs-248-1-nahal-yarmuth",
+    "lcp_updated_at": "2020-02-05T10:43:40.581Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.02,
+     32.47944444
+    ]
+   },
+   "properties": {
+    "lcp_id": 1698,
+    "name": "Assawir",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Chalcolithic, Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1698-assawir",
+    "lcp_updated_at": "2020-02-17T10:35:03.811Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.55361111,
+     32.76369167
+    ]
+   },
+   "properties": {
+    "lcp_id": 1700,
+    "name": "Movil Maluah",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1700-movil-maluah",
+    "lcp_updated_at": "2020-02-18T16:24:23.662Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.55583333,
+     32.61285556
+    ]
+   },
+   "properties": {
+    "lcp_id": 1701,
+    "name": "Tel Yaqush",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1701-tel-yaqush",
+    "lcp_updated_at": "2022-09-08T13:43:14.620Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.50333333,
+     32.62585278
+    ]
+   },
+   "properties": {
+    "lcp_id": 1702,
+    "name": "H. Shahal Tahtit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1702-h-shahal-tahtit",
+    "lcp_updated_at": "2022-09-08T13:45:41.568Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.54166667,
+     32.61057222
+    ]
+   },
+   "properties": {
+    "lcp_id": 1703,
+    "name": "H. Mezarot",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1703-h-mezarot",
+    "lcp_updated_at": "2022-09-08T13:45:22.471Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.57305556,
+     32.58997222
+    ]
+   },
+   "properties": {
+    "lcp_id": 1704,
+    "name": "Tel Kitan",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1704-tel-kitan",
+    "lcp_updated_at": "2022-09-08T13:47:05.656Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.792586,
+     32.07245
+    ]
+   },
+   "properties": {
+    "lcp_id": 1705,
+    "name": "Tel Aviv, HaQiriya",
+    "secondary_name": "HaQiriya",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1705-tel-aviv-haqiriya",
+    "lcp_updated_at": "2020-02-24T11:38:59.357Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.106027,
+     32.799107
+    ]
+   },
+   "properties": {
+    "lcp_id": 1706,
+    "name": "Qiryat Ata",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Pottery Neolithic B, Early Bronze Age I, Early Bronze Age II",
+    "url": "https://www.levantineceramics.org/sites/1706-qiryat-ata",
+    "lcp_updated_at": "2020-02-24T12:30:34.089Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.575901,
+     32.711262
+    ]
+   },
+   "properties": {
+    "lcp_id": 1707,
+    "name": "Bet Yerah, Philoteria",
+    "secondary_name": "Philoteria",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "Early Bronze Age I, Early Bronze Age II, Early Bronze Age III, Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age I, Hellenistic, Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/1707-bet-yerah-philoteria",
+    "lcp_updated_at": "2026-12-02T20:32:29.459Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.812454,
+     31.599236
+    ]
+   },
+   "properties": {
+    "lcp_id": 1712,
+    "name": "Ptora",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1712-ptora",
+    "lcp_updated_at": "2020-02-24T15:31:01.234Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.768343,
+     31.623289
+    ]
+   },
+   "properties": {
+    "lcp_id": 1713,
+    "name": "Tel Erani",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Early Bronze Age I, Iron Age IB",
+    "url": "https://www.levantineceramics.org/sites/1713-tel-erani",
+    "lcp_updated_at": "2020-02-24T15:31:56.450Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.8066381,
+     32.19521
+    ]
+   },
+   "properties": {
+    "lcp_id": 1751,
+    "name": "Tel Aviv, Rishpon 4",
+    "secondary_name": "Rishpon 4",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/1751-tel-aviv-rishpon-4",
+    "lcp_updated_at": "2020-03-09T04:07:20.280Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0722,
+     32.9186
+    ]
+   },
+   "properties": {
+    "lcp_id": 1752,
+    "name": "'Akko, Harbor",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Hellenistic, Early Hellenistic, Middle Hellenistic, Late Hellenistic, Late Hellenistic-Early Roman, Early Roman",
+    "url": "https://www.levantineceramics.org/sites/1752-akko-harbor",
+    "lcp_updated_at": "2022-06-04T01:41:20.464Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.856728,
+     30.80503
+    ]
+   },
+   "properties": {
+    "lcp_id": 1755,
+    "name": "Ein Ziq",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1755-ein-ziq",
+    "lcp_updated_at": "2020-03-25T20:40:28.666Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0878,
+     32.9213
+    ]
+   },
+   "properties": {
+    "lcp_id": 1756,
+    "name": "Tel 'Akko",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1756-tel-akko",
+    "lcp_updated_at": "2020-03-27T06:42:37.447Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.836439,
+     31.270889
+    ]
+   },
+   "properties": {
+    "lcp_id": 1758,
+    "name": "Khirbet 'Amra",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/1758-khirbet-amra",
+    "lcp_updated_at": "2020-05-30T09:24:10.779Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.25589,
+     32.951883
+    ]
+   },
+   "properties": {
+    "lcp_id": 1786,
+    "name": "Ḥorvat Tefen, Qalat Tufaniyeh",
+    "secondary_name": "Qalat Tufaniyeh",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Late Hellenistic, Byzantine, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1786-orvat-tefen-qalat-tufaniyeh",
+    "lcp_updated_at": "2026-12-09T20:49:08.807Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.918441,
+     31.535647
+    ]
+   },
+   "properties": {
+    "lcp_id": 1789,
+    "name": "Amazia",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Early Hellenistic, Middle Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1789-amazia",
+    "lcp_updated_at": "2020-07-07T13:24:25.469Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.922814,
+     31.578155
+    ]
+   },
+   "properties": {
+    "lcp_id": 1790,
+    "name": "Horvat Amuda",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Early Hellenistic, Middle Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1790-horvat-amuda",
+    "lcp_updated_at": "2020-07-09T08:26:10.908Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.996111,
+     31.695556
+    ]
+   },
+   "properties": {
+    "lcp_id": 1791,
+    "name": "Khirbat Shumeila",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Iron Age IIC, Achaemenid Persian, Early Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1791-khirbat-shumeila",
+    "lcp_updated_at": "2020-07-15T04:08:53.000Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.58,
+     33.257
+    ]
+   },
+   "properties": {
+    "lcp_id": 1792,
+    "name": "Tel Abel Beth Maacah",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Achaemenid Persian, Early Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1792-tel-abel-beth-maacah",
+    "lcp_updated_at": "2020-07-18T14:04:48.904Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.81987,
+     31.590777
+    ]
+   },
+   "properties": {
+    "lcp_id": 1794,
+    "name": "Khirbet el-Rai (Arai)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Iron Age I, Early Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1794-khirbet-el-rai-arai",
+    "lcp_updated_at": "2020-07-24T06:46:23.311Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.145,
+     33.084
+    ]
+   },
+   "properties": {
+    "lcp_id": 1795,
+    "name": "Bat el Jebel",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Late Roman",
+    "url": "https://www.levantineceramics.org/sites/1795-bat-el-jebel",
+    "lcp_updated_at": "2020-08-04T13:36:55.673Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.234514,
+     32.660336
+    ]
+   },
+   "properties": {
+    "lcp_id": 1796,
+    "name": "Tel Shadud",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1796-tel-shadud",
+    "lcp_updated_at": "2021-01-12T15:45:38.241Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.54918,
+     32.513115
+    ]
+   },
+   "properties": {
+    "lcp_id": 1797,
+    "name": "Hamadiya, Khirbet esh-Soda",
+    "secondary_name": "Khirbet esh-Soda",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "Pottery Neolithic",
+    "url": "https://www.levantineceramics.org/sites/1797-hamadiya-khirbet-esh-soda",
+    "lcp_updated_at": "2020-08-13T10:35:30.905Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.639,
+     31.195
+    ]
+   },
+   "properties": {
+    "lcp_id": 1838,
+    "name": "Shiqmim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1838-shiqmim",
+    "lcp_updated_at": "2020-09-11T16:54:57.548Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.73,
+     31.54722
+    ]
+   },
+   "properties": {
+    "lcp_id": 1839,
+    "name": "Tell el-Hesi",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1839-tell-el-hesi",
+    "lcp_updated_at": "2020-09-08T02:36:00.855Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.327953,
+     32.557853
+    ]
+   },
+   "properties": {
+    "lcp_id": 1840,
+    "name": "Jezreel",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Iron Age, Achaemenid Persian, Hellenistic, Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/1840-jezreel",
+    "lcp_updated_at": "2020-09-08T13:25:41.674Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3,
+     32.8
+    ]
+   },
+   "properties": {
+    "lcp_id": 1841,
+    "name": "Tel el-Wawiyat",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1841-tel-el-wawiyat",
+    "lcp_updated_at": "2020-09-08T13:52:20.213Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.478889,
+     32.884722
+    ]
+   },
+   "properties": {
+    "lcp_id": 1842,
+    "name": "Huqoq",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1842-huqoq",
+    "lcp_updated_at": "2024-11-24T13:43:47.980Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2191,
+     32.5215
+    ]
+   },
+   "properties": {
+    "lcp_id": 1850,
+    "name": "Tel Taanach",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Bronze Age, Early Bronze Age I, Early Bronze Age II, Early Bronze Age III, Middle Bronze Age, Late Bronze Age I, Iron Age I, Iron Age II, Iron Age IIC, Achaemenid Persian",
+    "url": "https://www.levantineceramics.org/sites/1850-tel-taanach",
+    "lcp_updated_at": "2026-11-04T18:09:02.803Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.28027778,
+     32.84388889
+    ]
+   },
+   "properties": {
+    "lcp_id": 1854,
+    "name": "Marj Rabba",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1854-marj-rabba",
+    "lcp_updated_at": "2020-09-11T22:28:02.877Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.16204572,
+     32.82407614
+    ]
+   },
+   "properties": {
+    "lcp_id": 1857,
+    "name": "Horbat Zefat 'Adi",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Achaemenid Persian, Early Hellenistic, Hellenistic, Middle Hellenistic, Late Hellenistic, Early Roman, Middle Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1857-horbat-zefat-adi",
+    "lcp_updated_at": "2026-10-11T17:57:29.567Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.678773,
+     33.237006
+    ]
+   },
+   "properties": {
+    "lcp_id": 1858,
+    "name": "Senir",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1858-senir",
+    "lcp_updated_at": "2021-01-04T11:59:04.907Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.90111111,
+     32.53944444
+    ]
+   },
+   "properties": {
+    "lcp_id": 1859,
+    "name": "Tel Tanninim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Achaemenid Persian",
+    "url": "https://www.levantineceramics.org/sites/1859-tel-tanninim",
+    "lcp_updated_at": "2020-09-24T11:39:46.613Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2167,
+     33.0167
+    ]
+   },
+   "properties": {
+    "lcp_id": 1860,
+    "name": "Horbat Bet Zeneta",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Crusader-Frankish/Ayyubid/early Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1860-horbat-bet-zeneta",
+    "lcp_updated_at": "2020-09-30T15:26:48.182Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.433333,
+     32.6
+    ]
+   },
+   "properties": {
+    "lcp_id": 1861,
+    "name": "Et-Taiyiba",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Hellenistic, Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1861-et-taiyiba",
+    "lcp_updated_at": "2021-01-11T20:40:21.014Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.333399,
+     32.638412
+    ]
+   },
+   "properties": {
+    "lcp_id": 1863,
+    "name": "Horvat Tevet",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Iron Age I, Iron Age II, Roman",
+    "url": "https://www.levantineceramics.org/sites/1863-horvat-tevet",
+    "lcp_updated_at": "2020-11-24T10:09:07.324Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3719,
+     33.0322
+    ]
+   },
+   "properties": {
+    "lcp_id": 1864,
+    "name": "Mt. Adir",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1864-mt-adir",
+    "lcp_updated_at": "2026-11-04T18:08:46.075Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.27335992,
+     32.73219925
+    ]
+   },
+   "properties": {
+    "lcp_id": 1880,
+    "name": "Sepphoris/Zippori",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1880-sepphoris-zippori",
+    "lcp_updated_at": "2024-08-10T18:08:31.097Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3226615,
+     32.98454483
+    ]
+   },
+   "properties": {
+    "lcp_id": 1881,
+    "name": "Horbat 'Eved",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1881-horbat-eved",
+    "lcp_updated_at": "2021-01-04T12:29:29.232Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.63666981,
+     32.78294452
+    ]
+   },
+   "properties": {
+    "lcp_id": 1882,
+    "name": "Tel 'En Gev",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1882-tel-en-gev",
+    "lcp_updated_at": "2021-01-04T13:35:24.839Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.27233764,
+     32.93138355
+    ]
+   },
+   "properties": {
+    "lcp_id": 1883,
+    "name": "el-Bi'na",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1883-el-bi-na",
+    "lcp_updated_at": "2021-01-04T14:55:48.596Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.44082059,
+     32.72018313
+    ]
+   },
+   "properties": {
+    "lcp_id": 1884,
+    "name": "Kafr Kama",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1884-kafr-kama",
+    "lcp_updated_at": "2021-01-05T15:03:29.365Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.21997039,
+     33.07115948
+    ]
+   },
+   "properties": {
+    "lcp_id": 1885,
+    "name": "Elon, Elon Site 2",
+    "secondary_name": "Elon Site 2",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1885-elon-elon-site-2",
+    "lcp_updated_at": "2021-01-04T15:56:07.666Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.30883087,
+     33.05037867
+    ]
+   },
+   "properties": {
+    "lcp_id": 1886,
+    "name": "Fassuta",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1886-fassuta",
+    "lcp_updated_at": "2021-01-04T16:09:40.278Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.53963256,
+     32.98865937
+    ]
+   },
+   "properties": {
+    "lcp_id": 1890,
+    "name": "'Iyei Me'Arot",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1890-iyei-me-arot",
+    "lcp_updated_at": "2021-01-05T14:59:36.293Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.26333333,
+     32.77277778
+    ]
+   },
+   "properties": {
+    "lcp_id": 1891,
+    "name": "Har Hiya",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1891-har-hiya",
+    "lcp_updated_at": "2021-01-05T15:32:08.018Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23676686,
+     32.70054599
+    ]
+   },
+   "properties": {
+    "lcp_id": 1892,
+    "name": "Ma'lul",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Chalcolithic, Early Bronze Age, Middle Bronze Age, Hellenistic, Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/1892-ma-lul",
+    "lcp_updated_at": "2021-01-05T15:45:40.438Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.31725039,
+     32.93585949
+    ]
+   },
+   "properties": {
+    "lcp_id": 1893,
+    "name": "Nahf",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1893-nahf",
+    "lcp_updated_at": "2021-01-05T15:55:33.669Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.645228,
+     33.220449
+    ]
+   },
+   "properties": {
+    "lcp_id": 1894,
+    "name": "Tahunat et Tabkha",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1894-tahunat-et-tabkha",
+    "lcp_updated_at": "2021-01-05T16:32:56.940Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.15029157,
+     32.87269347
+    ]
+   },
+   "properties": {
+    "lcp_id": 1895,
+    "name": "Tel Kison",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1895-tel-kison",
+    "lcp_updated_at": "2021-01-05T17:02:47.235Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.732232,
+     33.138497
+    ]
+   },
+   "properties": {
+    "lcp_id": 1896,
+    "name": "Wasset",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1896-wasset",
+    "lcp_updated_at": "2021-01-06T16:08:42.137Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.853788,
+     32.929908
+    ]
+   },
+   "properties": {
+    "lcp_id": 1897,
+    "name": "Giv'at Orha",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1897-giv-at-orha",
+    "lcp_updated_at": "2021-01-06T16:54:06.796Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.791768,
+     33.174908
+    ]
+   },
+   "properties": {
+    "lcp_id": 1898,
+    "name": "Har Hermonit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1898-har-hermonit",
+    "lcp_updated_at": "2021-01-06T16:58:48.093Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.53314976,
+     32.97154497
+    ]
+   },
+   "properties": {
+    "lcp_id": 1899,
+    "name": "Rosh Pinna",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1899-rosh-pinna",
+    "lcp_updated_at": "2021-01-07T01:20:42.537Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.52519441,
+     32.77950781
+    ]
+   },
+   "properties": {
+    "lcp_id": 1900,
+    "name": "Tiberias, Khirbat Nasir ed-Din East",
+    "secondary_name": "Khirbat Nasir ed-Din East",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1900-tiberias-khirbat-nasir-ed-din-east",
+    "lcp_updated_at": "2021-01-07T01:28:58.423Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.26150857,
+     32.71723686
+    ]
+   },
+   "properties": {
+    "lcp_id": 1901,
+    "name": "Illut",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1901-illut",
+    "lcp_updated_at": "2021-01-07T01:40:08.469Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.26150857,
+     32.71723686
+    ]
+   },
+   "properties": {
+    "lcp_id": 1902,
+    "name": "Lohame Ha-Geta'ot",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1902-lohame-ha-geta-ot",
+    "lcp_updated_at": "2021-01-07T01:50:53.251Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.517855,
+     32.834521
+    ]
+   },
+   "properties": {
+    "lcp_id": 1903,
+    "name": "Magdala",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Late Hellenistic, Early Roman",
+    "url": "https://www.levantineceramics.org/sites/1903-magdala",
+    "lcp_updated_at": "2025-12-31T10:20:00.601Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.20903902,
+     32.70055006
+    ]
+   },
+   "properties": {
+    "lcp_id": 1904,
+    "name": "Tel Shimron",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Middle Bronze Age, Late Bronze Age, Hellenistic, Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1904-tel-shimron",
+    "lcp_updated_at": "2021-01-07T02:19:00.571Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.17033389,
+     32.65367437
+    ]
+   },
+   "properties": {
+    "lcp_id": 1905,
+    "name": "Tel Shor",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Chalcolithic, Early Bronze Age, Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age, Iron Age, Iron Age I, Iron Age IIA, Iron Age IIB, Achaemenid Persian, Hellenistic, Roman",
+    "url": "https://www.levantineceramics.org/sites/1905-tel-shor",
+    "lcp_updated_at": "2021-01-07T13:45:00.636Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.51346,
+     32.493623
+    ]
+   },
+   "properties": {
+    "lcp_id": 1906,
+    "name": "'En Eshtori",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1906-en-eshtori",
+    "lcp_updated_at": "2021-01-07T14:14:05.068Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.44597702,
+     33.00961389
+    ]
+   },
+   "properties": {
+    "lcp_id": 1907,
+    "name": "Safsaf",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1907-safsaf",
+    "lcp_updated_at": "2021-01-07T15:59:18.955Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.11311335,
+     32.84480691
+    ]
+   },
+   "properties": {
+    "lcp_id": 1908,
+    "name": "Tel Afeq (Kurdani)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1908-tel-afeq-kurdani",
+    "lcp_updated_at": "2025-03-11T15:00:27.098Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.15698509,
+     32.70101002
+    ]
+   },
+   "properties": {
+    "lcp_id": 1909,
+    "name": "Tel Risim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Late Bronze Age, Iron Age I, Achaemenid Persian, Hellenistic, Late Hellenistic, Late Hellenistic-Early Roman, Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1909-tel-risim",
+    "lcp_updated_at": "2021-01-07T16:49:39.254Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.52147227,
+     32.51143795
+    ]
+   },
+   "properties": {
+    "lcp_id": 1910,
+    "name": "Dabayib et-Tuwal",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1910-dabayib-et-tuwal",
+    "lcp_updated_at": "2021-01-08T20:34:36.931Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.45161971,
+     32.80672537
+    ]
+   },
+   "properties": {
+    "lcp_id": 1911,
+    "name": "Hittin",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Chalcolithic, Early Bronze Age I, Early Bronze Age",
+    "url": "https://www.levantineceramics.org/sites/1911-hittin",
+    "lcp_updated_at": "2021-01-08T20:48:12.887Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3893547,
+     32.74686082
+    ]
+   },
+   "properties": {
+    "lcp_id": 1912,
+    "name": "Horbat Binit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Iron Age II, Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/1912-horbat-binit",
+    "lcp_updated_at": "2021-01-08T21:00:21.109Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.31845627,
+     33.0422553
+    ]
+   },
+   "properties": {
+    "lcp_id": 1913,
+    "name": "Horevot Gemila",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1913-horevot-gemila",
+    "lcp_updated_at": "2021-01-08T21:09:23.043Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.34412095,
+     32.68304237
+    ]
+   },
+   "properties": {
+    "lcp_id": 1914,
+    "name": "Iksal",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Late Hellenistic, Early Roman, Middle Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1914-iksal",
+    "lcp_updated_at": "2021-01-08T21:35:32.261Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.767656,
+     33.22855
+    ]
+   },
+   "properties": {
+    "lcp_id": 1915,
+    "name": "Khirbat Namra",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1915-khirbat-namra",
+    "lcp_updated_at": "2021-01-08T21:42:34.286Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.16676845,
+     32.76764943
+    ]
+   },
+   "properties": {
+    "lcp_id": 1916,
+    "name": "Suwa‘id Humeira",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Late Hellenistic, Early Roman, Middle Roman, Late Roman, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1916-suwa-id-humeira",
+    "lcp_updated_at": "2021-01-08T21:51:30.323Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.08170348,
+     32.98811995
+    ]
+   },
+   "properties": {
+    "lcp_id": 1917,
+    "name": "Shavē Ziyyon, North",
+    "secondary_name": "North",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1917-shave-ziyyon-north",
+    "lcp_updated_at": "2021-01-08T22:20:38.249Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.49353767,
+     32.71074006
+    ]
+   },
+   "properties": {
+    "lcp_id": 1918,
+    "name": "Yavne’el-Bet Gan",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1918-yavne-el-bet-gan",
+    "lcp_updated_at": "2021-01-08T22:31:01.664Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.26561822,
+     32.87778205
+    ]
+   },
+   "properties": {
+    "lcp_id": 1919,
+    "name": "Yuvalim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1919-yuvalim",
+    "lcp_updated_at": "2021-01-08T22:37:13.430Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.30855371,
+     32.72216604
+    ]
+   },
+   "properties": {
+    "lcp_id": 1920,
+    "name": "Er-Reina",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1920-er-reina",
+    "lcp_updated_at": "2021-01-09T00:46:30.421Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.19194798,
+     32.82227932
+    ]
+   },
+   "properties": {
+    "lcp_id": 1921,
+    "name": "I'billin",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1921-i-billin",
+    "lcp_updated_at": "2021-01-09T00:55:51.717Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.09133217,
+     33.00519761
+    ]
+   },
+   "properties": {
+    "lcp_id": 1922,
+    "name": "Tel Nahariyya",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/1922-tel-nahariyya",
+    "lcp_updated_at": "2021-01-09T03:11:32.441Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2751486,
+     32.68702261
+    ]
+   },
+   "properties": {
+    "lcp_id": 1923,
+    "name": "Yafi'a",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Iron Age IIA, Iron Age IIB, Late Hellenistic, Early Roman, Late Roman",
+    "url": "https://www.levantineceramics.org/sites/1923-yafi-a",
+    "lcp_updated_at": "2021-01-09T03:43:14.866Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.40714443,
+     32.78106184
+    ]
+   },
+   "properties": {
+    "lcp_id": 1924,
+    "name": "Horbat Mishkena",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1924-horbat-mishkena",
+    "lcp_updated_at": "2021-01-09T03:54:24.967Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.13877317,
+     32.81281294
+    ]
+   },
+   "properties": {
+    "lcp_id": 1925,
+    "name": "Qiryat Ata, Giv'at Alonim",
+    "secondary_name": "Giv'at Alonim",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1925-qiryat-ata-giv-at-alonim",
+    "lcp_updated_at": "2021-01-09T22:14:11.430Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.13111582,
+     32.77536119
+    ]
+   },
+   "properties": {
+    "lcp_id": 1926,
+    "name": "Horbat Sasay",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1926-horbat-sasay",
+    "lcp_updated_at": "2021-01-09T22:30:28.717Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.42346478,
+     32.64555297
+    ]
+   },
+   "properties": {
+    "lcp_id": 1927,
+    "name": "Kafr Misr",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Bronze Age I, Iron Age I, Achaemenid Persian, Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/1927-kafr-misr",
+    "lcp_updated_at": "2021-01-09T23:18:23.051Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.57047819,
+     32.65539983
+    ]
+   },
+   "properties": {
+    "lcp_id": 1928,
+    "name": "Khirbat Dalhamiya",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jordan Valley north",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1928-khirbat-dalhamiya",
+    "lcp_updated_at": "2022-09-08T13:46:02.958Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.763744,
+     33.263931
+    ]
+   },
+   "properties": {
+    "lcp_id": 1929,
+    "name": "Majdal Shams",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1929-majdal-shams",
+    "lcp_updated_at": "2021-01-10T00:21:35.904Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.34979282,
+     32.62996993
+    ]
+   },
+   "properties": {
+    "lcp_id": 1930,
+    "name": "Nein",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Late Bronze Age, Late Bronze Age II, Iron Age II, Achaemenid Persian, Hellenistic, Roman, Early Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Late Mamluk-Early Ottoman, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1930-nein",
+    "lcp_updated_at": "2021-01-10T00:38:11.609Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.16841157,
+     32.90072159
+    ]
+   },
+   "properties": {
+    "lcp_id": 1963,
+    "name": "Tel Bira",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1963-tel-bira",
+    "lcp_updated_at": "2021-01-11T18:26:12.125Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.489491,
+     32.516175
+    ]
+   },
+   "properties": {
+    "lcp_id": 1966,
+    "name": "Beth She'an, Railway Station",
+    "secondary_name": "Railway Station",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1966-beth-she-an-railway-station",
+    "lcp_updated_at": "2021-01-11T20:09:13.336Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.519247,
+     32.508452
+    ]
+   },
+   "properties": {
+    "lcp_id": 1967,
+    "name": "Beth She'an, Hamadya Farmland",
+    "secondary_name": "Hamadya Farmland",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "Late Bronze Age II, Iron Age I",
+    "url": "https://www.levantineceramics.org/sites/1967-beth-she-an-hamadya-farmland",
+    "lcp_updated_at": "2021-01-11T20:27:41.593Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.40647855,
+     32.67515769
+    ]
+   },
+   "properties": {
+    "lcp_id": 1968,
+    "name": "'Ein Umm el-Ghanam",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1968-ein-umm-el-ghanam",
+    "lcp_updated_at": "2021-01-11T20:38:04.994Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.21563728,
+     32.67550006
+    ]
+   },
+   "properties": {
+    "lcp_id": 1969,
+    "name": "Gevat",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Achaemenid Persian, Hellenistic, Early Roman",
+    "url": "https://www.levantineceramics.org/sites/1969-gevat",
+    "lcp_updated_at": "2021-01-11T20:47:32.799Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.874136,
+     32.971173
+    ]
+   },
+   "properties": {
+    "lcp_id": 1970,
+    "name": "Horbat 'Ashshe",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1970-horbat-ashshe",
+    "lcp_updated_at": "2021-01-11T20:53:53.489Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.14065599,
+     32.7929766
+    ]
+   },
+   "properties": {
+    "lcp_id": 1971,
+    "name": "Horbat Usha",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1971-horbat-usha",
+    "lcp_updated_at": "2021-01-11T21:03:35.469Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.36326665,
+     32.80709397
+    ]
+   },
+   "properties": {
+    "lcp_id": 1972,
+    "name": "Bu'eina-Nujidat",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1972-bu-eina-nujidat",
+    "lcp_updated_at": "2021-01-11T21:33:05.403Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.408751,
+     32.788262
+    ]
+   },
+   "properties": {
+    "lcp_id": 1973,
+    "name": "Horbat Mishkena, Es-Sira",
+    "secondary_name": "Es-Sira",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1973-horbat-mishkena-es-sira",
+    "lcp_updated_at": "2021-01-12T14:10:15.932Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.14916446,
+     32.91333808
+    ]
+   },
+   "properties": {
+    "lcp_id": 1974,
+    "name": "Horbat 'Uza",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Northern Coastal Plain",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1974-horbat-uza",
+    "lcp_updated_at": "2021-01-12T14:34:15.480Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.802736,
+     33.192102
+    ]
+   },
+   "properties": {
+    "lcp_id": 1975,
+    "name": "Horbat Zemel",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1975-horbat-zemel",
+    "lcp_updated_at": "2021-01-12T14:38:31.447Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.27114232,
+     32.76276822
+    ]
+   },
+   "properties": {
+    "lcp_id": 1976,
+    "name": "Shihin",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1976-shihin",
+    "lcp_updated_at": "2021-01-12T15:39:27.138Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.52129487,
+     32.43041721
+    ]
+   },
+   "properties": {
+    "lcp_id": 1977,
+    "name": "Tel Zofrim, North",
+    "secondary_name": "North",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1977-tel-zofrim-north",
+    "lcp_updated_at": "2021-01-12T16:17:43.886Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2670519,
+     33.01704509
+    ]
+   },
+   "properties": {
+    "lcp_id": 1978,
+    "name": "Horbat Rashim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1978-horbat-rashim",
+    "lcp_updated_at": "2021-01-12T16:30:22.344Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.32453492,
+     32.91417637
+    ]
+   },
+   "properties": {
+    "lcp_id": 1979,
+    "name": "Kamon Cave",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1979-kamon-cave",
+    "lcp_updated_at": "2021-01-12T16:46:37.576Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23269574,
+     32.67531705
+    ]
+   },
+   "properties": {
+    "lcp_id": 1980,
+    "name": "Migdal Ha-ʽEmeq, 'En Hakhlil",
+    "secondary_name": "'En Hakhlil",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Bronze Age I, Early Bronze Age II, Roman, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/1980-migdal-ha-emeq-en-hakhlil",
+    "lcp_updated_at": "2021-01-12T17:01:50.770Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.770857,
+     32.77
+    ]
+   },
+   "properties": {
+    "lcp_id": 1981,
+    "name": "Nahal Roqad",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1981-nahal-roqad",
+    "lcp_updated_at": "2021-01-12T17:11:45.644Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.709529,
+     32.770968
+    ]
+   },
+   "properties": {
+    "lcp_id": 1982,
+    "name": "Afiq",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1982-afiq",
+    "lcp_updated_at": "2021-01-12T17:29:41.007Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.14630614,
+     32.7230973983014
+    ]
+   },
+   "properties": {
+    "lcp_id": 1983,
+    "name": "Allonim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Late Hellenistic, Early Roman, Middle Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/1983-allonim",
+    "lcp_updated_at": "2021-01-12T17:38:44.934Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.121472,
+     32.638448
+    ]
+   },
+   "properties": {
+    "lcp_id": 1984,
+    "name": "Tel Yoqne'am, East",
+    "secondary_name": "East",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1984-tel-yoqne-am-east",
+    "lcp_updated_at": "2021-01-13T01:57:03.677Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.35052373,
+     33.01246703
+    ]
+   },
+   "properties": {
+    "lcp_id": 1985,
+    "name": "Hurfeish",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1985-hurfeish",
+    "lcp_updated_at": "2021-01-13T02:12:54.520Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.848611,
+     33.189614
+    ]
+   },
+   "properties": {
+    "lcp_id": 1986,
+    "name": "Khirbat el-Makhfi",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1986-khirbat-el-makhfi",
+    "lcp_updated_at": "2021-01-13T02:32:06.431Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.114081,
+     32.723173
+    ]
+   },
+   "properties": {
+    "lcp_id": 1987,
+    "name": "Sha'ar Ha-Amaqim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/1987-sha-ar-ha-amaqim",
+    "lcp_updated_at": "2021-01-13T02:39:43.220Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23479,
+     33.00218035
+    ]
+   },
+   "properties": {
+    "lcp_id": 2068,
+    "name": "Fakhura",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Golan",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/2068-fakhura",
+    "lcp_updated_at": "2021-06-09T19:21:14.981Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.913,
+     31.6908
+    ]
+   },
+   "properties": {
+    "lcp_id": 2178,
+    "name": "Khirbet er-Rasm",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Iron Age I, Iron Age IB, Iron Age II, Iron Age IIB, Iron Age IIC, Neo-Babylonian Period, Achaemenid Persian, Early Hellenistic, Hellenistic, Middle Hellenistic, Late Hellenistic, Late Hellenistic-Early Roman, Herodian, Early Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Late Mamluk-Early Ottoman",
+    "url": "https://www.levantineceramics.org/sites/2178-khirbet-er-rasm",
+    "lcp_updated_at": "2021-08-11T07:15:44.693Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.435551,
+     33.068163
+    ]
+   },
+   "properties": {
+    "lcp_id": 2180,
+    "name": "Khirbet esh-Shuhara",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Hellenistic, Middle Hellenistic, Late Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/2180-khirbet-esh-shuhara",
+    "lcp_updated_at": "2021-07-22T07:25:31.576Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.5038452523115,
+     32.5153558007486
+    ]
+   },
+   "properties": {
+    "lcp_id": 2214,
+    "name": "Horbat Rodem",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "Late Hellenistic-Early Roman, Early Roman, Middle Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2214-horbat-rodem",
+    "lcp_updated_at": "2022-02-15T14:06:07.358Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.93067535,
+     32.10452001
+    ]
+   },
+   "properties": {
+    "lcp_id": 2247,
+    "name": "Aphek-Antipatrias",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Middle Bronze Age I, Middle Bronze Age, Middle Bronze Age II, Middle Bronze Age III, Late Bronze Age I, Late Bronze Age, Late Bronze Age II, Iron Age I, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/2247-aphek-antipatrias",
+    "lcp_updated_at": "2025-07-10T00:34:58.309Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.130278,
+     30.546111
+    ]
+   },
+   "properties": {
+    "lcp_id": 2294,
+    "name": "Orhan Mor, Moyat 'Awad",
+    "secondary_name": "Moyat 'Awad",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Early Roman, Roman, Middle Roman",
+    "url": "https://www.levantineceramics.org/sites/2294-orhan-mor-moyat-awad",
+    "lcp_updated_at": "2022-06-26T06:18:59.569Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.74731,
+     31.427526
+    ]
+   },
+   "properties": {
+    "lcp_id": 2295,
+    "name": "Horvat Zebaleh",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Middle Hellenistic, Late Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/2295-horvat-zebaleh",
+    "lcp_updated_at": "2022-05-24T09:50:26.391Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.5628,
+     33.0903
+    ]
+   },
+   "properties": {
+    "lcp_id": 2297,
+    "name": "Qeren Naftali",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Hellenistic, Middle Hellenistic, Late Hellenistic, Late Hellenistic-Early Roman, Early Roman, Middle Roman",
+    "url": "https://www.levantineceramics.org/sites/2297-qeren-naftali",
+    "lcp_updated_at": "2026-12-09T20:55:19.129Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.773,
+     30.794
+    ]
+   },
+   "properties": {
+    "lcp_id": 2298,
+    "name": "Avdat",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Early Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2298-avdat",
+    "lcp_updated_at": "2022-07-07T16:47:28.185Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.064,
+     31.025
+    ]
+   },
+   "properties": {
+    "lcp_id": 2299,
+    "name": "Mampsis/Mamshit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Early Roman",
+    "url": "https://www.levantineceramics.org/sites/2299-mampsis-mamshit",
+    "lcp_updated_at": "2022-07-07T16:58:52.701Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0607605324,
+     29.8949102758
+    ]
+   },
+   "properties": {
+    "lcp_id": 2300,
+    "name": "Yotvata, early Islamic estate",
+    "secondary_name": "early Islamic estate",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/2300-yotvata-early-islamic-estate",
+    "lcp_updated_at": "2022-07-09T19:19:17.084Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.17112,
+     30.63079
+    ]
+   },
+   "properties": {
+    "lcp_id": 2301,
+    "name": "Ein Rahel",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Early Roman",
+    "url": "https://www.levantineceramics.org/sites/2301-ein-rahel",
+    "lcp_updated_at": "2022-07-08T23:21:52.884Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.51667,
+     32.71667
+    ]
+   },
+   "properties": {
+    "lcp_id": 2306,
+    "name": "Tel Yin'am",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/2306-tel-yin-am",
+    "lcp_updated_at": "2022-10-06T11:48:44.850Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3438,
+     32.7482
+    ]
+   },
+   "properties": {
+    "lcp_id": 2307,
+    "name": "Kfar Kanna, Jebel Khuweikha",
+    "secondary_name": "Jebel Khuweikha",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Late Hellenistic, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/2307-kfar-kanna-jebel-khuweikha",
+    "lcp_updated_at": "2022-10-23T15:02:35.266Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.46633,
+     32.65305
+    ]
+   },
+   "properties": {
+    "lcp_id": 2378,
+    "name": "Tel Rekhesh",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Roman",
+    "url": "https://www.levantineceramics.org/sites/2378-tel-rekhesh",
+    "lcp_updated_at": "2023-02-21T13:32:38.206Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.537078,
+     31.26045
+    ]
+   },
+   "properties": {
+    "lcp_id": 2414,
+    "name": "Birsama",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Byzantine, Ottoman, British Mandate",
+    "url": "https://www.levantineceramics.org/sites/2414-birsama",
+    "lcp_updated_at": "2023-06-13T08:26:03.223Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.949291,
+     32.050419
+    ]
+   },
+   "properties": {
+    "lcp_id": 2418,
+    "name": "Mazor",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Middle Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/2418-mazor",
+    "lcp_updated_at": "2023-07-01T11:05:25.716Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.87699889,
+     29.59257028
+    ]
+   },
+   "properties": {
+    "lcp_id": 2420,
+    "name": "Netafim 2 campsite",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/2420-netafim-2-campsite",
+    "lcp_updated_at": "2023-07-27T10:51:20.619Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.652,
+     31.097
+    ]
+   },
+   "properties": {
+    "lcp_id": 2656,
+    "name": "Elusa",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2656-elusa",
+    "lcp_updated_at": "2024-02-15T06:08:45.184Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.970833,
+     32.791667
+    ]
+   },
+   "properties": {
+    "lcp_id": 2706,
+    "name": "Horbat Castra",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2706-horbat-castra",
+    "lcp_updated_at": "2024-02-27T00:16:46.636Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.242167,
+     31.235306
+    ]
+   },
+   "properties": {
+    "lcp_id": 2707,
+    "name": "Upper Zohar",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/2707-upper-zohar",
+    "lcp_updated_at": "2024-12-15T19:26:20.852Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.935764,
+     32.543703
+    ]
+   },
+   "properties": {
+    "lcp_id": 2711,
+    "name": "Ramat HaNadiv, Horbat 'Aqav",
+    "secondary_name": "Horbat 'Aqav",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2711-ramat-hanadiv-horbat-aqav",
+    "lcp_updated_at": "2024-02-29T04:06:00.201Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.609722,
+     33.172222
+    ]
+   },
+   "properties": {
+    "lcp_id": 2720,
+    "name": "Kfar Blum",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Late Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/2720-kfar-blum",
+    "lcp_updated_at": "2024-03-16T12:42:19.826Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.895556,
+     31.612778
+    ]
+   },
+   "properties": {
+    "lcp_id": 2761,
+    "name": "Beth Guvrin",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/2761-beth-guvrin",
+    "lcp_updated_at": "2024-08-09T22:10:16.321Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.916667,
+     31.633333
+    ]
+   },
+   "properties": {
+    "lcp_id": 2762,
+    "name": "Tel Goded, Tel el-Judeideh",
+    "secondary_name": "Tel el-Judeideh",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/2762-tel-goded-tel-el-judeideh",
+    "lcp_updated_at": "2024-08-12T13:36:42.828Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.394444,
+     33.026944
+    ]
+   },
+   "properties": {
+    "lcp_id": 2763,
+    "name": "Sasa",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/2763-sasa",
+    "lcp_updated_at": "2024-08-12T13:40:01.380Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.127222,
+     32.723889
+    ]
+   },
+   "properties": {
+    "lcp_id": 2764,
+    "name": "Tiv'on",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/2764-tiv-on",
+    "lcp_updated_at": "2024-08-12T13:41:24.332Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.258333,
+     32.663889
+    ]
+   },
+   "properties": {
+    "lcp_id": 2765,
+    "name": "Ginnegar",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/2765-ginnegar",
+    "lcp_updated_at": "2024-08-12T13:42:26.049Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.864724,
+     31.371276
+    ]
+   },
+   "properties": {
+    "lcp_id": 2769,
+    "name": "Horbat Rimmon",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Roman",
+    "url": "https://www.levantineceramics.org/sites/2769-horbat-rimmon",
+    "lcp_updated_at": "2024-08-15T13:35:41.508Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.57589067,
+     32.88088659
+    ]
+   },
+   "properties": {
+    "lcp_id": 2825,
+    "name": "Capernaum, Kapharnaoum",
+    "secondary_name": "Kapharnaoum",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/2825-capernaum-kapharnaoum",
+    "lcp_updated_at": "2024-11-24T13:43:07.511Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.36243598,
+     31.20177419
+    ]
+   },
+   "properties": {
+    "lcp_id": 2826,
+    "name": "Ein Boqeq, Ein Bokek",
+    "secondary_name": "Ein Bokek",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2826-ein-boqeq-ein-bokek",
+    "lcp_updated_at": "2025-02-13T17:03:27.292Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.776969,
+     31.223229
+    ]
+   },
+   "properties": {
+    "lcp_id": 2827,
+    "name": "Nahal Beqa'",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/2827-nahal-beqa",
+    "lcp_updated_at": "2024-11-24T13:47:08.985Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.564797,
+     31.031844
+    ]
+   },
+   "properties": {
+    "lcp_id": 2830,
+    "name": "Rehovot-in-the-Negev, Khirbet Ruheiba",
+    "secondary_name": "Khirbet Ruheiba",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Negev",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2830-rehovot-in-the-negev-khirbet-ruheiba",
+    "lcp_updated_at": "2025-02-13T18:07:27.238Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.145361,
+     33.071746
+    ]
+   },
+   "properties": {
+    "lcp_id": 2831,
+    "name": "Shelomi",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/2831-shelomi",
+    "lcp_updated_at": "2024-11-24T13:50:19.278Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.94838213,
+     32.53763978
+    ]
+   },
+   "properties": {
+    "lcp_id": 2832,
+    "name": "Shuni, Kefar Shuni",
+    "secondary_name": "Kefar Shuni",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2832-shuni-kefar-shuni",
+    "lcp_updated_at": "2024-11-21T08:24:42.918Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.4826801,
+     31.28266918
+    ]
+   },
+   "properties": {
+    "lcp_id": 2833,
+    "name": "Tell el-Fara, Fara",
+    "secondary_name": "Fara",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Southern Coastal Plain",
+    "periods_attested": "Byzantine",
+    "url": "https://www.levantineceramics.org/sites/2833-tell-el-fara-fara",
+    "lcp_updated_at": "2024-11-21T08:24:42.969Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.95894,
+     32.33813
+    ]
+   },
+   "properties": {
+    "lcp_id": 3089,
+    "name": "Tel Ishqaf",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Central Coastal Plain",
+    "periods_attested": "Early Roman",
+    "url": "https://www.levantineceramics.org/sites/3089-tel-ishqaf",
+    "lcp_updated_at": "2025-09-03T16:25:27.610Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.988865,
+     31.719112
+    ]
+   },
+   "properties": {
+    "lcp_id": 3135,
+    "name": "Kh. el-'Alya northeast",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/3135-kh-el-alya-northeast",
+    "lcp_updated_at": "2025-12-01T12:52:46.032Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.953675,
+     31.728518
+    ]
+   },
+   "properties": {
+    "lcp_id": 3186,
+    "name": "Horvat Husham",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Shephelah",
+    "periods_attested": "Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/3186-horvat-husham",
+    "lcp_updated_at": "2026-07-22T09:20:10.863Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.437283,
+     32.539046
+    ]
+   },
+   "properties": {
+    "lcp_id": 3239,
+    "name": "Ḥorvat Shammot",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Beth She'an Valley",
+    "periods_attested": "",
+    "url": "https://www.levantineceramics.org/sites/3239-orvat-shammot",
+    "lcp_updated_at": "2026-10-17T06:41:12.483Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.33475,
+     32.606466
+    ]
+   },
+   "properties": {
+    "lcp_id": 3252,
+    "name": "Tel Shunem (Sulam)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Bronze Age I, Late Bronze Age II, Late Bronze Age III, Iron Age I, Iron Age IIA, Roman, Middle Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3252-tel-shunem-sulam",
+    "lcp_updated_at": "2026-11-04T14:55:05.321Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.126944,
+     32.702222
+    ]
+   },
+   "properties": {
+    "lcp_id": 3255,
+    "name": "Bet She’arim",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Roman, Early Roman, Middle Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3255-bet-she-arim",
+    "lcp_updated_at": "2026-11-04T18:46:04.398Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.215852,
+     32.558514
+    ]
+   },
+   "properties": {
+    "lcp_id": 3259,
+    "name": "Tel Qedesh (Tell Abu Qudeis, Jezreel Valley)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Middle Bronze Age, Late Bronze Age, Iron Age I, Iron Age II, Achaemenid Persian, Early Hellenistic, Roman, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk",
+    "url": "https://www.levantineceramics.org/sites/3259-tel-qedesh-tell-abu-qudeis-jezreel-valley",
+    "lcp_updated_at": "2026-11-05T00:01:33.364Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.219097,
+     32.574075
+    ]
+   },
+   "properties": {
+    "lcp_id": 3260,
+    "name": "Horbat Madhev (Northeast), A-8189",
+    "secondary_name": "A-8189",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV)",
+    "url": "https://www.levantineceramics.org/sites/3260-horbat-madhev-northeast-a-8189",
+    "lcp_updated_at": "2026-11-05T02:47:11.593Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.30693,
+     32.60654
+    ]
+   },
+   "properties": {
+    "lcp_id": 3264,
+    "name": "Tel Merhavya",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/3264-tel-merhavya",
+    "lcp_updated_at": "2026-11-09T21:14:57.436Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.5693,
+     33.1328
+    ]
+   },
+   "properties": {
+    "lcp_id": 3266,
+    "name": "Tel Te’o",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Hula Valley",
+    "periods_attested": "Pottery Neolithic, Chalcolithic, Early Bronze Age I, Early Bronze Age II",
+    "url": "https://www.levantineceramics.org/sites/3266-tel-te-o",
+    "lcp_updated_at": "2026-11-09T22:15:09.167Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.125981,
+     32.637483
+    ]
+   },
+   "properties": {
+    "lcp_id": 3269,
+    "name": "Ein el-Jarba",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Pottery Neolithic, Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/3269-ein-el-jarba",
+    "lcp_updated_at": "2026-11-10T16:14:44.190Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.17064,
+     32.706855
+    ]
+   },
+   "properties": {
+    "lcp_id": 3270,
+    "name": "Ramat Yishay",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3270-ramat-yishay",
+    "lcp_updated_at": "2026-11-10T16:30:40.845Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1836,
+     32.73479
+    ]
+   },
+   "properties": {
+    "lcp_id": 3271,
+    "name": "Bet-Lehem Ha-Gelilit",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Achaemenid Persian, Hellenistic, Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/3271-bet-lehem-ha-gelilit",
+    "lcp_updated_at": "2026-11-10T16:31:14.117Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1591,
+     32.6022
+    ]
+   },
+   "properties": {
+    "lcp_id": 3272,
+    "name": "Khirbat el-Hashash",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Roman, Middle Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/3272-khirbat-el-hashash",
+    "lcp_updated_at": "2026-11-10T17:07:56.696Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.31893,
+     32.73838
+    ]
+   },
+   "properties": {
+    "lcp_id": 3273,
+    "name": "Tel Gat Hefer",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Bronze Age, Early Bronze Age II, Early Bronze Age III, Middle Bronze Age II, Middle Bronze Age III, Late Bronze Age, Iron Age I, Iron Age, Iron Age IIA, Iron Age II, Iron Age IIB, Achaemenid Persian, Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/3273-tel-gat-hefer",
+    "lcp_updated_at": "2026-11-10T17:41:53.183Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.381903,
+     32.639609
+    ]
+   },
+   "properties": {
+    "lcp_id": 3274,
+    "name": "Horbat Endor, Indur",
+    "secondary_name": "Indur",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Roman, Middle Roman, Late Roman, Byzantine, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3274-horbat-endor-indur",
+    "lcp_updated_at": "2026-11-10T17:45:25.255Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1614437,
+     32.6002229
+    ]
+   },
+   "properties": {
+    "lcp_id": 3275,
+    "name": "Midrakh ‘Oz Burial Cave",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Chalcolithic, Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/3275-midrakh-oz-burial-cave",
+    "lcp_updated_at": "2026-11-10T17:53:43.456Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1676,
+     32.7263
+    ]
+   },
+   "properties": {
+    "lcp_id": 3276,
+    "name": "Alone Abba, Oil press",
+    "secondary_name": "Oil press",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Hellenistic, Roman, Early Roman, Middle Roman",
+    "url": "https://www.levantineceramics.org/sites/3276-alone-abba-oil-press",
+    "lcp_updated_at": "2026-11-10T18:05:26.720Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.15035,
+     32.74382
+    ]
+   },
+   "properties": {
+    "lcp_id": 3277,
+    "name": "Horbat Qoshet",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/3277-horbat-qoshet",
+    "lcp_updated_at": "2026-11-10T18:13:45.258Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1600384,
+     32.59684
+    ]
+   },
+   "properties": {
+    "lcp_id": 3278,
+    "name": "Midrakh ‘Oz",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Bronze Age I, Middle Bronze Age, Late Bronze Age, Late Bronze Age I, Late Bronze Age II, Late Bronze Age III, Iron Age I, Iron Age, Iron Age II, Achaemenid Persian, Hellenistic, Roman",
+    "url": "https://www.levantineceramics.org/sites/3278-midrakh-oz",
+    "lcp_updated_at": "2026-11-10T18:28:05.762Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.393587,
+     32.661585
+    ]
+   },
+   "properties": {
+    "lcp_id": 3279,
+    "name": "Tel Qishyon",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Pottery Neolithic, Chalcolithic, Early Bronze Age I, Early Bronze Age, Middle Bronze Age, Late Bronze Age, Late Bronze Age II, Iron Age I, Iron Age, Iron Age II",
+    "url": "https://www.levantineceramics.org/sites/3279-tel-qishyon",
+    "lcp_updated_at": "2026-11-10T18:28:19.603Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.40751,
+     32.6906
+    ]
+   },
+   "properties": {
+    "lcp_id": 3280,
+    "name": "‘En Zelef",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Bronze Age I, Middle Bronze Age",
+    "url": "https://www.levantineceramics.org/sites/3280-en-zelef",
+    "lcp_updated_at": "2026-11-10T18:50:24.065Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.4075,
+     32.68636
+    ]
+   },
+   "properties": {
+    "lcp_id": 3281,
+    "name": "Horbat Zelef burial cave",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Bronze Age I, Early Bronze Age III, Intermediate Bronze Age (Early Bronze Age IV), Late Bronze Age I, Late Bronze Age II",
+    "url": "https://www.levantineceramics.org/sites/3281-horbat-zelef-burial-cave",
+    "lcp_updated_at": "2026-11-10T18:51:04.286Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1716,
+     32.7299
+    ]
+   },
+   "properties": {
+    "lcp_id": 3282,
+    "name": "Allonē Abba, Church area",
+    "secondary_name": "Church area",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3282-allone-abba-church-area",
+    "lcp_updated_at": "2026-11-10T19:23:53.739Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.37753,
+     32.69728
+    ]
+   },
+   "properties": {
+    "lcp_id": 3283,
+    "name": "Horbat Devora",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Bronze Age I, Achaemenid Persian, Hellenistic, Roman",
+    "url": "https://www.levantineceramics.org/sites/3283-horbat-devora",
+    "lcp_updated_at": "2026-11-10T20:08:01.771Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.403,
+     32.5566
+    ]
+   },
+   "properties": {
+    "lcp_id": 3284,
+    "name": "Tel Yosef (East), Area S",
+    "secondary_name": "Area S",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV)",
+    "url": "https://www.levantineceramics.org/sites/3284-tel-yosef-east-area-s",
+    "lcp_updated_at": "2026-11-10T20:49:41.668Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.162035,
+     32.701125
+    ]
+   },
+   "properties": {
+    "lcp_id": 3285,
+    "name": "Ramat Yishay (South), A-8065",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Hellenistic, Early Roman",
+    "url": "https://www.levantineceramics.org/sites/3285-ramat-yishay-south-a-8065",
+    "lcp_updated_at": "2026-11-11T14:18:08.402Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.160185,
+     32.700232
+    ]
+   },
+   "properties": {
+    "lcp_id": 3286,
+    "name": "Ramat Yishay, Ha-Yovel School",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age",
+    "url": "https://www.levantineceramics.org/sites/3286-ramat-yishay-ha-yovel-school",
+    "lcp_updated_at": "2026-11-11T14:18:46.216Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.227385,
+     32.689881
+    ]
+   },
+   "properties": {
+    "lcp_id": 3287,
+    "name": "Migdal Ha-‘Emeq (Northwest)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Hellenistic, Early Roman, Middle Roman, Late Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/3287-migdal-ha-emeq-northwest",
+    "lcp_updated_at": "2026-11-11T15:16:08.398Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.29223,
+     32.71134
+    ]
+   },
+   "properties": {
+    "lcp_id": 3288,
+    "name": "Horbat Malta",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Middle Bronze Age II, Iron Age II, Achaemenid Persian, Early Roman",
+    "url": "https://www.levantineceramics.org/sites/3288-horbat-malta",
+    "lcp_updated_at": "2026-11-11T15:45:06.801Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.325057,
+     32.522857
+    ]
+   },
+   "properties": {
+    "lcp_id": 3289,
+    "name": "Sandala",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3289-sandala",
+    "lcp_updated_at": "2026-11-11T15:45:27.369Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3678,
+     32.5354
+    ]
+   },
+   "properties": {
+    "lcp_id": 3290,
+    "name": "Nuris, ‘En Harod Quarry",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/3290-nuris-en-harod-quarry",
+    "lcp_updated_at": "2026-11-11T15:46:13.093Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.41382,
+     32.71031
+    ]
+   },
+   "properties": {
+    "lcp_id": 3291,
+    "name": "En Shehor",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Early Bronze Age I, Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age, Middle Bronze Age I, Middle Bronze Age II, Iron Age, Iron Age II, Roman, Byzantine",
+    "url": "https://www.levantineceramics.org/sites/3291-en-shehor",
+    "lcp_updated_at": "2026-11-11T15:48:02.596Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.202165,
+     32.540094
+    ]
+   },
+   "properties": {
+    "lcp_id": 3292,
+    "name": "Salim (East)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Hellenistic",
+    "url": "https://www.levantineceramics.org/sites/3292-salim-east",
+    "lcp_updated_at": "2026-11-11T15:53:41.596Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1033,
+     32.6288
+    ]
+   },
+   "properties": {
+    "lcp_id": 3293,
+    "name": "Tel Parur",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "all",
+    "periods_attested": "Iron Age",
+    "url": "https://www.levantineceramics.org/sites/3293-tel-parur",
+    "lcp_updated_at": "2026-11-11T15:54:57.647Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.4298,
+     32.6875
+    ]
+   },
+   "properties": {
+    "lcp_id": 3294,
+    "name": "Horbat Massah",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Chalcolithic, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk",
+    "url": "https://www.levantineceramics.org/sites/3294-horbat-massah",
+    "lcp_updated_at": "2026-11-11T15:55:05.721Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.198519,
+     32.537289
+    ]
+   },
+   "properties": {
+    "lcp_id": 3295,
+    "name": "Salim (Northern Slope)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Islamic - Umayyad/Abbasid/Fatimid",
+    "url": "https://www.levantineceramics.org/sites/3295-salim-northern-slope",
+    "lcp_updated_at": "2026-11-11T15:55:50.290Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.20156,
+     32.78531
+    ]
+   },
+   "properties": {
+    "lcp_id": 3296,
+    "name": "Horbat Ofrat",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Iron Age II, Achaemenid Persian, Early Hellenistic, Hellenistic, Late Hellenistic, Early Roman, Middle Roman, Late Roman, Byzantine, Early Islamic - Umayyad/Abbasid/Fatimid, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/3296-horbat-ofrat",
+    "lcp_updated_at": "2026-11-11T15:56:12.560Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.04718,
+     32.58761
+    ]
+   },
+   "properties": {
+    "lcp_id": 3297,
+    "name": "Ramot Menashe Site 152",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "all",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age I, Middle Bronze Age II, Middle Bronze Age III, Late Bronze Age I, Iron Age I",
+    "url": "https://www.levantineceramics.org/sites/3297-ramot-menashe-site-152",
+    "lcp_updated_at": "2026-11-11T16:00:27.837Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.200648,
+     32.539995
+    ]
+   },
+   "properties": {
+    "lcp_id": 3298,
+    "name": "Salem (Village)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Iron Age I, Iron Age II, Achaemenid Persian, Hellenistic, Early Roman, Byzantine, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3298-salem-village",
+    "lcp_updated_at": "2026-11-11T16:08:44.353Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.201712,
+     32.53729
+    ]
+   },
+   "properties": {
+    "lcp_id": 3299,
+    "name": "Salem (Tell)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Iron Age I, Iron Age II, Achaemenid Persian, Herodian",
+    "url": "https://www.levantineceramics.org/sites/3299-salem-tell",
+    "lcp_updated_at": "2026-11-11T16:09:00.591Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.062,
+     32.61874
+    ]
+   },
+   "properties": {
+    "lcp_id": 3300,
+    "name": "Horbat Yo’ah (East)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Carmel Mountains",
+    "periods_attested": "Chalcolithic, Early Bronze Age II, Middle Bronze Age, Achaemenid Persian, Roman",
+    "url": "https://www.levantineceramics.org/sites/3300-horbat-yo-ah-east",
+    "lcp_updated_at": "2026-11-11T16:18:56.556Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.155732,
+     32.669878
+    ]
+   },
+   "properties": {
+    "lcp_id": 3301,
+    "name": "Tel Shem",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Bronze Age I, Middle Bronze Age II, Late Bronze Age, Achaemenid Persian, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3301-tel-shem",
+    "lcp_updated_at": "2026-11-11T16:26:16.332Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.30175,
+     32.70655
+    ]
+   },
+   "properties": {
+    "lcp_id": 3302,
+    "name": "Nazareth – Mary’s Well",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Galilee",
+    "periods_attested": "Late Hellenistic, Early Roman, Middle Roman, Crusader-Frankish/Ayyubid/early Mamluk, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3302-nazareth-mary-s-well",
+    "lcp_updated_at": "2026-11-11T16:33:08.694Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.312074,
+     32.512716
+    ]
+   },
+   "properties": {
+    "lcp_id": 3303,
+    "name": "Jalame Cemetery",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Intermediate Bronze Age (Early Bronze Age IV), Middle Bronze Age, Middle Bronze Age III, Late Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/3303-jalame-cemetery",
+    "lcp_updated_at": "2026-11-11T16:45:19.227Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.229858,
+     32.686116
+    ]
+   },
+   "properties": {
+    "lcp_id": 3304,
+    "name": "Migdal Ha-‘Emeq (Southwest of Cemetery)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Middle Roman, Late Roman",
+    "url": "https://www.levantineceramics.org/sites/3304-migdal-ha-emeq-southwest-of-cemetery",
+    "lcp_updated_at": "2026-11-11T17:16:25.815Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.242864,
+     32.679936
+    ]
+   },
+   "properties": {
+    "lcp_id": 3305,
+    "name": "Migdal Ha-‘Emeq (Northern Slope above Tidhar Street)",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Hellenistic, Early Roman, Middle Roman, Late Roman, Byzantine, Middle-Late Islamic/Mamluk, Ottoman",
+    "url": "https://www.levantineceramics.org/sites/3305-migdal-ha-emeq-northern-slope-above-tidhar-street",
+    "lcp_updated_at": "2026-11-11T18:21:17.289Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.242705,
+     32.681492
+    ]
+   },
+   "properties": {
+    "lcp_id": 3306,
+    "name": "Migdal Ha-‘Emeq, Quarries toward Nahal Zvi",
+    "secondary_name": "Quarries toward Nahal Zvi",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Iron Age, Achaemenid Persian, Roman, Byzantine, Middle-Late Islamic/Mamluk",
+    "url": "https://www.levantineceramics.org/sites/3306-migdal-ha-emeq-quarries-toward-nahal-zvi",
+    "lcp_updated_at": "2026-11-12T14:07:18.065Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.57491,
+     31.6982
+    ]
+   },
+   "properties": {
+    "lcp_id": 3308,
+    "name": "Ashqelon Barne‘a",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Southern Coastal Plain",
+    "periods_attested": "Early Bronze Age I",
+    "url": "https://www.levantineceramics.org/sites/3308-ashqelon-barne-a",
+    "lcp_updated_at": "2026-11-12T20:38:04.181Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.10925,
+     32.69352
+    ]
+   },
+   "properties": {
+    "lcp_id": 3309,
+    "name": "Qiryat Ḥaroshet",
+    "secondary_name": "",
+    "alternate_names": "",
+    "country": "Israel",
+    "region": "Jezreel Valley",
+    "periods_attested": "Early Bronze Age I, Early Bronze Age II, Early Bronze Age III",
+    "url": "https://www.levantineceramics.org/sites/3309-qiryat-aroshet",
+    "lcp_updated_at": "2026-11-12T22:29:02.858Z"
+   }
+  }
+ ]
+}

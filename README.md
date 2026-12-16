@@ -16,7 +16,65 @@ Tel Shadud (northern Israel) is the first example site, but the tool is meant fo
 
 ## Status
 
-Design stage. No code yet. Blocked on getting an LCP API key.
+Design stage. First script in place: `scripts/extract_sites.py` pulls the LCP site list with coordinates **without an API key**, using the public data behind the Browse > Sites page (`/sites/datatable.json`) and each site's `/sites/{id}.json`. The full vessel/ware data still needs the API key.
+
+```
+python scripts/extract_sites.py                # all LCP sites in Israel -> data/lcp_sites_israel.csv + .geojson
+python scripts/extract_sites.py --refresh      # re-fetch every site record (~6-7 minutes, more as the LCP grows)
+python scripts/extract_sites.py --include-pa   # also sites listed as "Israel-Palestinian Authority"
+python scripts/extract_sites.py --list-countries
+```
+
+### Petrographic samples (no key needed)
+
+`scripts/extract_petrographics.py` pulls the LCP petrographic samples (thin sections) from the public data behind Browse > Petrographic Samples (`/petrographics.json`): sample no., site, period, petro-fabric, **suggested clay provenance**, description, vessel, contributors. The whole table is one request (~6,300 samples, about 15 seconds). The input for module 05 (clay-source divergence).
+
+```
+python scripts/extract_petrographics.py                # Israel -> data/lcp_petrographics_israel.csv (~15 s)
+python scripts/extract_petrographics.py --include-pa   # + Israel-Palestinian Authority
+python scripts/extract_petrographics.py --country all  # every country
+python scripts/extract_petrographics.py --details      # + each sample's record: exact site id, inclusions,
+                                                       #   matrix, local petrographic group (~1 s per sample)
+```
+
+Without `--details`, `lcp_site_id` is matched by site name against the site list. `--details` records are cached in `data/cache/petrographics/`, so an interrupted run resumes. Vessel records (`/vessels/{id}.json`: ware, shape, context) are public too - a later step.
+
+The site list now also has a `local_geology` column (filled for about a quarter of the sites).
+
+## Reports (work now, offline, from the site list)
+
+**1. Sites within a radius** — `scripts/nearby_sites.py`
+Input: a site name (English, or Hebrew via `data/site_aliases.csv`), an LCP id, or coordinates (decimal lat/lng, degrees-minutes-seconds, Israel TM Grid, or the old Israel grid / 8-digit map ref). Output in `reports/`: an HTML report (map sketch, periods at the nearby sites, the list by distance and direction), a CSV for Excel and a GeoJSON for QGIS.
+
+```
+python scripts/nearby_sites.py "Tel Shadud"              # 10 km by default
+python scripts/nearby_sites.py "תל שדוד" --radius 15
+python scripts/nearby_sites.py "228000 727000"           # ITM coordinates
+python scripts/nearby_sites.py "Tel Shadud" --period "Iron Age II"
+python scripts/nearby_sites.py "Tel Shadud" --refresh yes   # download the site list again first (seconds)
+python scripts/nearby_sites.py "Tel Shadud" --refresh full  # download everything again (~6-7 minutes)
+```
+
+Both reports take `--refresh no/yes/full`:
+
+| Value | What it does | Time |
+|---|---|---|
+| `no` (default) | uses the local site list, no network | instant |
+| `yes` | downloads the site list again (one request: names, regions, periods); site records already in `data/cache/` (coordinates, alternate names) are kept, only new sites are fetched | a few seconds |
+| `full` | downloads everything again, including every site record — picks up corrected coordinates | **about 6-7 minutes**, more as the LCP grows |
+
+With `yes` or `full` the old `lcp_sites_*.csv` / `.geojson` are moved to `data/backup/<name>_<YYYYMMDD-HHMMSS>` (also when running `extract_sites.py` directly). If the download fails, the existing file is kept and used.
+
+**2. Finds by stratum and square** — `scripts/site_finds.py`
+The LCP does not record excavation squares, so this reads the excavation's own finds registry (.xlsx/.csv; Hebrew or English column names, e.g. ריבוע, שכבה, לוקוס, סל, תקופה, חומר, טיפוס, כמות). Output: an HTML report (stratum × square matrix, materials per stratum, the finds in every square of every stratum) and a CSV.
+
+```
+python scripts/site_finds.py "Tel Shadud" --finds "path/to/registry.xlsx"
+python scripts/site_finds.py "Tel Shadud"     # reads data/finds/tel-shadud/*.xlsx|csv
+```
+Reports are in English. Input can be Hebrew: registry column headers (ריבוע, שכבה, לוקוס...) and site names via `data/site_aliases.csv` are recognised; values inside the registry appear in the report as written.
+
+Blank registry template: `data/finds/TEMPLATE_finds_registry.csv`. Excel files need `pip install openpyxl`.
 
 ## Documents
 
@@ -29,10 +87,11 @@ Design stage. No code yet. Blocked on getting an LCP API key.
 | [docs/05-clay-source-divergence.md](docs/05-clay-source-divergence.md) | Module: detecting changes in shared clay sources between neighbouring sites (possible conflict indicator) |
 | [docs/06-unpublished-excavations-gap.md](docs/06-unpublished-excavations-gap.md) | Module: cross-referencing IAA excavation records with the LCP to find excavated sites whose ceramics are missing |
 | [docs/07-site-period-conflicts.md](docs/07-site-period-conflicts.md) | Module: periods the LCP records for a site that the IAA does not — conflicts to check. **Build before 06** (shares site matching + period crosswalk) |
+| [docs/08-multi-source-materials-instruments.md](docs/08-multi-source-materials-instruments.md) | (Hebrew) Proposal: sources beyond the LCP (IAA, university sites, articles), materials beyond ceramics (stone, flint, shells, metals, glass), report structure, three confidence levels, portable instruments |
 
 ## Next steps
 
-1. Request an API key from the LCP editors (Editors/Contact page), mentioning the excavation project; check the LCP terms of service on bulk download.
+1. ~~Site list~~ done without a key (see Status). Request an API key from the LCP editors (Editors/Contact page), mentioning the excavation project; check the LCP terms of service on bulk download.
 2. Build a prototype report for one site using hand-collected data, to settle the design with the team.
 3. Build the data snapshot + report generator once the key arrives.
 
