@@ -1,0 +1,1042 @@
+﻿eamena_id,country,admin_division,name,lat,lng,dist_to_border_km,periods,subperiods,site_type,condition,url
+EAMENA-0185127,Jordan,,,32.10394,35.53540,0.1,Unknown Period,,Bridge,Destroyed,https://database.eamena.org/report/4798a173-d9ce-4eb2-b2c9-aa1ea8b47fd7
+EAMENA-0117507,Lebanon,,,33.09687,35.48384,0.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/9e17362b-3d6e-4071-9077-b1835761910b
+EAMENA-0117504,Lebanon,,,33.10645,35.48854,0.2,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/16f2845e-efe3-4f04-aa0f-87a20b15309c
+EAMENA-0184426,Jordan,,,32.67254,35.60438,0.3,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/aaa7cece-eb9b-4c64-9bcd-fd335cf87b95
+EAMENA-0117476,Lebanon,,,33.11105,35.48753,0.4,Unknown Period,,Field System; Enclosure,Poor,https://database.eamena.org/report/4b431242-f070-4ce4-92ea-7d8f8bab9ff7
+EAMENA-0117530,Lebanon,,,33.07654,35.41184,0.5,Unknown Period,,Field System,Poor,https://database.eamena.org/report/5c139d70-eb03-4b45-a9ff-b61a1cc4809c
+EAMENA-0274236,Lebanon,,,33.08066,35.42254,0.5,,,,,https://database.eamena.org/report/b7694104-a763-4c54-8133-3013dff23426
+EAMENA-0116875,Lebanon,,,33.09293,35.19185,0.5,Unknown Period,,Building/Enclosure,Fair,https://database.eamena.org/report/275968e5-0993-44b6-831a-918a6489aa4c
+EAMENA-0117503,Lebanon,,,33.10463,35.48290,0.5,Unknown Period,,Field System; Terrace/Retaining Wall,Fair,https://database.eamena.org/report/95e6e092-1668-486e-8908-3e6a73a6af1a
+EAMENA-0117527,Lebanon,,,33.07489,35.40429,0.6,Unknown Period,,Field System,Fair,https://database.eamena.org/report/7c71441d-8b80-4330-a8ee-d2540e8cc7e1
+EAMENA-0274237,Lebanon,,,33.15440,35.50572,0.7,,,,,https://database.eamena.org/report/7a5b1db6-05c9-43fd-91e6-0631fa90a4eb
+EAMENA-0123204,Jordan,,,32.31773,35.57179,0.7,Neolithic; Chalcolithic,"Neolithic, Late/Ceramic/Pottery",Basin/Tank; House/Dwelling; Unknown; Settlement/Habitation Site; Hearth/Oven,Fair,https://database.eamena.org/report/5612b80d-0de7-4c22-a39c-754bd2a60fa4
+EAMENA-0117418,Lebanon,,,33.13917,35.49897,0.8,Unknown Period,,Road/Track; Field System; Terrace/Retaining Wall; Wadi Wall,Fair,https://database.eamena.org/report/20776972-d85a-401c-bc7c-b1a9745e5ca5
+EAMENA-0117520,Lebanon,,,33.09018,35.44244,0.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/ba745734-b3f0-4ed3-9680-c437aa6b969a
+EAMENA-0116874,Lebanon,,,33.09274,35.14771,0.8,Islamic; Classical/Pre-Islamic,"Islamic, Middle; Islamic, Late; Byzantine",Unknown,Unknown,https://database.eamena.org/report/5d2ff5d3-1751-417f-a5f7-c407ede4e371
+EAMENA-0117529,Lebanon,,,33.07769,35.40690,0.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/f2283ebb-d9c0-48da-9503-8e3698468796
+EAMENA-0117488,Lebanon,,,33.10924,35.27581,1.0,Classical/Pre-Islamic; Islamic,"Byzantine; Islamic, Middle",Unknown,Unknown,https://database.eamena.org/report/cde79f11-0388-4a43-9d5f-9395681da8ed
+EAMENA-0117452,Lebanon,,,33.13555,35.49304,1.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/0c11230b-e217-442a-8cec-f1fe5a4d7375
+EAMENA-0117531,Lebanon,,,33.06624,35.34653,1.1,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/7d092c2d-71d1-4d28-b3d5-8e617781e2a0
+EAMENA-0117522,Lebanon,,,33.08254,35.41184,1.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/ae48c026-1df7-41e4-a632-d7857279f430
+EAMENA-0185514,Jordan,,,32.10391,35.54684,1.1,Classical/Pre-Islamic; Iron Age,"Byzantine; Iron Age 2; Roman Imperial, Late",Tell,Unknown,https://database.eamena.org/report/e3473be0-14c1-44fa-8c7d-74e6b0270dc3
+EAMENA-0231123,Jordan,Amman,,32.10381,35.54684,1.1,,,,,https://database.eamena.org/report/a829d618-bdae-4cbc-a1da-69d2c68940a4
+EAMENA-0185082,Jordan,,,32.71906,35.72284,1.1,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/a7f8c7fc-24e8-4162-a932-a7d7879d80a8
+EAMENA-0117416,Lebanon,,,33.14789,35.49858,1.2,Unknown Period,,Field System,Fair,https://database.eamena.org/report/879ea289-f3c4-4528-811c-e8b47f170a63
+EAMENA-0117379,Lebanon,,,33.15704,35.50013,1.2,Unknown Period,,Enclosure; Field System,Fair,https://database.eamena.org/report/a92aabaf-61d7-47c5-a09c-d010c6fbe37a
+EAMENA-0117309,Lebanon,,,33.19323,35.50269,1.3,Unknown Period,,Field System,Poor,https://database.eamena.org/report/9f0ddc01-2476-461f-9770-e38e66c552fc
+EAMENA-0117355,Lebanon,,,33.17958,35.50124,1.3,Unknown Period,,Field System,Fair,https://database.eamena.org/report/19d5260b-2d0d-4ef1-b565-8af49bba0d05
+EAMENA-0117526,Lebanon,,,33.07982,35.39680,1.4,Chalcolithic; Neolithic,"Neolithic, Late/Ceramic/Pottery",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/ca1ae6d3-808f-472c-9da1-1a4b327bdbe6
+EAMENA-0117419,Lebanon,,,33.13844,35.49063,1.4,Unknown Period,,Field System; Clearance Pile,Poor,https://database.eamena.org/report/37fb3f54-cacc-4dfb-bb5f-f1f44f255a15
+EAMENA-0117508,Lebanon,,,33.09967,35.46921,1.4,Unknown Period,,Terrace/Retaining Wall; Field System; Farm,Poor,https://database.eamena.org/report/982e0469-7a58-4206-96b4-a7f64bedb3b2
+EAMENA-0117502,Lebanon,,,33.10861,35.47433,1.5,Unknown Period,,Road/Track; Terrace/Retaining Wall; Field System; Clearance Pile,Fair,https://database.eamena.org/report/c33294d5-b869-4f3a-8c8e-1ee488a81286
+EAMENA-0117509,Lebanon,,,33.09862,35.44566,1.5,Unknown Period,,Field System,Fair,https://database.eamena.org/report/e7d1125d-4de6-442e-b3c3-3ac8924f5b80
+EAMENA-0117417,Lebanon,,,33.14500,35.49256,1.6,Unknown Period,,Terrace/Retaining Wall; Clearance Pile; Field System,Fair,https://database.eamena.org/report/0c0da94f-df30-4795-845b-4e8a875fb227
+EAMENA-0117524,Lebanon,,,33.08659,35.32849,1.6,Unknown Period,,Wadi Wall,Poor,https://database.eamena.org/report/36b88c28-4638-4611-ae76-62e596e465a5
+EAMENA-0117377,Lebanon,,,33.16154,35.49670,1.6,Unknown Period,,Field System; Clearance Pile; Terrace/Retaining Wall,Fair,https://database.eamena.org/report/a3466fcd-80eb-444d-b34f-aa3cf315ce6c
+EAMENA-0117378,Lebanon,,,33.16018,35.49634,1.6,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/4b58a9d4-ef29-434d-a1fd-d28f6048f043
+EAMENA-0236318,Syria,,,32.95500,35.90139,1.6,العصر الكلاسيكي/ماقبل الأسلام (الشام/بلاد الرافدين/إيران/شمال اجزيرة العربية/; Islamic,"Roman Imperial; Roman Imperial, Late; Byzantine; إسلامي، متأخر (بعد العباسي) (العراق)",,Very Bad,https://database.eamena.org/report/00b145e6-1899-4552-a522-c8e3e1a13061
+EAMENA-0274208,Lebanon,,,33.08707,35.41036,1.6,,,,,https://database.eamena.org/report/12e1e3f4-5a8d-498c-abae-534dfaa06d6d
+EAMENA-0185463,Jordan,,,31.83815,35.56678,1.7,Islamic; Classical/Pre-Islamic,Byzantine; Roman Imperial,Tomb/Grave/Burial; Church/Chapel,Poor,https://database.eamena.org/report/c77204b5-e72f-469e-9464-214274f06277
+EAMENA-0116871,Lebanon,,,33.10656,35.23262,1.7,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/6f4d33a4-a32c-4ea3-acb2-65f94e561276
+EAMENA-0117331,Lebanon,,,33.18630,35.49811,1.7,Unknown Period,,Field System,Poor,https://database.eamena.org/report/16b7684b-50c3-4c9e-8699-98eae85b36bc
+EAMENA-0185547,Jordan,,,31.83802,35.56713,1.7,Islamic; Classical/Pre-Islamic,"Islamic, Late; Islamic, Early; Byzantine; Roman Imperial",Church/Chapel; Flooring/Mosaic/Paving; Caravanserai/Khan; Inscription/Rock Art/Relief; Tomb/Grave/Burial; Canal; Monastic Complex,Fair,https://database.eamena.org/report/32701025-f376-4e9e-8e4d-a4a1b198869a
+EAMENA-0117354,Lebanon,,,33.17236,35.49636,1.7,Unknown Period,,Field System,Fair,https://database.eamena.org/report/66611b47-723d-409e-a33b-f2eeadda51b9
+EAMENA-0184789,Jordan,,,32.10416,35.55376,1.8,Islamic,"Islamic, Middle; Islamic, Early; Islamic, Late",Unknown,Poor,https://database.eamena.org/report/098ecef7-01e4-4292-a2a1-0cbaf5d0d797
+EAMENA-0274186,Lebanon,,,33.28455,35.58256,1.8,,,,,https://database.eamena.org/report/975adf57-2aee-4066-bf32-17bb87da799b
+EAMENA-0117523,Lebanon,,,33.08531,35.40053,1.8,Unknown Period,,Field System; Terrace/Retaining Wall,Fair,https://database.eamena.org/report/2354bd37-f01e-4648-8f94-31cce96e4f1b
+EAMENA-0117525,Lebanon,,,33.07742,35.36706,1.8,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/6934aa02-b66a-48dd-b6ee-5b93fc1f30d5
+EAMENA-0117307,Lebanon,,,33.20362,35.49815,1.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/5dd9a7e5-abc1-468d-80e1-5c8b24c3b68f
+EAMENA-0117501,Lebanon,,,33.10325,35.46676,1.9,Unknown Period,,Field System,Poor,https://database.eamena.org/report/c0a23aed-f143-4196-90a5-bda84b701c40
+EAMENA-0117308,Lebanon,,,33.19970,35.49763,1.9,Unknown Period,,Field System,Poor,https://database.eamena.org/report/5b446c33-fd24-4088-a485-f45a780db730
+EAMENA-0117451,Lebanon,,,33.13656,35.48435,1.9,Unknown Period,,Field System,Very Bad,https://database.eamena.org/report/8b0eadcd-55ab-41fb-bd1e-e149ee1a023b
+EAMENA-0117466,Lebanon,,,33.11763,35.28877,1.9,Unknown Period,,Field System,Poor,https://database.eamena.org/report/902ed263-e222-46e0-a05c-8be3d180c54e
+EAMENA-0116914,Lebanon,,,33.10950,35.22602,1.9,Unknown Period,,Field System,Fair,https://database.eamena.org/report/97fc1f3a-f79c-487e-9554-067e1eb31ce3
+EAMENA-0117477,Lebanon,,,33.11411,35.47177,1.9,Islamic,"Islamic, Late",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/53fd8650-9553-4d88-b6f8-ad4d92fc85d3
+EAMENA-0117380,Lebanon,,,33.15367,35.49194,1.9,Unknown Period,,Terrace/Retaining Wall; Field System,Poor,https://database.eamena.org/report/f5397858-37f2-493b-bead-8239a5bfbef1
+EAMENA-0117495,Lebanon,,,33.10408,35.45349,2.1,Unknown Period,,Clearance Pile; Field System; Road/Track,Fair,https://database.eamena.org/report/e93fc4cb-6682-475f-896d-de0895b5fd59
+EAMENA-0116873,Lebanon,,,33.10505,35.12713,2.1,Classical/Pre-Islamic; Chalcolithic,Byzantine; Roman Imperial,Unknown,Unknown,https://database.eamena.org/report/2ab5a13d-e8be-4776-8213-3ce1f0a7b372
+EAMENA-0117496,Lebanon,,,33.10456,35.45744,2.1,Unknown Period,,Field System,Poor,https://database.eamena.org/report/1b8bf372-461f-43f0-a965-c95e42e84483
+EAMENA-0117493,Lebanon,,,33.10401,35.44515,2.1,Islamic; Classical/Pre-Islamic,"Islamic, Middle; Byzantine",Fort/Fortress/Castle; Settlement/Habitation Site,Fair,https://database.eamena.org/report/2e69593a-e95d-43a3-bdb0-0ee807e0e157
+EAMENA-0116870,Lebanon,,,33.10910,35.19110,2.1,Unknown Period,,Farm; Clearance Pile; Building,Fair,https://database.eamena.org/report/e123c9de-10d9-45cb-9062-b061f9c9a7ee
+EAMENA-0117382,Lebanon,,,33.15029,35.48850,2.2,Unknown Period,,Field System,Fair,https://database.eamena.org/report/dd410d4d-ad1d-4da6-9684-fe51f826f5f6
+EAMENA-0116872,Lebanon,,,33.10393,35.18002,2.2,Bronze Age; Islamic,"Early Bronze Age; Islamic, Late; Middle Bronze Age",Unknown,Unknown,https://database.eamena.org/report/94ac791b-37b1-484b-9764-45aaf439330d
+EAMENA-0116910,Lebanon,,,33.11448,35.20597,2.2,Unknown Period,,Field System,Poor,https://database.eamena.org/report/fa303c80-8370-40ce-8e71-28bd8c96086e
+EAMENA-0117518,Lebanon,,,33.08995,35.40272,2.2,Unknown Period,,Field System,Poor,https://database.eamena.org/report/3cf54f42-e6b6-458a-ad6b-1d5ad9bf4973
+EAMENA-0117286,Lebanon,,,33.20894,35.49436,2.2,Unknown Period,,Field System; Farm,Fair,https://database.eamena.org/report/e1e3a5ad-e969-45d2-99ee-49cd510f68ea
+EAMENA-0117227,Lebanon,,,33.23265,35.49893,2.3,Unknown Period,,Enclosure,Destroyed,https://database.eamena.org/report/332a3f26-3238-42df-b8bb-2003c8ce0125
+EAMENA-0116913,Lebanon,,,33.11188,35.23442,2.3,Unknown Period,,Field System,Poor,https://database.eamena.org/report/3a14df4a-3303-4ff8-8f41-0d042ff1ae0e
+EAMENA-0117353,Lebanon,,,33.18094,35.49131,2.3,Unknown Period,,Farm; Field System; Road/Track,Fair,https://database.eamena.org/report/2f81b23d-3666-42a4-b621-df6c297e88c9
+EAMENA-0117321,Lebanon,,,33.20784,35.49405,2.3,Unknown Period,,Farm Building,Poor,https://database.eamena.org/report/cc3dc94e-595a-46da-8afa-8363f34257d6
+EAMENA-0185603,Jordan,,,32.13041,35.57543,2.3,Islamic; Bronze Age; Iron Age; Contemporary Islamic,"Islamic, Middle; Islamic, Late; Iron Age 2; Contemporary Islamic, Modern",House/Dwelling,Fair,https://database.eamena.org/report/7635a7be-9c15-4fe2-bc1c-c99f18390488
+EAMENA-0117465,Lebanon,,,33.12124,35.28886,2.3,Classical/Pre-Islamic,Post-Achaemenid/Hellenistic/Seleucid; Roman Imperial,Unknown,Unknown,https://database.eamena.org/report/14221023-b278-4aa7-8dce-2b7fd448014f
+EAMENA-0117487,Lebanon,,,33.11110,35.31100,2.3,Classical/Pre-Islamic; Islamic,"Roman Imperial; Islamic, Middle",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/636da9d5-ba09-450a-a9b5-2ed9930ac3ef
+EAMENA-0117498,Lebanon,,,33.10909,35.46470,2.3,Unknown Period,,Wadi Wall; Field System,Good,https://database.eamena.org/report/232e0194-7d00-4343-8bfc-1f14c5a99d87
+EAMENA-0116865,Lebanon,,,33.11362,35.22279,2.3,Unknown Period,,Building; Enclosure; Farm; Road/Track,Fair,https://database.eamena.org/report/8ba44ddd-7c3d-4357-9dce-5025d2a47fd0
+EAMENA-0117304,Lebanon,,,33.20305,35.49286,2.3,Unknown Period,,Field System,Fair,https://database.eamena.org/report/77476018-8fbd-4e56-ba68-3f84c19236fa
+EAMENA-0117467,Lebanon,,,33.12216,35.28632,2.3,Unknown Period,,Field System; Terrace/Retaining Wall,Poor,https://database.eamena.org/report/c0b1e2de-a287-41ca-b8e5-cb10bdbe2f71
+EAMENA-0185553,Jordan,,,31.89382,35.55832,2.4,Bronze Age; Classical/Pre-Islamic,"Early Bronze Age; Roman Imperial, Early",,,https://database.eamena.org/report/0400d491-953e-4788-8ec1-a9f30437d0b8
+EAMENA-0117478,Lebanon,,,33.11277,35.46572,2.4,Unknown Period,,Field System,Fair,https://database.eamena.org/report/265621df-c6d4-4b2b-a8cc-d11e41117d35
+EAMENA-0117242,Lebanon,,,33.21566,35.49346,2.4,Unknown Period,,Field System,Good,https://database.eamena.org/report/08b19aa6-c567-4c09-978c-d5eea708f20b
+EAMENA-0116915,Lebanon,,,33.10647,35.16812,2.4,Unknown Period,,Field System,Poor,https://database.eamena.org/report/14b250f3-795c-4585-8864-958216777f8e
+EAMENA-0117462,Lebanon,,,33.11703,35.25220,2.4,Unknown Period,,Field System,Destroyed,https://database.eamena.org/report/142e4c87-815c-410b-b766-5365ef682bd7
+EAMENA-0117492,Lebanon,,,33.10333,35.43361,2.4,Unknown Period,,Field System,Very Bad,https://database.eamena.org/report/6cb880e5-e6e9-478a-809c-091d1b1db817
+EAMENA-0185455,Jordan,,,32.14235,35.58053,2.4,Bronze Age,Early Bronze Age 2,Tell,Poor,https://database.eamena.org/report/046d8439-9df8-406d-bc07-ec91dccfdd83
+EAMENA-0117537,Lebanon,,,33.09425,35.40821,2.4,Palaeolithic,,Unknown,Unknown,https://database.eamena.org/report/5b0e5ef4-3eae-41eb-b0da-075e742ad87d
+EAMENA-0117228,Lebanon,,,33.23046,35.49552,2.5,Unknown Period,,Field System,Fair,https://database.eamena.org/report/75a29775-d12e-44eb-9bf6-8a3c5f23fdf7
+EAMENA-0117510,Lebanon,,,33.09681,35.41428,2.5,Unknown Period; Neolithic,"Neolithic, Late/Ceramic/Pottery",Settlement/Habitation Site; Field System,Fair,https://database.eamena.org/report/c8e56ea9-50c8-46e5-a05d-8adae47e18c3
+EAMENA-0185386,Jordan,,,32.15623,35.58590,2.5,Unknown Period,,Unknown,Poor,https://database.eamena.org/report/32506d69-cc7b-41fb-9baa-64856c06d337
+EAMENA-0117519,Lebanon,,,33.09406,35.40614,2.5,Unknown Period,,Field System,Fair,https://database.eamena.org/report/89f20f97-9655-4e0b-a754-42f923e0baa3
+EAMENA-0117330,Lebanon,,,33.19030,35.48969,2.5,Unknown Period,,Clearance Pile; Field System,Fair,https://database.eamena.org/report/a6807f31-1e44-40a3-b63e-89111a6faad6
+EAMENA-0116912,Lebanon,,,33.11678,35.24706,2.5,Unknown Period,,Field System,Poor,https://database.eamena.org/report/932c08e8-7ba0-4f9f-9edf-3debc13f1a5c
+EAMENA-0117449,Lebanon,,,33.12859,35.47258,2.5,Unknown Period,,Field System,Fair,https://database.eamena.org/report/fd60db81-7ed4-400a-8829-6c7291ab8ef7
+EAMENA-0117303,Lebanon,,,33.20583,35.49078,2.6,Unknown Period,,Field System,Fair,https://database.eamena.org/report/c6a2eb6e-864f-4a6d-a873-3f564c797b0f
+EAMENA-0116869,Lebanon,,,33.10956,35.12556,2.6,Unknown Period,,Unknown,Destroyed,https://database.eamena.org/report/08ac8e13-f552-40c8-af09-ca0d07180387
+EAMENA-0116866,Lebanon,,,33.11622,35.22078,2.6,Unknown Period,,Field System,Good,https://database.eamena.org/report/b5b6f72c-d622-4579-8b6b-f286b26a791f
+EAMENA-0117310,Lebanon,,,33.19483,35.48951,2.6,Unknown Period,,Field System,Fair,https://database.eamena.org/report/9ed49693-11c5-458f-9234-6cba9ebede70
+EAMENA-0117500,Lebanon,,,33.10939,35.46141,2.6,Unknown Period,,Enclosure,Good,https://database.eamena.org/report/2981bde2-07e1-4488-b25f-53d68e9aa8a8
+EAMENA-0117511,Lebanon,,,33.09600,35.40893,2.6,Unknown Period,,Field System,Fair,https://database.eamena.org/report/872fe245-d6d9-41e5-ade1-7b161a78c2b1
+EAMENA-0116911,Lebanon,,,33.11556,35.23119,2.7,Unknown Period,,Field System,Fair,https://database.eamena.org/report/0e21bfc8-87eb-4a7a-96e3-03aa138e4d8a
+EAMENA-0117329,Lebanon,,,33.19335,35.48795,2.7,Unknown Period,,Wadi Wall,Fair,https://database.eamena.org/report/ed870d32-3370-42f6-98c4-ebee0f369029
+EAMENA-0138645,Jordan,,,29.54718,34.98027,2.7,Iron Age,Iron Age 2,Caravanserai/Khan; Tell,Fair,https://database.eamena.org/report/58ff3706-987a-4ae0-92f2-e00552da2689
+EAMENA-0185354,Jordan,,,32.14438,35.58532,2.7,Islamic,"Islamic, Late",Tell,Poor,https://database.eamena.org/report/d65d3269-9b31-4917-b6d1-70378ee14575
+EAMENA-0184752,Jordan,,,29.54709,34.98041,2.7,Chalcolithic,"Chalcolithic, Late",Boundary/Barrier; Building,Poor,https://database.eamena.org/report/67cf60a7-7d1e-45a2-9fc6-61f44a33aa6f
+EAMENA-0179831,Jordan,,,29.54709,34.98041,2.7,Chalcolithic,"Chalcolithic, Late",Building; Boundary/Barrier,Poor,https://database.eamena.org/report/ec123e56-38d3-11eb-9c61-02e7594ce0a0
+EAMENA-0184752,Jordan,,,29.54709,34.98041,2.7,Chalcolithic,"Chalcolithic, Late",Boundary/Barrier; Building,Poor,https://database.eamena.org/report/0a6528da-3985-11eb-9c61-02e7594ce0a0
+EAMENA-0184752,Jordan,,,29.54709,34.98041,2.7,Chalcolithic,"Chalcolithic, Late",Boundary/Barrier; Building,Poor,https://database.eamena.org/report/b7c8a362-38db-11eb-9c61-02e7594ce0a0
+EAMENA-0117287,Lebanon,,,33.20796,35.48920,2.7,Unknown Period,,Clearance Pile; Field System,Fair,https://database.eamena.org/report/0388f31a-9ce0-4e05-a968-b1b3788f450a
+EAMENA-0117450,Lebanon,,,33.13270,35.47219,2.7,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/a3b7d314-4c31-415b-8ec7-609ba926876a
+EAMENA-0117420,Lebanon,,,33.14110,35.47644,2.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/00b36ced-8def-4aa7-8b39-e3ef3f8819e4
+EAMENA-0117475,Lebanon,,,33.12194,35.46592,2.8,Unknown Period,,Field System; Terrace/Retaining Wall; Road/Track,Poor,https://database.eamena.org/report/b021019b-63f6-4daf-b2e2-2364f6c5d569
+EAMENA-0185860,Jordan,,,32.14293,35.58551,2.8,Chalcolithic; Bronze Age,Early Bronze Age; Middle Bronze Age,Tell,Unknown,https://database.eamena.org/report/d1f180f9-d896-4251-9809-4490708d3ede
+EAMENA-0117332,Lebanon,,,33.18571,35.48570,2.8,Unknown Period,,Clearance Pile; Field System; Wadi Wall,Fair,https://database.eamena.org/report/1641edc6-58cf-4fe7-82a8-c5ce01e87d6e
+EAMENA-0117415,Lebanon,,,33.14901,35.47980,2.8,Unknown Period,,Terrace/Retaining Wall; Enclosure; Field System,Poor,https://database.eamena.org/report/71a4508c-9c7d-489c-a036-79dd40fab86c
+EAMENA-0117514,Lebanon,,,33.09762,35.33613,2.9,Classical/Pre-Islamic; Islamic,"Roman Imperial; Byzantine; Islamic, Late",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/f756c565-4210-4e46-8b31-986fff42baa9
+EAMENA-0117305,Lebanon,,,33.19961,35.48693,2.9,Unknown Period,,Field System,Poor,https://database.eamena.org/report/c089d124-b3c8-4a33-b9b7-6cae534c4189
+EAMENA-0117479,Lebanon,,,33.11366,35.46024,2.9,Unknown Period,,Field System,Good,https://database.eamena.org/report/2992e76e-c9cb-450b-82af-cf11facbd363
+EAMENA-0117463,Lebanon,,,33.12170,35.25225,2.9,Unknown Period,,Field System,Poor,https://database.eamena.org/report/d11bfa47-8acf-493b-a0e5-d8e3d85e9c7b
+EAMENA-0117461,Lebanon,,,33.12561,35.26986,2.9,Unknown Period,,Field System,Fair,https://database.eamena.org/report/f37f3b84-a8ae-492b-86e9-069431b95569
+EAMENA-0117513,Lebanon,,,33.09490,35.39622,3.0,Unknown Period,,Field System,Fair,https://database.eamena.org/report/3da5c300-89f9-4238-a6cd-3aac92b619fa
+EAMENA-0265135,Lebanon,,,33.19411,35.48511,3.0,Islamic,"Islamic, Late; Islamic, Late",Fort/Fortress/Castle,,https://database.eamena.org/report/f35091d5-463f-45ed-a13f-36d09fd6c2e0
+EAMENA-0185497,Jordan,,,31.96341,35.57110,3.0,Classical/Pre-Islamic; Islamic,"Byzantine; Islamic, Late; Islamic, Late",Unknown,Poor,https://database.eamena.org/report/0204e4f3-5335-4eec-a477-54c71420d130
+EAMENA-0117285,Lebanon,,,33.21951,35.48677,3.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/95c16dec-ef20-49cb-8e9b-5fc1629803da
+EAMENA-0117453,Lebanon,,,33.12667,35.46441,3.1,Unknown Period,,Clearance Pile; Field System; Terrace/Retaining Wall,Fair,https://database.eamena.org/report/fbc5b504-abf3-4462-b02b-b96b6dc3802b
+EAMENA-0117480,Lebanon,,,33.11442,35.45677,3.2,Unknown Period,,Field System; Terrace/Retaining Wall,Good,https://database.eamena.org/report/e7c9f062-3cdd-407a-9392-81e4359e7d9d
+EAMENA-0117333,Lebanon,,,33.18123,35.48137,3.2,Unknown Period,,Wadi Wall; Field System,Fair,https://database.eamena.org/report/d0d0d881-3752-4b1f-96e8-b7e8fa90b8cd
+EAMENA-0117352,Lebanon,,,33.17471,35.48053,3.2,Unknown Period,,Field System,Fair,https://database.eamena.org/report/ee07e0ba-55c6-4873-889e-607a006b8bcd
+EAMENA-0184616,Jordan,,,31.82426,35.57857,3.2,Islamic; Classical/Pre-Islamic,"Islamic, Late; Post-Achaemenid/Hellenistic/Seleucid",Reservoir/Birka,Unknown,https://database.eamena.org/report/d80ec4a2-b468-4fbb-b093-81d8eec43ad3
+EAMENA-0116864,Lebanon,,,33.12358,35.20148,3.2,Unknown Period,,Field System; Building/Enclosure,Fair,https://database.eamena.org/report/b2cfb083-2d15-4c61-a51f-234c447688bd
+EAMENA-0117414,Lebanon,,,33.14817,35.47429,3.3,Unknown Period,,Terrace/Retaining Wall; Field System,Poor,https://database.eamena.org/report/b97a5739-cbeb-469a-ab2a-5733682e4894
+EAMENA-0117448,Lebanon,,,33.12838,35.46345,3.3,Unknown Period,,Field System,Fair,https://database.eamena.org/report/4aef44aa-215a-439f-9c45-04cff02d4b93
+EAMENA-0274198,Lebanon,,,33.41338,35.85566,3.3,,,,,https://database.eamena.org/report/d07c5b47-0279-48bd-bcb0-ce2bea8ba5ed
+EAMENA-0117512,Lebanon,,,33.09961,35.39922,3.3,Chalcolithic; Neolithic,"Chalcolithic, Early; Neolithic, Late/Ceramic/Pottery",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/88c6cd68-cb8d-41c8-8dbe-72991ed9e1a1
+EAMENA-0117241,Lebanon,,,33.22293,35.48401,3.3,Unknown Period,,Field System; Enclosure,Fair,https://database.eamena.org/report/8cc88581-6d0e-43bc-b59c-4c15a0b3b183
+EAMENA-0116863,Lebanon,,,33.12095,35.18947,3.3,Unknown Period,,Settlement/Habitation Site,Fair,https://database.eamena.org/report/3e76f4f6-f00a-4785-8c66-09cada097a3f
+EAMENA-0185818,Jordan,,,31.98694,35.57138,3.3,Classical/Pre-Islamic,Roman Imperial; Byzantine,Temple/Sanctuary/Shrine,Unknown,https://database.eamena.org/report/e6f47e4d-db16-4c1a-9419-4e0d9fe2815e
+EAMENA-0117460,Lebanon,,,33.13034,35.27471,3.3,Unknown Period,,Field System; Road/Track; Terrace/Retaining Wall,Fair,https://database.eamena.org/report/3cd42411-8f0b-4c28-8bfd-980e64a7f8e7
+EAMENA-0117356,Lebanon,,,33.16860,35.47815,3.4,Unknown Period,,Building/Enclosure; Enclosure; Field System; Farm,Fair,https://database.eamena.org/report/55a4bbe9-f99a-40eb-a7e2-a69225178913
+EAMENA-0184899,Jordan,,,31.82753,35.58227,3.4,Classical/Pre-Islamic,Byzantine,Unknown,Poor,https://database.eamena.org/report/de8ad93d-b4fd-4190-9e6b-839e855b0b78
+EAMENA-0116908,Lebanon,,,33.11690,35.12927,3.4,Unknown Period,,Building/Enclosure,Poor,https://database.eamena.org/report/eef5d94c-d70c-4b2e-988d-369672f5a947
+EAMENA-0184770,Jordan,,,32.16415,35.59440,3.4,Islamic,"Islamic, Late",Tell,Poor,https://database.eamena.org/report/5ca82d7e-b431-4c40-bea2-5336fe1db5d1
+EAMENA-0117376,Lebanon,,,33.16529,35.47716,3.4,Unknown Period,,Field System,Fair,https://database.eamena.org/report/aec02acc-5645-469b-87fe-94c6807363ea
+EAMENA-0116867,Lebanon,,,33.11560,35.16826,3.4,Unknown Period,,Building/Enclosure,Poor,https://database.eamena.org/report/881e27fb-547e-4c91-8b57-c857eb66f2bb
+EAMENA-0117288,Lebanon,,,33.20894,35.48154,3.4,Unknown Period,,Field System,Good,https://database.eamena.org/report/d9ba3e16-b6aa-4ebf-ba53-0e6bd81f3e55
+EAMENA-0117481,Lebanon,,,33.10930,35.42268,3.4,Neolithic,"Neolithic, Late/Ceramic/Pottery",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/1917c9ca-ffc6-44f0-ac54-b4aa39531dca
+EAMENA-0117229,Lebanon,,,33.22928,35.48383,3.5,Unknown Period,,Field System,Good,https://database.eamena.org/report/7af15f1a-b752-4631-aa8a-c07b777c7802
+EAMENA-0117517,Lebanon,,,33.09167,35.36175,3.5,Chalcolithic; Neolithic,,Settlement/Habitation Site,Unknown,https://database.eamena.org/report/1bae4cca-9d62-4807-b480-8bfc2e301b29
+EAMENA-0117284,Lebanon,,,33.21560,35.48141,3.5,Unknown Period,,Wadi Wall; Field System,Good,https://database.eamena.org/report/ec9a7561-b7db-4567-9a82-10ad332819b4
+EAMENA-0116909,Lebanon,,,33.11795,35.13397,3.5,Unknown Period,,Building/Enclosure; Field System,Poor,https://database.eamena.org/report/a7e5ef2e-8f13-41bb-b7b8-ceab51f5798c
+EAMENA-0117421,Lebanon,,,33.14430,35.46904,3.5,Unknown Period,,Field System,Fair,https://database.eamena.org/report/b8c43693-6bda-464e-b872-fc69f8509d32
+EAMENA-0117447,Lebanon,,,33.13843,35.46574,3.5,Unknown Period,,Field System; Wadi Wall,Fair,https://database.eamena.org/report/1fd4e7d7-5ac4-4ff7-8dc1-77624c7c1d1d
+EAMENA-0117255,Lebanon,,,33.18913,35.47830,3.6,Unknown Period,,Field System; Wadi Wall; Enclosure; Farm; Building,Poor,https://database.eamena.org/report/28c12f5a-5a7b-4ac2-a84a-9be2dacf1c32
+EAMENA-0117302,Lebanon,,,33.20060,35.47940,3.6,Unknown Period,,Field System,Poor,https://database.eamena.org/report/9e2d826c-b116-4af3-8d33-4b615b6c8d6f
+EAMENA-0184700,Jordan,,,31.77720,35.59469,3.6,Islamic,"Islamic, Early; Islamic, Late",Flooring/Mosaic/Paving,Poor,https://database.eamena.org/report/d5b1de01-6f52-477d-9f93-d68e8b20fa38
+EAMENA-0116868,Lebanon,,,33.11867,35.13818,3.6,Classical/Pre-Islamic; Chalcolithic,Byzantine; Roman Imperial,Unknown,Unknown,https://database.eamena.org/report/a127ea5c-e7ba-4db2-a06e-cc5f3a9836d5
+EAMENA-0184358,Jordan,,,32.60866,35.61056,3.6,Islamic,"Islamic, Late",Bridge,Very Bad,https://database.eamena.org/report/feaf4ac5-3269-4921-af6a-87060b193be9
+EAMENA-0185824,Jordan,,,32.61713,35.61224,3.7,Islamic,"Islamic, Middle; Islamic, Late",Tell,Destroyed,https://database.eamena.org/report/ab1996b6-9758-4c9c-81ee-3e769fdf01e5
+EAMENA-0117301,Lebanon,,,33.20482,35.47795,3.7,Unknown Period,,Field System; Farm,Fair,https://database.eamena.org/report/f631e0d9-0f1f-4298-a4d7-44ab5f6d44b3
+EAMENA-0185279,Jordan,,,32.27216,35.60469,3.7,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/626c06c9-c3ef-4aff-8502-bc3b18aca3d3
+EAMENA-0185620,Jordan,,,32.61194,35.61273,3.8,Unknown Period,,Tell,Destroyed,https://database.eamena.org/report/127c8e57-3ebc-481d-9c06-ae9253150ee8
+EAMENA-0185657,Jordan,,,32.27517,35.60323,3.8,Classical/Pre-Islamic; Islamic; Neolithic,"Byzantine; Islamic, Early; Islamic, Late; Neolithic, Early/Aceramic/Pre-Pottery",Unknown,Unknown,https://database.eamena.org/report/2056b254-c250-4894-9aeb-b06fb422957d
+EAMENA-0117438,Lebanon,,,33.13444,35.27370,3.8,Unknown Period,,Road/Track; Clearance Pile; Field System,Fair,https://database.eamena.org/report/5089f14f-8e48-40d2-91d0-0159e517129e
+EAMENA-0117482,Lebanon,,,33.11189,35.41923,3.8,Unknown Period,,Wadi Wall; Field System,Fair,https://database.eamena.org/report/19d0853f-0577-4495-b064-4c8574b8d2b7
+EAMENA-0184894,Jordan,,,32.60865,35.61293,3.9,Classical/Pre-Islamic,"Byzantine; Roman Imperial, Early",Tomb/Grave/Burial,Very Bad,https://database.eamena.org/report/3b5da648-58a9-4cc8-9e9d-dabb0d220489
+EAMENA-0116862,Lebanon,,,33.12115,35.13180,3.9,Islamic,"Islamic, Middle; Islamic, Late; Islamic, Early",Fort/Fortress/Castle,Good,https://database.eamena.org/report/0c2ab9af-5e0a-4262-85d8-1e10e736c1f3
+EAMENA-0184562,Jordan,,,32.61157,35.61376,3.9,Unknown Period,,Unknown,Destroyed,https://database.eamena.org/report/08515373-ca55-4ca2-a3ce-d3bc387a17d2
+EAMENA-0184933,Jordan,,,32.32893,35.60275,3.9,Unknown Period,,Settlement/Habitation Site,Fair,https://database.eamena.org/report/d9cc094d-59b4-4692-8f21-cf917003cf74
+EAMENA-0117413,Lebanon,,,33.14976,35.46752,3.9,Unknown Period,,Enclosure; Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/54902787-8b11-4147-a7c2-6bb14787ee69
+EAMENA-0185816,Jordan,,,32.27279,35.60630,3.9,Bronze Age; Classical/Pre-Islamic,"Roman Imperial, Early; Roman Imperial, Late; Byzantine",Tell,Unknown,https://database.eamena.org/report/a6bfb4d0-ae07-4ec4-8646-54b79a111ebe
+EAMENA-0185124,Jordan,,,32.61072,35.61414,3.9,Islamic; Classical/Pre-Islamic; Chalcolithic,"Islamic, Late; Islamic, Middle; Byzantine",Tell,Destroyed,https://database.eamena.org/report/40f6f149-554c-404c-aa1c-f49520a966cf
+EAMENA-0185571,Jordan,,,32.61695,35.61503,4.0,Unknown Period,,Tomb/Grave/Burial,Very Bad,https://database.eamena.org/report/704171db-7b73-44c4-afc0-1826a756961f
+EAMENA-0117489,Lebanon,,,33.10276,35.38971,4.0,Chalcolithic; Neolithic,"Neolithic, Late/Ceramic/Pottery",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/0fc6fecd-d8a9-4ae1-a29e-cf9519e2196f
+EAMENA-0160154,Jordan,,,32.44881,35.61409,4.0,Chalcolithic; Neolithic; Iron Age; Bronze Age; Classical/Pre-Islamic; Islamic,"Chalcolithic, Early; Neolithic, Late/Ceramic/Pottery, Early; Iron Age 1; Late Bronze Age; Middle Bronze Age; Early Bronze Age; Roman Imperial; Iron Age 2; Neolithic, Late/Ceramic/Pottery, Late; Byzantine; Islamic, Early",Building; Temple/Sanctuary/Shrine; Tell; Settlement/Habitation Site,,https://database.eamena.org/report/fcdd768d-c666-46a8-bf06-42b828104fdb
+EAMENA-0117283,Lebanon,,,33.21973,35.47643,4.0,Unknown Period,,Settlement/Habitation Site,Poor,https://database.eamena.org/report/5678f3de-49b8-4bef-abe6-573bf2b96156
+EAMENA-0184471,Jordan,,MAUSOLEUM; المقبرة الملكية,32.65634,35.67117,4.0,Classical/Pre-Islamic,Roman Imperial,Tomb/Grave/Burial,Good,https://database.eamena.org/report/ff8224d5-7299-4414-af7c-c1cfaf30add7
+EAMENA-0231146,Jordan,Sistan and Baluchestan,,32.45271,35.61521,4.0,Islamic,,Government/Administrative Building,,https://database.eamena.org/report/94ba9bed-f1eb-40ce-b031-6387ce06fc82
+EAMENA-0117474,Lebanon,,,33.11928,35.43400,4.1,Classical/Pre-Islamic; Islamic; Chalcolithic,"Post-Achaemenid/Hellenistic/Seleucid; Roman Imperial; Byzantine; Islamic, Middle; Islamic, Late",Unknown,Unknown,https://database.eamena.org/report/b07f7522-b103-4ebb-aa17-90c1e26943d3
+EAMENA-0185060,Jordan,,BATHS,32.65746,35.67370,4.1,Classical/Pre-Islamic,Roman Imperial,Bath-house,Good,https://database.eamena.org/report/57b80d51-cef1-45cd-8e97-c5a8263c8439
+EAMENA-0184889,Jordan,,,32.16215,35.60184,4.1,Islamic; Iron Age; Classical/Pre-Islamic,"Islamic, Middle; Iron Age 2; Roman Imperial, Late; Islamic, Late",Unknown,Poor,https://database.eamena.org/report/9e7766d1-ed34-419d-813b-738d3bd03f13
+EAMENA-0184961,Jordan,,THE CARDO,32.65627,35.67205,4.1,Classical/Pre-Islamic,Roman Imperial,Road/Track,Good,https://database.eamena.org/report/b247b783-f553-43ec-abea-40ffbf4c4a8a
+EAMENA-0184898,Jordan,,,31.82939,35.59077,4.1,Islamic,"Islamic, Middle; Islamic, Late",,Good,https://database.eamena.org/report/d75eb80d-0375-48a9-9520-5725b295604a
+EAMENA-0184306,Jordan,,,32.65677,35.67305,4.1,Unknown Period,,Unknown,Good,https://database.eamena.org/report/cf60eacd-1351-4a5c-ae07-cfb3d8d9565a
+EAMENA-0185828,Jordan,,EARLY ROMAN GATE,32.65657,35.67279,4.1,Classical/Pre-Islamic,Roman Imperial,Gateway/Arch/Intersection,Very Bad,https://database.eamena.org/report/2d6b116b-8f93-463d-8125-52323b63ea8a
+EAMENA-0117439,Lebanon,,,33.13665,35.29638,4.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/ecde8b06-09c8-453f-922d-4dae5bd262f8
+EAMENA-0185904,Jordan,,,32.16701,35.60138,4.1,Islamic,"Islamic, Late; Islamic, Middle",Tell,Destroyed,https://database.eamena.org/report/9fecbb86-b6c0-4983-931e-1d0a04a8277e
+EAMENA-0186029,Jordan,,OCTAGON; المبنى المثمن,32.65639,35.67321,4.1,Classical/Pre-Islamic,Roman Imperial,Building,Good,https://database.eamena.org/report/0464d9f1-b223-4707-b2e1-ec478b15b9a4
+EAMENA-0116902,Lebanon,,,33.13068,35.19566,4.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/dd69c7ef-427a-46e4-bdb2-c54a6d54912f
+EAMENA-0117468,Lebanon,,,33.11909,35.33282,4.2,Unknown Period,,Field System; Terrace/Retaining Wall; Enclosure,Fair,https://database.eamena.org/report/c8811e89-5037-4750-9714-f890d5c81141
+EAMENA-0185851,Jordan,,,32.12610,35.59476,4.2,Classical/Pre-Islamic,Byzantine; Roman Imperial,Unknown,Destroyed,https://database.eamena.org/report/e377ba0c-bded-4b0c-8c6e-861b7016f37e
+EAMENA-0185983,Jordan,,,32.59459,35.61542,4.2,Islamic; Classical/Pre-Islamic,"Islamic, Middle; Islamic, Late; Byzantine",Reservoir/Birka; Barrage/Dam,Destroyed,https://database.eamena.org/report/279d98c6-3da8-48bc-be4b-e443452033aa
+EAMENA-0185045,Jordan,,AGORA; FORUM,32.65602,35.67329,4.2,Classical/Pre-Islamic,Roman Imperial,Building,Fair,https://database.eamena.org/report/520accde-10a9-4011-bed6-7eb3176161a0
+EAMENA-0117446,Lebanon,,,33.13797,35.45809,4.2,Unknown Period,,Field System,Poor,https://database.eamena.org/report/744c8745-929c-4d84-95d5-007c07b4f3ef
+EAMENA-0117226,Lebanon,,,33.23645,35.47842,4.2,Unknown Period,,Field System,Fair,https://database.eamena.org/report/c3b3ebb9-41a4-4db1-b625-f4b70ac41015
+EAMENA-0186050,Jordan,,معبد; TEMPLE,32.65657,35.67476,4.2,Classical/Pre-Islamic,Roman Imperial,Temple/Sanctuary/Shrine,Good,https://database.eamena.org/report/7f2be9dd-63a6-4d82-9fe6-5078b5a4fdd1
+EAMENA-0185002,Jordan,,AL-QASR; THE ROMAN BATH,32.65548,35.67330,4.2,Classical/Pre-Islamic,Roman Imperial,Bath-house,Good,https://database.eamena.org/report/2cefe939-3a4a-4d6c-95e9-5f2f72d8c3fb
+EAMENA-0185987,Jordan,,CHURCH; الكنيسة النصف دائرية,32.65686,35.67548,4.2,Classical/Pre-Islamic,Byzantine,Church/Chapel,Fair,https://database.eamena.org/report/bdabe49d-ce69-4d9a-97dc-f6c8f15ba1e9
+EAMENA-0184984,Jordan,,,31.89575,35.57843,4.3,Bronze Age; Classical/Pre-Islamic,"Early Bronze Age; Byzantine; Post-Achaemenid/Hellenistic/Seleucid; Roman Imperial, Early",Tomb/Grave/Burial,Poor,https://database.eamena.org/report/4d2f432f-6bd0-4f8b-92fb-7a2c44308449
+EAMENA-0117412,Lebanon,,,33.14569,35.46115,4.3,Unknown Period,,Field System,Poor,https://database.eamena.org/report/522d1a78-7975-4eea-9581-c8f1482b06c7
+EAMENA-0116901,Lebanon,,,33.13103,35.19207,4.3,Unknown Period,,Wadi Wall,Poor,https://database.eamena.org/report/13e2966e-644c-4867-8ae6-8e25220889cb
+EAMENA-0185598,Jordan,,UMM QAIS,32.65627,35.67551,4.3,Classical/Pre-Islamic,,Settlement/Habitation Site,Good,https://database.eamena.org/report/0880ecf1-71bd-4017-9c5f-39b837b99812
+EAMENA-0134784,Jordan,,,31.89306,35.57949,4.3,Neolithic; Chalcolithic,"Neolithic, Late/Ceramic/Pottery; Chalcolithic, Early",Settlement/Habitation Site,Poor,https://database.eamena.org/report/1b4258e2-28ff-453c-b215-4d4ccabc555e
+EAMENA-0185675,Jordan,,podium monument; منصة المعبد,32.65683,35.67655,4.3,Classical/Pre-Islamic,Roman Imperial,Temple/Sanctuary/Shrine,Good,https://database.eamena.org/report/7505a963-8aa4-49fb-bd23-b37f2e8ff6cd
+EAMENA-0117262,Lebanon,,,33.24580,35.48186,4.3,Unknown Period,,Field System,Poor,https://database.eamena.org/report/24e73600-0f01-477a-a4b3-4cb45eda2c97
+EAMENA-0117263,Lebanon,,,33.22726,35.47428,4.3,Unknown Period,,Field System,Good,https://database.eamena.org/report/ac1f3173-e950-41d5-b159-24d28dbd4a49
+EAMENA-0117436,Lebanon,,,33.13841,35.27054,4.3,Unknown Period,,Field System; Terrace/Retaining Wall,Poor,https://database.eamena.org/report/b844e016-3150-4af5-bbb9-5dfdc12c7cda
+EAMENA-0117230,Lebanon,,,33.22771,35.47393,4.3,Unknown Period,,Enclosure,Fair,https://database.eamena.org/report/9aac2c70-b0a8-4763-83fe-901d6c412dfe
+EAMENA-0117484,Lebanon,,,33.11064,35.40250,4.3,Palaeolithic; Neolithic,,Unknown,Unknown,https://database.eamena.org/report/1e5f7bc2-fcba-441a-a67e-c36da6dd29c1
+EAMENA-0186021,Jordan,,BYZANTINE BATH; الحمامات البيزنطية,32.65645,35.67679,4.3,Classical/Pre-Islamic,Byzantine,Bath-house,Fair,https://database.eamena.org/report/0affb5b1-9f6b-4fb1-80f4-8b6e143ad3e6
+EAMENA-0184534,Jordan,,,32.60464,35.61716,4.3,Unknown Period,,,Destroyed,https://database.eamena.org/report/7eaa4652-354f-41ec-beca-b7a093403875
+EAMENA-0117483,Lebanon,,,33.11464,35.41319,4.3,Unknown Period,,Field System,Poor,https://database.eamena.org/report/eb60ec68-9981-4ab9-a294-0992cbb13a3a
+EAMENA-0186009,Jordan,,,32.17010,35.60309,4.3,Islamic; Classical/Pre-Islamic,Roman Imperial,Farm Building,Destroyed,https://database.eamena.org/report/93cd2414-2495-4635-bf51-7d0986988fda
+EAMENA-0186804,Jordan,,,32.65684,35.67772,4.3,Classical/Pre-Islamic,Roman Imperial,Road/Track,Good,https://database.eamena.org/report/fd6d5908-69ac-479b-9a94-9b80076043b8
+EAMENA-0185884,Jordan,,NYMPHAEUM; سبيل الحوريات,32.65691,35.67784,4.3,Classical/Pre-Islamic,Roman Imperial,Fountain,Good,https://database.eamena.org/report/a7ec9bb7-e2db-40c3-be0e-05590d1bef7e
+EAMENA-0184696,Jordan,,,32.16586,35.60406,4.4,Islamic,"Islamic, Late",Tell,Unknown,https://database.eamena.org/report/b44cc95e-ce78-4cce-aedb-3463b0b3fe83
+EAMENA-0184758,Jordan,,,32.23932,35.61876,4.4,Iron Age; Islamic; Classical/Pre-Islamic; Bronze Age; Unknown Period,"Iron Age 2; Islamic, Late; Byzantine; Post-Achaemenid/Hellenistic/Seleucid; Islamic, Early; Early Bronze Age; Islamic, Middle; Iron Age 1; Roman Imperial, Early",Unknown,Unknown,https://database.eamena.org/report/b30fd962-3c11-4b2b-a13e-9c65ef476b5f
+EAMENA-0117282,Lebanon,,,33.22042,35.47280,4.4,Unknown Period,,Field System,Fair,https://database.eamena.org/report/ed55cf71-cd62-4eae-aeec-8a97767837ed
+EAMENA-0185663,Jordan,,,31.82846,35.59359,4.4,Classical/Pre-Islamic,Roman Imperial,Tell,Unknown,https://database.eamena.org/report/d6b3f289-304d-47c0-98e7-7d0e96f6bde5
+EAMENA-0185295,Jordan,,,31.77754,35.60334,4.4,Bronze Age; Islamic; Classical/Pre-Islamic,"Middle Bronze Age 1; Islamic, Late; Roman Imperial",Tell,Fair,https://database.eamena.org/report/e80590c5-38ff-4326-81f4-b967a9e24430
+EAMENA-0184935,Jordan,,THE CARDO,32.65636,35.67765,4.4,Classical/Pre-Islamic,Roman Imperial,Road/Track,Good,https://database.eamena.org/report/6e239197-3ebb-4696-977a-c5d4c08c32f9
+EAMENA-0116904,Lebanon,,,33.13428,35.20729,4.4,Unknown Period,,Field System,Good,https://database.eamena.org/report/050a4b2f-ce3d-46c7-b442-c8aae47595d2
+EAMENA-0185092,Jordan,,CHURCH & TERRACE; الكنيسة المركزية,32.65643,35.67790,4.4,Classical/Pre-Islamic,Byzantine,Church/Chapel,Good,https://database.eamena.org/report/3d1a4528-a5e6-41bc-bde1-6448dcc41b07
+EAMENA-0184458,Jordan,,السوق التجاري',32.65623,35.67773,4.4,Classical/Pre-Islamic,Roman Imperial,Market/Commercial Unit,Good,https://database.eamena.org/report/228b757f-49c7-442b-a039-194ec10b594e
+EAMENA-0116860,Lebanon,,,33.13174,35.18993,4.4,Unknown Period,,Settlement/Habitation Site,Fair,https://database.eamena.org/report/e252b7c1-ef5c-461d-a020-b490e46c794e
+EAMENA-0136382,Jordan,,,31.28931,35.46615,4.4,,,,,https://database.eamena.org/report/d25cad6d-d7b8-408a-b388-d5304ad65e4c
+EAMENA-0116859,Lebanon,,,33.13094,35.18659,4.5,Unknown Period,,Settlement/Habitation Site; Field System,Fair,https://database.eamena.org/report/d81853ad-cfa1-48c8-aa21-945ca900117c
+EAMENA-0184759,Jordan,,,31.77949,35.60355,4.5,Classical/Pre-Islamic,Byzantine,Unknown,Poor,https://database.eamena.org/report/fb2d3288-26ef-4726-b9ef-106cc81bcc44
+EAMENA-0184860,Jordan,,TEMPLE OF ZEUS; المعبد الهلنستي,32.65712,35.68038,4.5,Classical/Pre-Islamic,Post-Achaemenid/Hellenistic/Seleucid,Temple/Sanctuary/Shrine,Good,https://database.eamena.org/report/ce97e75c-639d-472a-90ae-74306d631ac7
+EAMENA-0185292,Jordan,,WEST THEATER; المسرح الغربي,32.65551,35.67797,4.5,Classical/Pre-Islamic,Roman Imperial,Circus/Hippodrome,Good,https://database.eamena.org/report/e012d182-c28a-4c92-8395-3ac5f7ec1deb
+EAMENA-0185069,Jordan,,,32.22779,35.61874,4.5,Contemporary Islamic; Islamic; Iron Age; Classical/Pre-Islamic; Bronze Age,"First World War; Islamic, Late; Islamic, Middle; Iron Age 2; Byzantine; Early Bronze Age; Second World War; Islamic, Late",Unknown,Unknown,https://database.eamena.org/report/00ee7c63-58a7-4dab-a690-feb52939350f
+EAMENA-0152767,Jordan,,,29.53706,34.99667,4.5,Classical/Pre-Islamic,"Roman Imperial, Late; Roman Imperial, Early; Nabataean",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/c0491cbf-1d08-47c9-aace-862da5376bb2
+EAMENA-0185756,Jordan,,,32.36081,35.61272,4.5,Bronze Age; Islamic; Classical/Pre-Islamic,"Middle Bronze Age 2; Islamic, Late; Islamic, Middle; Byzantine",House/Dwelling,Unknown,https://database.eamena.org/report/74bfd06c-4e2e-44e9-adf6-64ed5b906f66
+EAMENA-0184709,Jordan,,,32.15347,35.60747,4.5,Islamic,"Islamic, Middle; Islamic, Late",Tell,Poor,https://database.eamena.org/report/e0207f23-6d98-405a-bdbd-de3733984a89
+EAMENA-0116903,Lebanon,,,33.13523,35.20052,4.5,Unknown Period,,Field System,Poor,https://database.eamena.org/report/cad62e0e-91ab-437e-8185-2ec7a7bc8d3e
+EAMENA-0185323,Jordan,,,32.37910,35.61225,4.5,Contemporary Islamic; Unknown Period; Islamic; Classical/Pre-Islamic,"Contemporary Islamic, Modern; First World War; Islamic, Early; Roman Imperial, Late; Islamic, Late; Byzantine",House/Dwelling; Well; Tell,Poor,https://database.eamena.org/report/e95f930b-4114-484c-aec3-79b31cd52a90
+EAMENA-0117300,Lebanon,,,33.20282,35.46887,4.6,Unknown Period,,Field System; Farm,Fair,https://database.eamena.org/report/83527d7b-4ffb-415a-8f61-89052a780309
+EAMENA-0185222,Jordan,,مسرح; NORTH THEATER,32.65604,35.68012,4.6,Classical/Pre-Islamic,"Roman Imperial, Late",Circus/Hippodrome,Fair,https://database.eamena.org/report/4195e745-785e-4649-9562-d89f2a3451a4
+EAMENA-0117490,Lebanon,,,33.10740,35.38739,4.6,Unknown Period,,Enclosure,Good,https://database.eamena.org/report/1538df16-c4a2-4743-b9a4-415e9e7f5417
+EAMENA-0184500,Jordan,,EASRERN GATE; HORAN GATE,32.65641,35.68074,4.6,Classical/Pre-Islamic,Roman Imperial,Crossbar Arrangement (Gate),Unknown,https://database.eamena.org/report/2218374e-3cb4-422e-be4e-ee5baeeea8b3
+EAMENA-0116906,Lebanon,,,33.13612,35.24855,4.6,Unknown Period,,Field System,Good,https://database.eamena.org/report/3d8383ef-9f52-40a5-9761-62f30061194c
+EAMENA-0116905,Lebanon,,,33.13406,35.23781,4.6,Unknown Period,,Field System,Fair,https://database.eamena.org/report/28e1a2a3-950e-4260-8cc0-254324020a5d
+EAMENA-0184597,Jordan,,,32.24382,35.62091,4.6,Unknown Period,,Tell,Good,https://database.eamena.org/report/2de321de-b300-43f7-9e4e-278936ade781
+EAMENA-0117374,Lebanon,,,33.16127,35.46392,4.6,Unknown Period,,Wadi Wall; Field System,Fair,https://database.eamena.org/report/59113982-e122-4376-be11-9335f7244a05
+EAMENA-0138646,Jordan,,,29.53603,34.99809,4.7,Classical/Pre-Islamic,"Byzantine; Roman Imperial, Late; Roman Imperial, Early; Nabataean",House/Dwelling,Poor,https://database.eamena.org/report/108eb981-4bf3-46ad-884d-57140dba9bfa
+EAMENA-0184646,Jordan,,,32.33716,35.60685,4.7,Bronze Age; Classical/Pre-Islamic; Neolithic,"Middle Bronze Age; Late Bronze Age; Byzantine; Neolithic, Late/Ceramic/Pottery; Neolithic, Early/Aceramic/Pre-Pottery",Tell,Unknown,https://database.eamena.org/report/96ad81c4-3d9a-41a7-9ff6-017f1a237633
+EAMENA-0117472,Lebanon,,,33.11748,35.41191,4.7,Unknown Period,,Terrace/Retaining Wall; Field System,Poor,https://database.eamena.org/report/b645852e-c92a-4863-9650-6710cf733bc0
+EAMENA-0117383,Lebanon,,,33.15594,35.46167,4.7,Unknown Period,,Field System,Fair,https://database.eamena.org/report/49d801d3-b831-4f44-9210-2e856966e197
+EAMENA-0185299,Jordan,,,32.33940,35.60690,4.7,Neolithic; Bronze Age; Classical/Pre-Islamic,"Neolithic, Early/Aceramic/Pre-Pottery; Roman Imperial, Early; Byzantine; Neolithic, Late/Ceramic/Pottery",Tell; House/Dwelling,Fair,https://database.eamena.org/report/4dffcae8-1f99-42f6-b818-79cd6578e831
+EAMENA-0185053,Jordan,,,32.24419,35.62200,4.7,Islamic; Contemporary Islamic; Iron Age; Bronze Age,"Islamic, Late; First World War; Iron Age 1; Islamic, Middle; Iron Age 2; Second World War; Early Bronze Age 1; Early Bronze Age 2; Middle Bronze Age",Unknown,Unknown,https://database.eamena.org/report/d6190f65-54f1-4482-9269-ed2d8d2e9b51
+EAMENA-0184828,Jordan,,TOMB; مدفن,32.65494,35.68124,4.7,Classical/Pre-Islamic,Roman Imperial,Tomb/Grave/Burial,Fair,https://database.eamena.org/report/10f656d9-06ac-4d86-98bb-8e5ebf9759cc
+EAMENA-0116831,Lebanon,,,33.12794,35.15368,4.7,Classical/Pre-Islamic; Iron Age; Neolithic,Byzantine; Post-Achaemenid/Hellenistic/Seleucid,Church/Chapel; Settlement/Habitation Site,Fair,https://database.eamena.org/report/4b33366f-134a-4b59-a387-762f63c97bfb
+EAMENA-0152765,Jordan,,,29.53387,34.99841,4.7,Islamic; Classical/Pre-Islamic,"Islamic, Early; Roman/Byzantine; Nabataean",Building; Tomb/Grave/Burial,Fair,https://database.eamena.org/report/45af6abc-e4a1-4b2e-bf96-ea1d48198b31
+EAMENA-0117437,Lebanon,,,33.14167,35.26698,4.7,Unknown Period,,Wadi Wall,Poor,https://database.eamena.org/report/781a978d-a7f4-49fc-bc22-15acba59cbdc
+EAMENA-0184661,Jordan,,,32.15940,35.60957,4.7,Classical/Pre-Islamic,Roman Imperial; Byzantine,Tell,Destroyed,https://database.eamena.org/report/235a85a0-5e2c-48b4-929f-08b74b3ee5e0
+EAMENA-0116907,Lebanon,,,33.12788,35.16150,4.8,Unknown Period,,Road/Track; Clearance Pile; Field System,Poor,https://database.eamena.org/report/0edd2f03-36eb-4f44-998d-c5d9ae7af3da
+EAMENA-0152766,Jordan,,,29.53175,34.99797,4.8,Islamic; Classical/Pre-Islamic,"Islamic, Early; Roman/Byzantine",Building,Poor,https://database.eamena.org/report/799fb38d-ab92-4e46-a440-ed763f051917
+EAMENA-0138964,Jordan,,,29.53344,34.99861,4.8,Classical/Pre-Islamic,Byzantine,Boundary/Barrier,Fair,https://database.eamena.org/report/84372076-0308-41f6-9c61-2061b3760aee
+EAMENA-0185555,Jordan,,TOMB OF GERMANI; TOMB OF MODESTOS,32.65466,35.68181,4.8,Classical/Pre-Islamic,"Roman Imperial, Early",Tomb/Grave/Burial,Fair,https://database.eamena.org/report/4e51f4a4-977d-41f6-ba35-10c0385e6326
+EAMENA-0152768,Jordan,,,29.53063,34.99758,4.8,Islamic,"Islamic, Early",Pier/Jetty/Breakwater/Mole,Poor,https://database.eamena.org/report/eab9dfbb-84e4-4441-a126-bf4386039ff5
+EAMENA-0138446,Jordan,,,29.53376,34.99905,4.8,Classical/Pre-Islamic,Nabataean; Roman/Byzantine,Church/Chapel,Fair,https://database.eamena.org/report/3f5e2ec6-412c-4388-bd7a-1181b88a2c08
+EAMENA-0185785,Jordan,,,29.53371,34.99909,4.8,Classical/Pre-Islamic,"Roman Imperial, Early",,Poor,https://database.eamena.org/report/1bbd98b4-9806-467c-8385-247e75238d16
+EAMENA-0179843,Jordan,,,29.53371,34.99909,4.8,Classical/Pre-Islamic,"Roman Imperial, Early",,Poor,https://database.eamena.org/report/2423a85a-3985-11eb-9c61-02e7594ce0a0
+EAMENA-0179830,Jordan,,,29.53371,34.99909,4.8,Classical/Pre-Islamic,"Roman Imperial, Early",,Poor,https://database.eamena.org/report/d6e909f6-38d3-11eb-9c61-02e7594ce0a0
+EAMENA-0184620,Jordan,,,32.16125,35.61005,4.8,Islamic; Classical/Pre-Islamic,"Islamic, Late; Islamic, Middle; Roman Imperial; Islamic, Late",Unknown,Poor,https://database.eamena.org/report/02d9b96d-6b18-4084-b0db-5a3e57afec39
+EAMENA-0116890,Lebanon,,,33.13744,35.19803,4.8,Unknown Period,,Field System,Good,https://database.eamena.org/report/f1eb5d21-8e78-4b22-9f16-5b51fd9b12c2
+EAMENA-0184445,Jordan,Jordan - Aqaba city ,,29.53025,34.99794,4.8,Islamic,"Islamic, Early",Maritime Transport Container; Anchorage,Poor,https://database.eamena.org/report/7ad36d8a-0799-419a-b1f0-2307c48241cf
+EAMENA-0179827,Jordan,Jordan - Aqaba city ,,29.53025,34.99794,4.8,Islamic,"Islamic, Early",Maritime Transport Container; Anchorage,Poor,https://database.eamena.org/report/8477bd2a-38d3-11eb-9c61-02e7594ce0a0
+EAMENA-0184445,Jordan,Jordan - Aqaba city ,,29.53025,34.99794,4.8,Islamic,"Islamic, Early",Maritime Transport Container; Anchorage,Poor,https://database.eamena.org/report/4c963c30-3985-11eb-9c61-02e7594ce0a0
+EAMENA-0179836,Jordan,Jordan - Aqaba city ,,29.53025,34.99794,4.8,Islamic,"Islamic, Early",Maritime Transport Container; Anchorage,Poor,https://database.eamena.org/report/cd73e96a-38db-11eb-9c61-02e7594ce0a0
+EAMENA-0117422,Lebanon,,,33.14554,35.45443,4.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/adee8860-d87f-4089-b197-814acf6c23df
+EAMENA-0184963,Jordan,,,29.53330,34.99955,4.9,Classical/Pre-Islamic,"Roman Imperial, Early",,Poor,https://database.eamena.org/report/5863dc89-5799-4ffe-8339-411cc9e65105
+EAMENA-0152764,Jordan,,,29.53328,34.99958,4.9,Islamic; Classical/Pre-Islamic,"Islamic, Early; Roman Imperial, Late; Nabataean",Settlement/Habitation Site,Fair,https://database.eamena.org/report/8a02b627-3ddc-413c-a6b3-ac44e95ec6ea
+EAMENA-0184315,Jordan,,,32.07966,35.59617,4.9,Classical/Pre-Islamic; Islamic,"Roman Imperial; Islamic, Middle; Islamic, Late; Byzantine",Unknown,Unknown,https://database.eamena.org/report/90bab892-c84b-49f1-bac4-ce0a6b747c6f
+EAMENA-0117264,Lebanon,,,33.23096,35.46831,4.9,Unknown Period,,Field System,Fair,https://database.eamena.org/report/c66a832a-a3db-4e74-babb-21cd542f8e93
+EAMENA-0185475,Jordan,,,32.11711,35.59989,4.9,Unknown Period,,Mill (water),Destroyed,https://database.eamena.org/report/a9cc1104-abd9-4cfb-ab6a-8d14c5ef5fff
+EAMENA-0117435,Lebanon,,,33.14456,35.29586,5.0,Unknown Period,,Field System,Fair,https://database.eamena.org/report/aeef356c-3c1f-47af-a1d9-92280723381c
+EAMENA-0117411,Lebanon,,,33.15046,35.45542,5.0,Unknown Period,,Field System,Fair,https://database.eamena.org/report/3098d76d-3193-44ca-b3ec-96c70ebd5385
+EAMENA-0274213,Lebanon,,,33.43164,35.77627,5.0,,,,,https://database.eamena.org/report/b6c5d2f6-e41b-476f-b48c-573a1c200a7a
+EAMENA-0117454,Lebanon,,,33.12923,35.43970,5.0,Islamic,"Islamic, Late",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/77194dd5-6e5e-4e78-a948-e7c82b0ba276
+EAMENA-0185796,Jordan,,No Name 8,32.25896,35.62483,5.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/635905b2-4475-4bdc-a98c-a7856a497356
+EAMENA-0107284,Jordan,,,29.53066,34.99988,5.0,Islamic,"Islamic, Middle; Islamic, Early",Settlement/Habitation Site; Fort/Fortress/Castle,Fair,https://database.eamena.org/report/74fde29f-8925-4895-81df-4e2bf8708c40
+EAMENA-0179754,Jordan,Aqaba City,,29.53062,34.99989,5.0,Islamic,,,Fair,https://database.eamena.org/report/bde6c9a1-3093-42ea-aa00-f6e7f5306a99
+EAMENA-0179833,Jordan,Aqaba City,,29.53062,34.99989,5.0,Islamic,,,Fair,https://database.eamena.org/report/70b52e3a-38d8-11eb-9c61-02e7594ce0a0
+EAMENA-0179754,Jordan,Aqaba City,,29.53062,34.99989,5.0,Islamic,,,Fair,https://database.eamena.org/report/028403e2-3986-11eb-9c61-02e7594ce0a0
+EAMENA-0179754,Jordan,Aqaba City,,29.53062,34.99989,5.0,Islamic,,,Fair,https://database.eamena.org/report/4971a65a-38d3-11eb-9c61-02e7594ce0a0
+EAMENA-0274191,Lebanon,,,33.36840,35.69688,5.0,,,,,https://database.eamena.org/report/d3c047e4-192b-4383-84b6-0c400880cd25
+EAMENA-0116889,Lebanon,,,33.13965,35.20413,5.0,Unknown Period,,Field System,Fair,https://database.eamena.org/report/8a28ef13-383d-469a-81da-ceb655b084c7
+EAMENA-0116885,Lebanon,,,33.13995,35.24722,5.0,Unknown Period,,Field System,Fair,https://database.eamena.org/report/d9d4b167-1b3f-434c-b616-afbff39e3fd4
+EAMENA-0117445,Lebanon,,,33.13757,35.44793,5.0,Unknown Period,,,Poor,https://database.eamena.org/report/1c17b176-41d6-422e-acf8-d1ec273c7405
+EAMENA-0184734,Jordan,,,29.53202,35.00081,5.0,Islamic,"Islamic, Early",,Very Bad,https://database.eamena.org/report/04da460f-5c00-422a-9eae-1d9f7c0c858c
+EAMENA-0185086,Jordan,,,32.16412,35.61169,5.0,Islamic,"Islamic, Late",Tell,Destroyed,https://database.eamena.org/report/01cfcd8b-e966-4395-8df1-a9060dc6ef56
+EAMENA-0117384,Lebanon,,,33.15408,35.45672,5.0,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/16c119d4-84c7-479e-82aa-5dca6e5687a7
+EAMENA-0116861,Lebanon,,,33.13026,35.16956,5.1,Unknown Period,,Field System; Clearance Pile,Very Bad,https://database.eamena.org/report/73c10d13-3cdd-4afa-abdc-12b52e5fbde6
+EAMENA-0117581,Lebanon,,,33.32422,35.53201,5.1,Islamic,"Islamic, Middle; Islamic, Early; Islamic, Late; Islamic, Late",Church/Chapel; Fort/Fortress/Castle; Reservoir/Birka,Fair,https://database.eamena.org/report/8dd35ad1-304c-451a-98c6-4c3fea4ec87a
+EAMENA-0134430,Jordan,,,32.55719,35.63405,5.1,Neolithic,"Neolithic, Late/Ceramic/Pottery, Early",Unknown; Settlement/Habitation Site; Sub-surface Material,Poor,https://database.eamena.org/report/fcd34b01-241a-4311-bb5f-7ec887ccac6a
+EAMENA-0116892,Lebanon,,,33.13978,35.19741,5.1,Unknown Period,,Wadi Wall,Poor,https://database.eamena.org/report/e85bbb64-c878-4c09-ae89-e508850e7744
+EAMENA-0116894,Lebanon,,,33.13861,35.19158,5.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/87bfc8fc-12e2-45a0-be2d-a4d93d244647
+EAMENA-0117423,Lebanon,,,33.14386,35.45048,5.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/7a2a3195-d6c3-45a4-8ff1-539570878c17
+EAMENA-0117471,Lebanon,,,33.12273,35.41495,5.1,Neolithic,"Neolithic, Late/Ceramic/Pottery",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/9633c699-4ddf-4a02-bb0c-eff571ab9aa2
+EAMENA-0117455,Lebanon,,,33.12698,35.42602,5.1,Unknown Period,,Road/Track; Farm; Field System; Cistern; Building,Fair,https://database.eamena.org/report/fafc0051-da4e-4642-a973-6b4fbdb287f4
+EAMENA-0117298,Lebanon,,,33.20650,35.46302,5.1,Unknown Period,,Field System,Destroyed,https://database.eamena.org/report/ce39590f-c5df-4686-9475-c8f83019331e
+EAMENA-0117299,Lebanon,,,33.20163,35.46235,5.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/b6271ec8-a52a-4dd5-8cfb-ab3bdc0614ed
+EAMENA-0116899,Lebanon,,,33.13156,35.15973,5.2,Unknown Period,,Field System; Clearance Pile,Poor,https://database.eamena.org/report/17fdaef5-d2f2-4dca-8caa-35c77ae6effd
+EAMENA-0117470,Lebanon,,,33.12148,35.40887,5.2,Classical/Pre-Islamic,Roman Imperial,Unknown,Unknown,https://database.eamena.org/report/ae1ba4b3-74ef-4a3e-8cee-f13bb8bbf699
+EAMENA-0117485,Lebanon,,,33.11426,35.38890,5.2,Unknown Period,,Wadi Wall; Field System,Fair,https://database.eamena.org/report/7803611c-1a0b-4031-9cfa-045a032bdcbf
+EAMENA-0116893,Lebanon,,,33.14020,35.19170,5.3,Unknown Period,,Enclosure,Fair,https://database.eamena.org/report/fe0534e7-ca4a-48fb-ab35-75607343a55e
+EAMENA-0116888,Lebanon,,,33.14086,35.22083,5.3,Unknown Period,,Field System,Fair,https://database.eamena.org/report/3ec2f685-9ed9-4bb2-9d26-c85159e323b1
+EAMENA-0117401,Lebanon,,,33.14862,35.28408,5.3,Unknown Period,,Wadi Wall,Fair,https://database.eamena.org/report/35fe3e74-75ba-42a8-a33a-3b31080b5b63
+EAMENA-0116858,Lebanon,,,33.13795,35.18277,5.3,Unknown Period,,Field System; Building,Poor,https://database.eamena.org/report/4b1b358e-2211-4686-a25c-ed147e570352
+EAMENA-0117459,Lebanon,,,33.12469,35.34487,5.4,Unknown Period,,Field System,Fair,https://database.eamena.org/report/85df36bd-2bef-451e-8740-5fb7a776510b
+EAMENA-0117433,Lebanon,,,33.14381,35.31046,5.4,Unknown Period,,Field System,Fair,https://database.eamena.org/report/a9cc8b56-08af-415a-8d75-82894f45a347
+EAMENA-0160111,Jordan,,,31.80611,35.60319,5.4,Chalcolithic; Neolithic,"Chalcolithic, Late; Neolithic, Late/Ceramic/Pottery; Chalcolithic, Early",Settlement/Habitation Site,Very Bad,https://database.eamena.org/report/09d96430-208e-44a5-a40b-53b36acf2b61
+EAMENA-0116900,Lebanon,,,33.13348,35.16479,5.4,Unknown Period,,Field System; Clearance Pile,Poor,https://database.eamena.org/report/69091b6b-f700-4361-be10-c3b6bc1cdc0b
+EAMENA-0116857,Lebanon,,,33.13626,35.17694,5.4,Unknown Period,,Farm; Field System; Building/Enclosure,Poor,https://database.eamena.org/report/ec104c2b-e3ce-4733-a729-e2c54158f211
+EAMENA-0117486,Lebanon,,,33.11300,35.37801,5.4,Neolithic,,Unknown,Unknown,https://database.eamena.org/report/f5b17cdf-4415-4182-abf5-54772fb957b0
+EAMENA-0185564,Jordan,,,31.80610,35.60376,5.4,Neolithic; Islamic; Chalcolithic; Palaeolithic; Bronze Age; Classical/Pre-Islamic; Iron Age,"Islamic, Late; Early Bronze Age; Byzantine; Iron Age",House/Dwelling,,https://database.eamena.org/report/ea017146-d69a-408b-898c-8f507bd7d91d
+EAMENA-0184454,Jordan,,,32.37278,35.62309,5.4,Classical/Pre-Islamic; Islamic; Bronze Age,"Byzantine; Islamic, Middle; Islamic, Late",Unknown,Fair,https://database.eamena.org/report/72b654c4-2db2-4103-a939-6b42e4376f5b
+EAMENA-0116898,Lebanon,,,33.13419,35.16037,5.5,Unknown Period,,Field System; Clearance Pile,Poor,https://database.eamena.org/report/7126b513-4dae-4b4e-888b-b9dbd6018d16
+EAMENA-0116887,Lebanon,,,33.14132,35.23065,5.5,Unknown Period,,Wadi Wall,Fair,https://database.eamena.org/report/045c9f1f-c930-4ab9-97e8-a440593f3b07
+EAMENA-0184747,Jordan,,No Name 11,32.38326,35.62121,5.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/a226a9a9-af06-46df-8bdc-2188b11933c9
+EAMENA-0117328,Lebanon,,,33.19124,35.45769,5.5,Unknown Period,,Field System; Enclosure,Fair,https://database.eamena.org/report/4b1cbf35-5b13-412f-8849-6f36c03428c6
+EAMENA-0184603,Jordan,,,29.56551,35.01471,5.5,Chalcolithic,"Chalcolithic, Late",,Good,https://database.eamena.org/report/65257eb8-c0d3-40be-81a5-539bedf670d4
+EAMENA-0138644,Jordan,,,29.56555,35.01473,5.5,Chalcolithic,"Chalcolithic, Late",Tell,Fair,https://database.eamena.org/report/a148a465-f6cd-4a24-b113-0bda84326211
+EAMENA-0116886,Lebanon,,,33.14321,35.23980,5.5,Unknown Period,,Wadi Wall; Field System,Fair,https://database.eamena.org/report/a0858c14-4212-40a2-8566-fbd3299dc020
+EAMENA-0190049,Jordan,,,29.52161,35.00146,5.5,Contemporary Islamic,First World War,Government/Administrative Building,Good,https://database.eamena.org/report/1fc81836-970a-459c-8977-668b32a2cd43
+EAMENA-0179828,Jordan,,,29.52161,35.00146,5.5,Contemporary Islamic,First World War,Government/Administrative Building,Good,https://database.eamena.org/report/a1321cb2-38d3-11eb-9c61-02e7594ce0a0
+EAMENA-0179837,Jordan,,,29.52161,35.00146,5.5,Contemporary Islamic,First World War,Government/Administrative Building,Good,https://database.eamena.org/report/f854ba4c-38db-11eb-9c61-02e7594ce0a0
+EAMENA-0179846,Jordan,,,29.52161,35.00146,5.5,Contemporary Islamic,First World War,Government/Administrative Building,Good,https://database.eamena.org/report/c7730b0e-3985-11eb-9c61-02e7594ce0a0
+EAMENA-0116891,Lebanon,,,33.14460,35.20285,5.6,Unknown Period,,Clearance Pile,Fair,https://database.eamena.org/report/76222aa0-17be-4248-92dd-1dc136aa0369
+EAMENA-0184982,Jordan,,,31.91324,35.59746,5.6,Classical/Pre-Islamic; Bronze Age,Byzantine,Unknown,,https://database.eamena.org/report/381f7305-66c0-40cf-9414-2b5a2e5aa91d
+EAMENA-0138636,Jordan,,,29.52151,35.00203,5.6,Islamic,"Islamic, Early; Islamic, Middle; Islamic, Late",Fort/Fortress/Castle; Caravanserai/Khan; Settlement/Habitation Site,Fair,https://database.eamena.org/report/68f41970-f1e7-4d6a-924b-661c5eee52d6
+EAMENA-0116895,Lebanon,,,33.14255,35.18821,5.6,Unknown Period,,Field System,Fair,https://database.eamena.org/report/a0553819-e4f2-4afa-a4c0-8f5684cbd265
+EAMENA-0185625,Jordan,,,32.09227,35.60416,5.6,Classical/Pre-Islamic,Byzantine,Tomb/Grave/Burial,Good,https://database.eamena.org/report/c80280ae-41a9-4500-8492-b98b9300f6e7
+EAMENA-0185697,Jordan,Aqaba governate ,,29.52151,35.00211,5.6,Islamic,"Islamic, Early",,Good,https://database.eamena.org/report/158ef09e-4966-4686-8ae0-83735377ace2
+EAMENA-0179842,Jordan,Aqaba governate ,,29.52151,35.00211,5.6,Islamic,"Islamic, Early",,Good,https://database.eamena.org/report/1851870e-3985-11eb-9c61-02e7594ce0a0
+EAMENA-0185697,Jordan,Aqaba governate ,,29.52151,35.00211,5.6,Islamic,"Islamic, Early",,Good,https://database.eamena.org/report/bb5d94cc-38d3-11eb-9c61-02e7594ce0a0
+EAMENA-0117469,Lebanon,,,33.12075,35.39601,5.6,Unknown Period,,Wadi Wall,Fair,https://database.eamena.org/report/08a6fb9d-6ae5-4c38-bb64-1d370fd1e058
+EAMENA-0117289,Lebanon,,,33.21527,35.45866,5.6,Unknown Period,,Field System; Farm,Fair,https://database.eamena.org/report/2191113f-28dc-44a2-a6c9-2b91ec3f01d4
+EAMENA-0116850,Lebanon,,,33.14535,35.20886,5.6,Islamic,"Islamic, Late; Islamic, Middle",Fort/Fortress/Castle,Fair,https://database.eamena.org/report/71a256fd-01d2-40a9-beb5-b44eaee67981
+EAMENA-0152769,Jordan,,,29.52039,35.00211,5.7,Contemporary Islamic; Islamic; Classical/Pre-Islamic,"Contemporary Islamic, Modern; Islamic, Late; Islamic, Late; Islamic, Middle; Roman/Byzantine; Islamic, Early",Grove/Garden/Orchard,Good,https://database.eamena.org/report/49efdbdb-870d-42b6-9235-343cd05469f6
+EAMENA-0185959,Jordan,,,32.29302,35.62323,5.7,Unknown Period; Islamic; Classical/Pre-Islamic,"Islamic, Late; Islamic, Middle; Islamic, Early; Roman Imperial; Byzantine",Flooring/Mosaic/Paving; Church/Chapel; House/Dwelling,Good,https://database.eamena.org/report/01aa5646-a90a-4443-ab15-6d1460d84f2b
+EAMENA-0184705,Jordan,,,32.09873,35.60370,5.7,Classical/Pre-Islamic; Bronze Age; Islamic,Roman Imperial,Dolmen,Fair,https://database.eamena.org/report/cdf71ac0-2738-4a7e-a822-4f20612f4745
+EAMENA-0116849,Lebanon,,,33.14481,35.22140,5.7,Unknown Period,,Field System,Poor,https://database.eamena.org/report/7bfd7c76-b55e-4741-9b8a-e7859fbe567d
+EAMENA-0116851,Lebanon,,,33.14492,35.19361,5.7,Unknown Period,,Settlement/Habitation Site,Good,https://database.eamena.org/report/eafa8c1d-6386-41c5-93b1-77ca2d11d72e
+EAMENA-0117444,Lebanon,,,33.13680,35.43907,5.7,Unknown Period,,Field System; Enclosure,Fair,https://database.eamena.org/report/9c7126a1-fb97-4908-89a0-9b8ac911aafc
+EAMENA-0116897,Lebanon,,,33.13914,35.17484,5.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/13020540-d6c0-4470-a817-61735ac4e59c
+EAMENA-0117297,Lebanon,,,33.20237,35.45551,5.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/15ab5645-4b2c-48ae-b7d6-751f2f7e2e9f
+EAMENA-0117265,Lebanon,,,33.22115,35.45726,5.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/11d434bd-722e-4039-a609-7c1e6da835ab
+EAMENA-0117424,Lebanon,,,33.14412,35.44211,5.8,Unknown Period,,Road/Track; Field System,Fair,https://database.eamena.org/report/8e8c5dbf-3ed7-4819-bf49-ba2c7fb84057
+EAMENA-0116883,Lebanon,,,33.14494,35.23492,5.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/89c50446-22ce-4910-af8d-b10321e1abbd
+EAMENA-0186068,Jordan,,,29.51674,35.00154,5.8,Contemporary Islamic,First World War,,Poor,https://database.eamena.org/report/c840a389-2736-4e82-9be2-193b3b79a530
+EAMENA-0184819,Jordan,,,32.25671,35.63446,5.9,Palaeolithic,"Palaeolithic, Middle",House/Dwelling,Fair,https://database.eamena.org/report/eac85e28-ca8d-4968-9e1b-93c39a96ae46
+EAMENA-0116882,Lebanon,,,33.14714,35.20076,5.9,Unknown Period,,Field System,Poor,https://database.eamena.org/report/3880c63d-35da-4e3e-a552-ff0c9750f751
+EAMENA-0116884,Lebanon,,,33.14642,35.23841,5.9,Unknown Period,,Field System,Good,https://database.eamena.org/report/0796860f-e68c-47b4-83e0-4b85be4cc366
+EAMENA-0117386,Lebanon,,,33.16068,35.44972,5.9,Unknown Period,,Terrace/Retaining Wall; Wadi Wall; Field System,Fair,https://database.eamena.org/report/a7273c2f-7977-4c84-a145-837b908187b6
+EAMENA-0116852,Lebanon,,,33.14437,35.18397,5.9,Unknown Period,,Building/Enclosure,Fair,https://database.eamena.org/report/9357618b-652c-41d1-9afc-12e3f477dfec
+EAMENA-0265137,Lebanon,,,33.45346,35.79055,5.9,Classical/Pre-Islamic,Roman/Byzantine,Temple/Sanctuary/Shrine,,https://database.eamena.org/report/98bd36ce-2939-4825-b575-524e9bc30482
+EAMENA-0274188,Lebanon,,,33.33479,35.57071,5.9,,,,,https://database.eamena.org/report/a098fed3-cc0c-4378-873d-7290795c9473
+EAMENA-0116855,Lebanon,,,33.14113,35.17362,6.0,,,Farm; Building,Fair,https://database.eamena.org/report/dc8d4654-683a-486e-bcac-56cbe6061b79
+EAMENA-0184479,Jordan,,,31.93853,35.60952,6.0,Neolithic,,,,https://database.eamena.org/report/3407a935-e4e6-4ee0-ae92-8cefbcabe737
+EAMENA-0185653,Jordan,,,31.91153,35.60195,6.0,Unknown Period,,Unknown,Good,https://database.eamena.org/report/b8da06af-badd-4d7b-bcf6-4f1bf6760020
+EAMENA-0117457,Lebanon,,,33.12403,35.39278,6.1,Unknown Period,,Clearance Pile; Field System,Fair,https://database.eamena.org/report/da3c0008-bb61-4f87-9247-f147dbfa77a2
+EAMENA-0116856,Lebanon,,,33.13958,35.16815,6.1,Unknown Period,,Field System,Poor,https://database.eamena.org/report/d9a436a3-cc14-443d-896e-2619b067b22f
+EAMENA-0116830,Lebanon,,,33.14849,35.22121,6.1,Classical/Pre-Islamic,Byzantine,Church/Chapel,Very Bad,https://database.eamena.org/report/6c68bbde-bda7-44d4-810c-2a276a3dd3fc
+EAMENA-0116848,Lebanon,,,33.14737,35.22928,6.1,Unknown Period,,Enclosure; Field System,Fair,https://database.eamena.org/report/db0447e7-1da9-401c-9783-3f4e6b79d654
+EAMENA-0116854,Lebanon,,,33.14230,35.17298,6.2,Unknown Period,,Settlement/Habitation Site,Fair,https://database.eamena.org/report/fda865e9-d27b-45c6-bb14-66de59898539
+EAMENA-0117398,Lebanon,,,33.15183,35.25223,6.2,Unknown Period,,Field System,Fair,https://database.eamena.org/report/37801011-8da9-47f5-8b00-50a3c58f0e5d
+EAMENA-0185344,Jordan,,,32.26123,35.63723,6.2,Islamic; Unknown Period,"Islamic, Late; Islamic, Middle; Islamic, Late; Islamic, Early",Unknown,Unknown,https://database.eamena.org/report/c92e8394-14b2-4495-a525-3ad0824f9008
+EAMENA-0274242,Lebanon,,,33.33051,35.59443,6.2,,,,,https://database.eamena.org/report/ccf8a804-cc63-4acc-8866-36dfcf8a836f
+EAMENA-0185151,Jordan,,,32.16882,35.62362,6.2,Iron Age; Islamic; Classical/Pre-Islamic,Iron Age; Roman Imperial,Farm Building,Poor,https://database.eamena.org/report/16444791-6425-4143-9226-45bf25949a85
+EAMENA-0116853,Lebanon,,,33.14724,35.18232,6.3,Unknown Period,,Field System,Fair,https://database.eamena.org/report/617ddd10-16ba-491e-b16f-4c19755c26c7
+EAMENA-0117312,Lebanon,,,33.19802,35.44954,6.3,Unknown Period,,Clearance Pile,Good,https://database.eamena.org/report/f0b91df4-b59e-498b-9e07-f4dd1a8e4646
+EAMENA-0117385,Lebanon,,,33.15583,35.44255,6.3,Unknown Period,,Field System,Fair,https://database.eamena.org/report/ec742535-5687-49a7-b0ae-e41c3671b2eb
+EAMENA-0117281,Lebanon,,,33.21637,35.45114,6.3,Unknown Period,,Field System,Good,https://database.eamena.org/report/549231c7-0efc-4705-a45c-235350dc11a7
+EAMENA-0185367,Jordan,,,32.39893,35.62776,6.5,Islamic; Bronze Age,"Islamic, Late; Islamic, Middle; Middle Bronze Age; Early Bronze Age 1; Islamic, Early",Tell,Fair,https://database.eamena.org/report/2b897444-0b50-4937-95c4-ddd5815a73bf
+EAMENA-0185226,Jordan,,,29.56699,35.02532,6.5,Chalcolithic,"Chalcolithic, Late",,Poor,https://database.eamena.org/report/a0de520d-53d9-4bfb-bc6f-12218d5c635e
+EAMENA-0116880,Lebanon,,,33.15324,35.20693,6.5,Unknown Period,,Field System; Clearance Pile,Good,https://database.eamena.org/report/e0cb6e70-01b7-45b9-ab03-88c7681c4a4b
+EAMENA-0116847,Lebanon,,,33.15154,35.19041,6.5,Unknown Period,,Field System; House/Dwelling; Farm,Poor,https://database.eamena.org/report/fd1ab133-7136-42db-981d-62c9d754fd55
+EAMENA-0116881,Lebanon,,,33.15428,35.20327,6.6,Unknown Period,,Field System,Fair,https://database.eamena.org/report/9ab1d8df-a9fa-4ac7-ad29-922ef5e70115
+EAMENA-0134432,Jordan,,,32.51671,35.64699,6.6,Neolithic; Palaeolithic; Chalcolithic; Classical/Pre-Islamic; Bronze Age; Epipalaeolithic; Iron Age,"Neolithic, Late/Ceramic/Pottery; Palaeolithic, Middle; Byzantine; Early Bronze Age 1; Roman Imperial",Building; Settlement/Habitation Site; Storage Facility,Fair,https://database.eamena.org/report/0f9f9288-1388-4206-ab73-84e1094b40a9
+EAMENA-0117458,Lebanon,,,33.12831,35.35983,6.6,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/ac3cb9d7-db9c-4f10-827c-8d51259f9917
+EAMENA-0117361,Lebanon,,,33.16018,35.29495,6.6,Unknown Period,,Field System,Poor,https://database.eamena.org/report/f1557070-710f-468d-891d-ef4851c94127
+EAMENA-0136383,Jordan,,,31.26853,35.48094,6.7,Bronze Age; Classical/Pre-Islamic; Islamic,"Early Bronze Age; Byzantine; Islamic, Early; Islamic, Late",Monastic Complex,,https://database.eamena.org/report/f6c0316e-5e48-4304-8d3f-47894dc01141
+EAMENA-0117373,Lebanon,,,33.16038,35.44007,6.7,Unknown Period,,Field System,Poor,https://database.eamena.org/report/9ce097b7-c7b7-4ad0-9709-18afc5849c45
+EAMENA-0184880,Jordan,,,32.16601,35.62979,6.7,Iron Age,Iron Age,House/Dwelling,Good,https://database.eamena.org/report/7c99275c-c9ba-4735-94a2-5daeb6a2a442
+EAMENA-0138630,Lebanon,,,33.14591,35.15670,6.7,Unknown Period,,Port/Harbour; Natural Harbour,Fair,https://database.eamena.org/report/9c148001-a0ba-4a08-b0a0-200bc588f504
+EAMENA-0117440,Lebanon,,,33.13476,35.35385,6.7,Palaeolithic,"Palaeolithic, Upper",Unknown,Unknown,https://database.eamena.org/report/7ed30ea3-305d-4309-8862-92fa188c093e
+EAMENA-0117425,Lebanon,,,33.14311,35.42765,6.8,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/9ba8b504-b8f9-422e-b364-6ccc05d260f8
+EAMENA-0117397,Lebanon,,,33.15927,35.30621,6.8,Unknown Period,,Field System,Poor,https://database.eamena.org/report/f1ad77fe-5518-49bb-a987-d158969c77c5
+EAMENA-0117257,Lebanon,,,33.17579,35.44195,6.8,Classical/Pre-Islamic,Byzantine,Unknown,Unknown,https://database.eamena.org/report/82653992-0959-4761-94e3-1b6a0d694fec
+EAMENA-0134435,Jordan,,,32.53652,35.64722,6.8,Iron Age; Epipalaeolithic; Neolithic,"Neolithic, Late/Ceramic/Pottery",Unknown,Poor,https://database.eamena.org/report/9e9099ea-41b2-4ace-8ee7-9248607a5799
+EAMENA-0185755,Jordan,,,31.92892,35.61705,6.8,Unknown Period,,,,https://database.eamena.org/report/ef291534-19b9-4690-b5bd-3e1a711de91b
+EAMENA-0138647,Jordan,,,29.50400,35.00423,6.9,Unknown Period,,Building/Enclosure,Unknown,https://database.eamena.org/report/acfe3c27-22cb-4e63-9ca4-86f6e5aa0583
+EAMENA-0117267,Lebanon,,,33.22259,35.44527,6.9,Unknown Period,,Field System,Good,https://database.eamena.org/report/f67e6cf8-d680-4ce0-bc4b-7d6e2c5618fc
+EAMENA-0117426,Lebanon,,,33.14219,35.41897,6.9,Unknown Period,,Field System,Poor,https://database.eamena.org/report/2829d694-83ae-4ef2-a46e-587b37667bf7
+EAMENA-0184447,Jordan,,,32.39512,35.63486,7.0,Classical/Pre-Islamic,Byzantine,Well; Church/Chapel,Poor,https://database.eamena.org/report/cdc0cc7a-ffab-4da8-b2d5-8ce4b57d459e
+EAMENA-0117388,Lebanon,,,33.15347,35.43287,7.0,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/0e1bf5a7-84e8-4dc8-9911-81e8ea73479b
+EAMENA-0117266,Lebanon,,,33.22750,35.44457,7.0,Unknown Period,,Field System,Fair,https://database.eamena.org/report/c1697e92-00ac-488b-9297-b4a9fbaa0f95
+EAMENA-0117432,Lebanon,,,33.13907,35.35274,7.0,Unknown Period,,Field System,Very Bad,https://database.eamena.org/report/e07ba9a6-9493-431c-83a5-15acc0e0454b
+EAMENA-0117402,Lebanon,,,33.14857,35.33578,7.0,Unknown Period,,Wadi Wall,Fair,https://database.eamena.org/report/3c722114-cfaa-48b7-a13d-1563e7ea1368
+EAMENA-0117280,Lebanon,,,33.22008,35.44368,7.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/0f643e59-7b1a-4621-986a-9395c979a594
+EAMENA-0117441,Lebanon,,,33.13113,35.36357,7.1,Unknown Period,,Building/Enclosure; Enclosure; Farm,Poor,https://database.eamena.org/report/1f9b5b40-450e-4bdc-86e6-203809b4b5db
+EAMENA-0117360,Lebanon,,,33.16519,35.28356,7.1,Unknown Period,,Field System; Enclosure,Good,https://database.eamena.org/report/4ec05854-0361-41e1-866e-4aa267ef98bd
+EAMENA-0116843,Lebanon,,,33.15825,35.23951,7.2,Unknown Period,,Field System; Clearance Pile,Fair,https://database.eamena.org/report/ddb5270a-eb0a-4fef-9564-9e6d7aa0a0ca
+EAMENA-0184497,Jordan,,,32.39380,35.63680,7.2,Classical/Pre-Islamic,"Roman Imperial, Late",Tomb/Grave/Burial,Fair,https://database.eamena.org/report/956fd5b3-5dac-49f4-820d-2e9fb74a9434
+EAMENA-0185265,Jordan,,,32.39721,35.63661,7.2,Classical/Pre-Islamic; Islamic,"Byzantine; Islamic, Late",Unknown,Poor,https://database.eamena.org/report/f98c55e2-837d-4454-b084-9f908e2391d3
+EAMENA-0117387,Lebanon,,,33.15672,35.43200,7.2,Unknown Period,,Field System,Fair,https://database.eamena.org/report/fd8209e5-f4fd-44b2-834f-d3c4c0a56618
+EAMENA-0138447,Jordan,,,29.56641,35.03320,7.2,Chalcolithic; Bronze Age,"Chalcolithic, Early; Early Bronze Age",Tell,Fair,https://database.eamena.org/report/5a51bb69-26b8-4632-8d6a-4cd3a94d660e
+EAMENA-0184748,Jordan,,,29.56644,35.03324,7.2,Chalcolithic,"Chalcolithic, Late; Chalcolithic, Early",,Fair,https://database.eamena.org/report/bbd47108-e698-458c-84d0-f9c22967d710
+EAMENA-0116879,Lebanon,,,33.15940,35.22578,7.4,Unknown Period,,Field System; Clearance Pile,Poor,https://database.eamena.org/report/add91213-05ba-4f8d-a6da-22f0eb5b6aed
+EAMENA-0185008,Jordan,,,31.90561,35.61416,7.4,Islamic; Classical/Pre-Islamic,"Islamic, Early; Byzantine",Unknown,Unknown,https://database.eamena.org/report/6b902d11-a87a-4caa-9dc0-404a38bbdd92
+EAMENA-0117372,Lebanon,,,33.16801,35.43465,7.4,Unknown Period,,Field System,Fair,https://database.eamena.org/report/466ec397-7faf-4aea-add0-86163fa461ee
+EAMENA-0117260,Lebanon,,,33.16619,35.26608,7.4,Classical/Pre-Islamic; Iron Age,Roman Imperial,Tomb/Grave/Burial,Unknown,https://database.eamena.org/report/d2447307-6fac-4634-88d8-974a998fe6f5
+EAMENA-0179541,Jordan,,,31.06674,35.50398,7.4,Classical/Pre-Islamic; Islamic; Neolithic; Bronze Age; Contemporary Islamic; Chalcolithic,"Roman Imperial; Islamic, Late; Nabataean; Chalcolithic, Late; Byzantine; Islamic, Middle; Islamic, Early",Cistern; Dolmen; Building/Enclosure; Cemetery; Tomb/Grave/Burial; Church/Chapel; Inscription/Rock Art/Relief; Temple/Sanctuary/Shrine,Poor,https://database.eamena.org/report/93f411e8-c89b-426f-9377-892356191835
+EAMENA-0117245,Lebanon,,,33.20567,35.43810,7.4,Iron Age,"Iron Age, Post-Assyrian/Achaemenid/Persian",Unknown,Unknown,https://database.eamena.org/report/b1c6b4a6-1c30-4a3a-bd9c-b675bdc2370b
+EAMENA-0274192,Lebanon,,,33.34434,35.59082,7.4,,,,,https://database.eamena.org/report/0116fa8e-e23d-4864-9850-4fc19fb88e2b
+EAMENA-0117268,Lebanon,,,33.21935,35.43834,7.5,Unknown Period,,Field System,Good,https://database.eamena.org/report/5f23a68f-d53e-4c1f-ad56-3d1a776e65fc
+EAMENA-0117313,Lebanon,,,33.19317,35.43565,7.5,Unknown Period,,Field System,Poor,https://database.eamena.org/report/ab8b0659-167e-4e3b-b182-f6bd06147831
+EAMENA-0185121,Jordan,,,32.39683,35.64016,7.5,Classical/Pre-Islamic,Roman Imperial,Canal,Fair,https://database.eamena.org/report/280a6278-8705-4aaf-9019-bdd37d8254b6
+EAMENA-0134431,Jordan,,,32.51796,35.65701,7.6,Classical/Pre-Islamic; Bronze Age; Neolithic; Chalcolithic; Islamic,"Roman Imperial; Byzantine; Early Bronze Age; Neolithic, Late/Ceramic/Pottery; Neolithic, Early/Aceramic/Pre-Pottery B; Islamic, Early; Post-Achaemenid/Hellenistic/Seleucid",Building; Storage Facility; Settlement/Habitation Site,Very Bad,https://database.eamena.org/report/d49ed212-1ccf-4300-86f7-aa4f33a58ffe
+EAMENA-0116844,Lebanon,,,33.16114,35.23503,7.6,Unknown Period,,Building/Enclosure; Enclosure; Field System,Poor,https://database.eamena.org/report/6b1289a7-885a-40ae-b7fc-dba0d20afd3b
+EAMENA-0117443,Lebanon,,,33.13418,35.36698,7.6,Unknown Period,,Field System; Road/Track,Fair,https://database.eamena.org/report/5e7a01dc-861b-41a4-847c-9c5461af1af2
+EAMENA-0116846,Lebanon,,,33.15428,35.16720,7.6,Islamic; Classical/Pre-Islamic,"Islamic, Middle; Post-Achaemenid/Hellenistic/Seleucid",Church/Chapel; Fort/Fortress/Castle; Settlement/Habitation Site,Fair,https://database.eamena.org/report/84cee004-4a0e-4283-b988-624655c37b6e
+EAMENA-0117362,Lebanon,,,33.16050,35.32419,7.6,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/c2e692a4-d73c-4414-960a-eaedffb0b292
+EAMENA-0116842,Lebanon,,,33.16293,35.24033,7.6,Unknown Period,,Clearance Pile; Field System; Settlement/Habitation Site,Poor,https://database.eamena.org/report/73ded947-62b8-4518-a5bd-9666f6c26fde
+EAMENA-0116845,Lebanon,,,33.16140,35.23180,7.7,Unknown Period,,Field System,Fair,https://database.eamena.org/report/6b91058a-791c-418f-8bb0-efbb3998d54c
+EAMENA-0134444,Jordan,,,30.93844,35.46064,7.7,Chalcolithic; Bronze Age; Islamic; Neolithic,"Early Bronze Age; Early Bronze Age 4; Islamic, Late; Neolithic, Late/Ceramic/Pottery; Early Bronze Age 1",Building; Tomb/Grave/Burial,Poor,https://database.eamena.org/report/288009fb-7e91-4947-ad67-12a7084fa49a
+EAMENA-0117389,Lebanon,,,33.15394,35.42496,7.7,Unknown Period,,Field System,Fair,https://database.eamena.org/report/1cb1961d-f271-475d-974e-c7d8a2f2f434
+EAMENA-0117428,Lebanon,,,33.13769,35.38454,7.8,Unknown Period,,Field System,Very Bad,https://database.eamena.org/report/4c0ac447-bf8f-4728-b958-fcf3d48cd72e
+EAMENA-0117442,Lebanon,,,33.13615,35.36792,7.8,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/11b5552f-c4b0-462d-a808-553e3cb78230
+EAMENA-0117359,Lebanon,,,33.16722,35.25378,7.8,Unknown Period,,Field System; Road/Track; Enclosure; Building,Good,https://database.eamena.org/report/52d2bb2f-614f-4faa-b5f6-1e3c4e0b3bef
+EAMENA-0117430,Lebanon,,,33.13705,35.36730,7.8,Unknown Period,,Terrace/Retaining Wall; Field System,Poor,https://database.eamena.org/report/6c4e1784-be5d-4966-8fd6-4f952b163fa7
+EAMENA-0117403,Lebanon,,,33.14809,35.35171,7.8,Unknown Period,,Field System,Poor,https://database.eamena.org/report/0256279b-0f62-49e0-8ef7-a7c4de779cab
+EAMENA-0116840,Lebanon,,,33.16498,35.20778,7.8,Unknown Period,,Field System,Poor,https://database.eamena.org/report/9efdf6ae-22c5-4044-b8a9-fb08472c2a76
+EAMENA-0117279,Lebanon,,,33.21374,35.43440,7.9,Unknown Period,,Field System,Good,https://database.eamena.org/report/a0b53c8d-e2c9-48a0-b446-b37478ed816c
+EAMENA-0116878,Lebanon,,,33.16010,35.17489,7.9,Unknown Period,,Building,Destroyed,https://database.eamena.org/report/2df61456-bc65-4cc3-8af7-6c4b6d07fee7
+EAMENA-0117253,Lebanon,,,33.20013,35.43283,7.9,Islamic,"Islamic, Late",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/9e99ca23-346f-454b-9d86-e2383e72d74e
+EAMENA-0117363,Lebanon,,,33.16021,35.33110,7.9,Unknown Period,,Field System; Terrace/Retaining Wall,Fair,https://database.eamena.org/report/e0c5df36-3506-4dd9-bea6-aa14d1a45af0
+EAMENA-0117410,Lebanon,,,33.15104,35.41730,7.9,Unknown Period,,Field System; Wadi Wall,Fair,https://database.eamena.org/report/b4ebdd35-eaf8-4a4e-8b13-91790c9f0fea
+EAMENA-0184872,Jordan,,,31.90032,35.61752,7.9,Islamic,"Islamic, Late; Islamic, Middle",House/Dwelling,Poor,https://database.eamena.org/report/fd2f9440-5ae7-4c30-b25c-73b8d9a62839
+EAMENA-0117351,Lebanon,,,33.17624,35.42943,8.0,Unknown Period,,,Poor,https://database.eamena.org/report/fa7289f5-5f84-4340-b559-1a69483d5adf
+EAMENA-0117327,Lebanon,,,33.18939,35.43070,8.0,Unknown Period,,Field System,Fair,https://database.eamena.org/report/3e0ba584-e0cf-4494-902a-c7f84272fc32
+EAMENA-0117431,Lebanon,,,33.14314,35.36274,8.0,Islamic,"Islamic, Late",Unknown,Unknown,https://database.eamena.org/report/ce02d4e7-8c9a-4650-8b76-3f1ee442d504
+EAMENA-0117371,Lebanon,,,33.16554,35.42671,8.1,Unknown Period,,Field System; Building,Fair,https://database.eamena.org/report/c9d64be5-4582-49ef-b44a-209a2c7be887
+EAMENA-0179539,Jordan,,,31.12926,35.52874,8.1,Palaeolithic; Neolithic; Classical/Pre-Islamic; Chalcolithic; Bronze Age,Nabataean,Cemetery; Wheel/Jellyfish; Settlement/Habitation Site; Tomb/Grave/Burial,Poor,https://database.eamena.org/report/45c36a4d-7f67-420c-ba43-068ef235f6ab
+EAMENA-0117429,Lebanon,,,33.14084,35.38178,8.2,Unknown Period,,Terrace/Retaining Wall; Field System,Good,https://database.eamena.org/report/f32df506-36b1-41ca-9825-4600d4f76f9b
+EAMENA-0117350,Lebanon,,,33.18073,35.42750,8.2,Unknown Period,,Field System; Enclosure,Good,https://database.eamena.org/report/cfb86da0-0474-47f5-affd-3548262de955
+EAMENA-0134445,Jordan,,,30.92959,35.46166,8.2,Neolithic; Chalcolithic,"Neolithic, Late/Ceramic/Pottery",Tomb/Grave/Burial; Settlement/Habitation Site,Very Bad,https://database.eamena.org/report/eb68306d-e9ac-4808-9e4b-5025eacfdc17
+EAMENA-0117278,Lebanon,,,33.21661,35.43046,8.2,Unknown Period,,Field System; Farm,Good,https://database.eamena.org/report/1f563b7c-673f-4430-857f-9c56d551e446
+EAMENA-0179420,Jordan,,,31.04673,35.50266,8.3,Bronze Age; Islamic; Classical/Pre-Islamic,"Early Bronze Age; Islamic, Early; Byzantine",House/Dwelling,Good,https://database.eamena.org/report/1d10a15f-2264-4d4f-9373-d7a2ea056612
+EAMENA-0117358,Lebanon,,,33.16941,35.42490,8.3,Unknown Period,,Tomb/Grave/Burial; Field System,Good,https://database.eamena.org/report/95ade712-6001-4a72-9ec0-ce36cb7c85e6
+EAMENA-0160456,Jordan,,,30.93048,35.46375,8.3,Bronze Age; Chalcolithic; Neolithic,"Early Bronze Age; Neolithic, Late/Ceramic/Pottery",Unknown,,https://database.eamena.org/report/d3cf0c93-99ab-44fe-9e5a-e38bb637444d
+EAMENA-0117334,Lebanon,,,33.18536,35.42639,8.3,Unknown Period,,Clearance Pile; Field System; Road/Track,Fair,https://database.eamena.org/report/1cddc6a5-d549-48d9-93c2-b9a7e660fcdb
+EAMENA-0274195,Lebanon,,,33.35520,35.58543,8.4,,,,,https://database.eamena.org/report/1f5ce9f8-8404-4f8f-9ffc-d06281e33052
+EAMENA-0184621,Jordan,,,31.84526,35.63866,8.5,Islamic; Classical/Pre-Islamic; Contemporary Islamic,"Islamic, Late; Byzantine; Contemporary Islamic, Early 20th century; First World War; Islamic, Early; Roman Imperial",Settlement/Habitation Site; Cemetery,Fair,https://database.eamena.org/report/0d0a18ad-ccff-4193-9375-dbfdb656b263
+EAMENA-0184907,Jordan,,,31.90086,35.62460,8.5,Islamic; Classical/Pre-Islamic; Chalcolithic; Neolithic; Bronze Age,Byzantine; Early Bronze Age,,Unknown,https://database.eamena.org/report/4ca463c8-fa5c-403e-9c4e-5252dc389c39
+EAMENA-0117370,Lebanon,,,33.16645,35.42244,8.5,Unknown Period,,Field System,Poor,https://database.eamena.org/report/3c9636da-3e04-42b0-a370-ca590d307e2e
+EAMENA-0184259,Jordan,,,31.90087,35.62471,8.5,Iron Age; Islamic; Bronze Age; Classical/Pre-Islamic,"Iron Age; Islamic, Early; Islamic, Late; Nabataean; Roman Imperial; Byzantine; Post-Achaemenid/Hellenistic/Seleucid",Church/Chapel; Settlement/Habitation Site; Flooring/Mosaic/Paving,Poor,https://database.eamena.org/report/3a5050c2-c724-4f50-a511-b1d7a4724fc0
+EAMENA-0184523,Jordan,Ajloun,,32.28019,35.65672,8.5,Islamic; Classical/Pre-Islamic,"Islamic, Early; Islamic, Late; Byzantine; Roman Imperial, Early",Unknown,Poor,https://database.eamena.org/report/6539fd67-fab7-4e0e-a277-166522ce1d78
+EAMENA-0133957,Lebanon,,,33.39937,35.68805,8.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Middle; Islamic, Late; Contemporary Islamic, Modern",Fort/Fortress/Castle,Good,https://database.eamena.org/report/84b22bc6-d35f-419b-9bc0-187576dc1924
+EAMENA-0274239,Lebanon,,,33.35178,35.51350,8.6,,,,,https://database.eamena.org/report/54cde7c1-641d-4f86-81ee-eb6f3d4e4b15
+EAMENA-0116841,Lebanon,,,33.17030,35.22496,8.6,Unknown Period,,Clearance Pile; Field System,Poor,https://database.eamena.org/report/48ae467f-c648-4824-b6f5-733a1dcadc71
+EAMENA-0117335,Lebanon,,,33.18355,35.42375,8.6,Unknown Period,,Enclosure,Very Bad,https://database.eamena.org/report/5f76536b-bfa2-43b1-bf6e-690c57026e56
+EAMENA-0117277,Lebanon,,,33.21982,35.42735,8.6,Unknown Period,,Field System,Poor,https://database.eamena.org/report/34a4b3e7-8b2d-46b5-93b0-db67dafd3ca4
+EAMENA-0117340,Lebanon,,,33.17689,35.30159,8.6,Unknown Period,,Field System,Very Bad,https://database.eamena.org/report/868b8cb1-d50f-4f3a-ad4f-31fb25cf2f27
+EAMENA-0116839,Lebanon,,,33.17028,35.18789,8.6,Islamic; Classical/Pre-Islamic,"Islamic, Middle; Byzantine",Unknown,Unknown,https://database.eamena.org/report/b5781e08-5863-4450-ac52-f8b47c70b350
+EAMENA-0117349,Lebanon,,,33.18014,35.42305,8.6,Unknown Period,,Field System,Very Bad,https://database.eamena.org/report/fbb35ff5-09b4-41a8-8c24-dc27dff13a6e
+EAMENA-0117357,Lebanon,,,33.16854,35.42176,8.6,Unknown Period,,Building,Fair,https://database.eamena.org/report/e4a5717e-3d13-486b-8520-0c707e1f6386
+EAMENA-0184483,Jordan,,,32.36315,35.65801,8.7,Classical/Pre-Islamic; Contemporary Islamic,Byzantine; First World War,Flooring/Mosaic/Paving; House/Dwelling,Good,https://database.eamena.org/report/6915be6d-9fc4-4542-8892-a85351bd7050
+EAMENA-0117409,Lebanon,,,33.14934,35.39092,8.7,Unknown Period,,Field System,Fair,https://database.eamena.org/report/78d465b3-f0f5-45cc-a58e-8ef6ff9406b8
+EAMENA-0117291,Lebanon,,,33.21192,35.42492,8.7,Unknown Period,,Field System,Poor,https://database.eamena.org/report/4565ae5e-a620-4771-a6ff-d6236b0fdcd6
+EAMENA-0117407,Lebanon,,,33.14619,35.38125,8.7,Unknown Period,,Enclosure,Fair,https://database.eamena.org/report/617ca4c5-cddb-4a72-9e86-8fbb2b8fd9ba
+EAMENA-0117341,Lebanon,,,33.17445,35.31936,8.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/a9385a17-96d4-4f8c-bdf1-959b7ee51fff
+EAMENA-0117391,Lebanon,,,33.15435,35.40149,8.8,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/fd047ebc-d11c-4443-a8a5-d34fa5996a8a
+EAMENA-0117276,Lebanon,,,33.21457,35.42383,8.8,Unknown Period,,Field System,Good,https://database.eamena.org/report/a8fe17b3-da22-46ee-83e8-d91594bb7680
+EAMENA-0116877,Lebanon,,,33.17564,35.24679,8.9,Unknown Period,,Clearance Pile; Enclosure,Poor,https://database.eamena.org/report/1d96389c-6b7e-4cd3-bef0-3555028bf14b
+EAMENA-0117225,Lebanon,,,33.23198,35.42523,8.9,Bronze Age; Iron Age; Islamic; Classical/Pre-Islamic,"Late Bronze Age; Middle Bronze Age; Islamic, Late; Roman Imperial; Islamic, Middle",Settlement/Habitation Site; Cemetery,Unknown,https://database.eamena.org/report/2c554ecc-52d3-43e6-b3c5-16b23897861b
+EAMENA-0117406,Lebanon,,,33.14771,35.38153,8.9,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/d3a97ce4-f831-46be-b740-8ee9c11e8f2a
+EAMENA-0185898,Jordan,,,29.57920,35.05466,8.9,Contemporary Islamic,"Contemporary Islamic, Modern",,Good,https://database.eamena.org/report/eea97ade-c198-4afe-ab72-40fc36412e37
+EAMENA-0117348,Lebanon,,,33.17971,35.41902,9.0,Unknown Period,,Field System,Poor,https://database.eamena.org/report/c86744c7-ef91-488c-99cc-96ffe42a7d55
+EAMENA-0184609,Jordan,,,31.81362,35.64056,9.0,Unknown Period,,,Poor,https://database.eamena.org/report/1eee17c5-9d9e-42e1-9d73-c716d03f46ba
+EAMENA-0117390,Lebanon,,,33.15823,35.40754,9.0,Unknown Period,,Field System,Poor,https://database.eamena.org/report/1ee17e9b-bac2-4032-bf40-d550f06c0d50
+EAMENA-0185988,Jordan,,,31.82560,35.64438,9.1,Classical/Pre-Islamic; Bronze Age; Iron Age; Islamic,Post-Achaemenid/Hellenistic/Seleucid; Byzantine; Roman Imperial; Iron Age,Tomb/Grave/Burial,Poor,https://database.eamena.org/report/acfe5872-5090-474a-88f1-fa42ab91d384
+EAMENA-0117408,Lebanon,,,33.15179,35.38476,9.2,Unknown Period,,Field System,Fair,https://database.eamena.org/report/1f2af7ab-0d80-4d62-8f8b-2a766289c1d0
+EAMENA-0117347,Lebanon,,,33.17275,35.41529,9.2,Unknown Period,,Road/Track; Field System,Fair,https://database.eamena.org/report/325c6f5e-5db6-4f62-b51d-f86da82e9b9a
+EAMENA-0134429,Jordan,,,32.54500,35.67705,9.3,Epipalaeolithic; Neolithic,"Neolithic, Late/Ceramic/Pottery",Unknown; Settlement/Habitation Site,Very Bad,https://database.eamena.org/report/faaeafc6-ac9d-4b7e-9b20-cce6dd088061
+EAMENA-0152774,Jordan,,,29.53204,35.04597,9.3,Unknown Period,,Enclosure,Fair,https://database.eamena.org/report/7ca5aa9a-53b5-4ae6-856a-97c1c038b2f0
+EAMENA-0152777,Jordan,,,29.52915,35.04539,9.3,Unknown Period,,Enclosure,Fair,https://database.eamena.org/report/ee959ed2-f846-4ebd-a7fc-62cfaddb0ce2
+EAMENA-0152776,Jordan,,,29.53007,35.04588,9.3,Unknown Period,,Unknown,Poor,https://database.eamena.org/report/0967272e-7115-4afa-b0fb-87613ee68e7c
+EAMENA-0184755,Jordan,,,31.90870,35.63845,9.3,Iron Age; Bronze Age; Classical/Pre-Islamic,Iron Age; Byzantine; Post-Achaemenid/Hellenistic/Seleucid; Roman Imperial,Tell; Settlement/Habitation Site,Good,https://database.eamena.org/report/1d6fe1b3-e527-4ad7-a025-79769d4b22ea
+EAMENA-0186032,Jordan,,,31.82254,35.64608,9.3,Islamic; Classical/Pre-Islamic; Contemporary Islamic,"Islamic, Middle; Byzantine; Contemporary Islamic, Modern",Settlement/Habitation Site; Church/Chapel,Poor,https://database.eamena.org/report/37a0be5f-d285-48e9-8331-fe532a9cc434
+EAMENA-0117369,Lebanon,,,33.16424,35.41115,9.4,Unknown Period,,Field System,Poor,https://database.eamena.org/report/10135eb0-fb9d-4bc7-8b90-4b9ac4bf4b3e
+EAMENA-0117395,Lebanon,,,33.15586,35.36749,9.4,Unknown Period,,Enclosure; Boundary/Barrier; Terrace/Retaining Wall,Fair,https://database.eamena.org/report/53920341-1689-4b63-a499-204ce19e2273
+EAMENA-0117364,Lebanon,,,33.15975,35.36193,9.4,Unknown Period,,Terrace/Retaining Wall; Enclosure; Field System,Fair,https://database.eamena.org/report/0d8a50cd-47f6-46d0-a040-1951c8fba5f0
+EAMENA-0117404,Lebanon,,,33.15185,35.37489,9.5,Unknown Period,,Terrace/Retaining Wall; Wadi Wall; Field System,Fair,https://database.eamena.org/report/6e73d0ba-3553-4a72-bc44-718fc335df54
+EAMENA-0116876,Lebanon,,,33.17956,35.21892,9.5,Unknown Period,,Field System; Road/Track,Poor,https://database.eamena.org/report/1e10ca3e-a500-492b-9d5c-7bae4c2305b6
+EAMENA-0117292,Lebanon,,,33.21075,35.41636,9.5,Unknown Period,,Field System; Farm,Fair,https://database.eamena.org/report/6a18df19-51fc-4dd4-9ebd-1d3406d80f58
+EAMENA-0184722,Jordan,,,31.82984,35.64906,9.5,Iron Age; Islamic,Iron Age,Mine/Quarry/Extraction; Settlement/Habitation Site,Poor,https://database.eamena.org/report/19c5a018-7b78-42b4-b49c-4a2a528b701c
+EAMENA-0185319,Jordan,,,31.92045,35.64397,9.5,Neolithic; Islamic,"Islamic, Late",Building/Enclosure,Good,https://database.eamena.org/report/beb2aba7-9ef8-42b6-b968-b62093bcbce0
+EAMENA-0184802,Jordan,,,31.90456,35.63855,9.5,Classical/Pre-Islamic; Bronze Age; Chalcolithic,"Byzantine; Chalcolithic, Late/Uruk",Unknown,Very Bad,https://database.eamena.org/report/c4b9ab27-8ba1-464f-8939-ac70759e2714
+EAMENA-0117323,Lebanon,,,33.18683,35.28593,9.5,Unknown Period,,Wadi Wall,Good,https://database.eamena.org/report/e3803559-5855-452a-8584-b7ae733362c9
+EAMENA-0117336,Lebanon,,,33.18681,35.41297,9.6,Unknown Period,,Clearance Pile; Field System,Poor,https://database.eamena.org/report/85064a10-c89d-4a49-9a95-e003d20f0b14
+EAMENA-0117368,Lebanon,,,33.16315,35.40396,9.6,Unknown Period,,Field System,Fair,https://database.eamena.org/report/45890640-1aa5-4873-92a5-ee2eaef61f00
+EAMENA-0184908,Jordan,,,31.84142,35.65117,9.6,Classical/Pre-Islamic,Byzantine; Roman Imperial,Unknown,Very Bad,https://database.eamena.org/report/7815f498-6a72-4c3f-a1e1-3eee335fd3df
+EAMENA-0117392,Lebanon,,,33.15640,35.38436,9.7,Unknown Period,,Field System; Terrace/Retaining Wall,Fair,https://database.eamena.org/report/0e8c23ee-37da-47ae-9c4f-7a853659a6cb
+EAMENA-0117322,Lebanon,,,33.18831,35.28395,9.7,Unknown Period,,Building,Poor,https://database.eamena.org/report/5744bbe0-dd92-4e12-b79e-e980e3eb85f1
+EAMENA-0117367,Lebanon,,,33.15881,35.39015,9.7,Unknown Period,,Field System,Fair,https://database.eamena.org/report/01237a1d-d4af-4b35-9103-e560867ccb63
+EAMENA-0117220,Lebanon,,,33.19553,35.41236,9.7,Islamic; Classical/Pre-Islamic; Bronze Age; Palaeolithic,"Islamic, Late; Islamic, Late; Roman Imperial; Late Bronze Age; Islamic, Middle",Temple/Sanctuary/Shrine; Tell; Cistern; Ramparts/Fortification/Defensive Earthwork; Government/Administrative Building; Reservoir/Birka; Church/Chapel; Fort/Fortress/Castle; House/Dwelling; Road/Track,Fair,https://database.eamena.org/report/bee11be4-37ea-453c-997d-008cbe0dfd76
+EAMENA-0185249,Jordan,,,31.90970,35.64356,9.8,Contemporary Islamic,"Contemporary Islamic, Modern",Unknown,,https://database.eamena.org/report/9e7e9703-618f-4df8-9967-f58817245049
+EAMENA-0179438,Jordan,,,31.18577,35.53422,9.8,Bronze Age,,Unknown,Unknown,https://database.eamena.org/report/5a069ac4-f3bf-4da2-a280-0c76e7418d04
+EAMENA-0184626,Jordan,,,31.83978,35.65254,9.8,Classical/Pre-Islamic; Islamic,"Roman Imperial, Late; Islamic, Early",Unknown,Poor,https://database.eamena.org/report/c2634c82-2503-4abb-aee2-8837209931ea
+EAMENA-0185452,Jordan,,,32.33959,35.66527,9.8,Islamic; Unknown Period; Classical/Pre-Islamic; Contemporary Islamic,"Islamic, Early; Islamic, Middle; Islamic, Late; Byzantine; Islamic, Late; First World War; Contemporary Islamic, Modern; Roman Imperial",Unknown; Building; House/Dwelling,Unknown,https://database.eamena.org/report/f9c3f5f6-32f1-485f-9a52-9927e63a3a48
+EAMENA-0117317,Lebanon,,,33.18665,35.25616,9.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/f96b9b10-c820-4c44-be78-201c93ea02b8
+EAMENA-0184467,Jordan,,,32.24127,35.67729,9.9,Islamic; Classical/Pre-Islamic,"Islamic, Late; Byzantine; Islamic, Early; Roman Imperial",Tell,Fair,https://database.eamena.org/report/421b0f3b-3383-4676-a03b-cac05b935a0c
+EAMENA-0184277,Jordan,,,32.24125,35.67730,9.9,Unknown Period,,Tell,Good,https://database.eamena.org/report/47d32fb5-6b63-4ba9-9b14-d98b03b50d96
+EAMENA-0117318,Lebanon,,,33.18844,35.26377,9.9,Unknown Period,,Field System,Fair,https://database.eamena.org/report/d456a28b-8416-42f1-b07a-c5b09537f540
+EAMENA-0186072,Jordan,,,31.85058,35.65288,9.9,Bronze Age; Islamic,"Middle Bronze Age; Islamic, Middle; Islamic, Late",Tell; Tomb/Grave/Burial,Poor,https://database.eamena.org/report/cb77c606-dd62-4559-90a4-3dde8a4766d7
+EAMENA-0117256,Lebanon,,,33.18900,35.30628,10.0,Islamic; Classical/Pre-Islamic,"Islamic, Late; Byzantine; Islamic, Middle",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/fda81050-17b7-4c87-bf23-6d3ae1231c27
+EAMENA-0117293,Lebanon,,,33.21094,35.41109,10.0,Unknown Period,,Field System,Poor,https://database.eamena.org/report/09c375a2-7996-4eab-864c-c8575c045942
+EAMENA-0184516,Jordan,,,32.25524,35.67918,10.0,Unknown Period,,Unknown,Fair,https://database.eamena.org/report/0830a7dc-4f5a-4dad-95c6-ea644c73105e
+EAMENA-0117320,Lebanon,,,33.18977,35.26268,10.0,Unknown Period,,Farm Building,Fair,https://database.eamena.org/report/474472d4-7918-4fe5-b4df-3570b6842f71
+EAMENA-0184449,Jordan,,,32.25663,35.67922,10.0,Unknown Period,,House/Dwelling,Unknown,https://database.eamena.org/report/96baa6c3-3909-4ab0-8579-0b4dfdfcc18b
+EAMENA-0117394,Lebanon,,,33.15793,35.37815,10.1,Unknown Period,,Field System,Fair,https://database.eamena.org/report/f1adc053-ff42-4ac3-accf-270b49ccf904
+EAMENA-0117393,Lebanon,,,33.15880,35.37549,10.1,Unknown Period,,Enclosure,Good,https://database.eamena.org/report/4ba91fae-1cf3-45f3-a03d-cc7103ffadb6
+EAMENA-0117221,Lebanon,,,33.19329,35.40762,10.1,Bronze Age; Palaeolithic,Middle Bronze Age; Early Bronze Age,Unknown,Unknown,https://database.eamena.org/report/267dff26-e526-4c67-9964-b781b34f367a
+EAMENA-0117258,Lebanon,,,33.17396,35.35079,10.2,Classical/Pre-Islamic,Byzantine,Inscription/Rock Art/Relief,Unknown,https://database.eamena.org/report/118f9e97-f4d7-426c-ab0a-03176d0694dc
+EAMENA-0184779,Jordan,,,31.84099,35.65707,10.2,Iron Age; Classical/Pre-Islamic; Islamic,"Iron Age 2; Roman Imperial; Islamic, Middle; Islamic, Late",Unknown,Very Bad,https://database.eamena.org/report/d73ce3dc-2f68-4c1e-8e99-8e9bb68820cf
+EAMENA-0185618,Jordan,,,32.34474,35.67110,10.2,Islamic; Contemporary Islamic; Classical/Pre-Islamic; Unknown Period,"Islamic, Late; First World War; Islamic, Late; Byzantine; Islamic, Early; Contemporary Islamic, Modern",Well; House/Dwelling; Flooring/Mosaic/Paving; Church/Chapel,Fair,https://database.eamena.org/report/4afce4db-76fc-42f1-b659-26d16e22c788
+EAMENA-0185526,Jordan,,,31.83851,35.65820,10.3,Iron Age; Classical/Pre-Islamic,"Iron Age 2; Roman Imperial, Late",Unknown,Very Bad,https://database.eamena.org/report/cf203a91-20cd-4629-beea-2f82b0c7dab9
+EAMENA-0117259,Lebanon,,,33.16892,35.40038,10.4,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/ad3fd516-434a-454b-9c0d-7467e14548e4
+EAMENA-0118906,Syria,,,33.17354,35.94411,10.4,,,,,https://database.eamena.org/report/3725e558-795b-4e81-a853-f2e98bdc8806
+EAMENA-0117316,Lebanon,,,33.19301,35.26117,10.4,Unknown Period,,Field System,Poor,https://database.eamena.org/report/2c87849d-66d9-44f3-a4c4-7917fc2f40b1
+EAMENA-0179402,Jordan,,,31.23555,35.51562,10.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/f5f214a0-91a1-40b1-8c32-68476e6caaf2
+EAMENA-0117275,Lebanon,,,33.21581,35.40621,10.5,Unknown Period,,Field System; Wadi Wall,Poor,https://database.eamena.org/report/6fc29057-5222-4989-91f8-82a0cef7fb47
+EAMENA-0117366,Lebanon,,,33.16475,35.37360,10.5,Unknown Period,,Enclosure; Terrace/Retaining Wall; Wadi Wall; Field System,Fair,https://database.eamena.org/report/a0af4271-e5be-4404-b904-32d4557e2fd0
+EAMENA-0117365,Lebanon,,,33.16653,35.37081,10.5,Unknown Period,,Terrace/Retaining Wall; Field System,Fair,https://database.eamena.org/report/cde2fb30-5272-440f-ae6c-a103cee7e630
+EAMENA-0265287,Lebanon,,,33.49972,35.84109,10.5,Contemporary Islamic,,Fort/Fortress/Castle,,https://database.eamena.org/report/3afd7eff-feac-4c4f-92d9-8188fb4e1eca
+EAMENA-0115910,Lebanon,,,33.49986,35.84128,10.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Modern; Islamic, Middle; Contemporary Islamic, Early 20th century; Islamic, Late",Fort/Fortress/Castle,Good,https://database.eamena.org/report/3d1f2347-74b2-4c68-94ac-32fbedf530a9
+EAMENA-0117314,Lebanon,,,33.19839,35.40315,10.6,Unknown Period,,Wadi Wall; Road/Track; Field System,Poor,https://database.eamena.org/report/b05e0a68-d335-4bd9-875c-00d6f4a24e5a
+EAMENA-0274230,Lebanon,,,33.48490,35.75547,10.6,,,,,https://database.eamena.org/report/05d20988-5bfb-43d6-b43e-6b7cead22cc3
+EAMENA-0186042,Jordan,,,31.82626,35.66130,10.7,Classical/Pre-Islamic,"Roman Imperial, Late; Byzantine",Basin/Tank,Poor,https://database.eamena.org/report/b0c781eb-d84c-470e-bbfd-e6e618593b2e
+EAMENA-0117244,Lebanon,,,33.21069,35.40322,10.7,Unknown Period,,Field System,Fair,https://database.eamena.org/report/15c54578-313b-4807-9ae7-83c5d67c3484
+EAMENA-0118947,Syria,,,33.13143,35.95733,10.7,,,,,https://database.eamena.org/report/9dd236cc-9326-45bd-ac8b-37de6866f228
+EAMENA-0115776,Lebanon,,,33.50456,35.82209,10.9,Classical/Pre-Islamic,Roman Imperial,,,https://database.eamena.org/report/3d6a3b3d-61c7-420c-82cd-ce53955f4afb
+EAMENA-0117324,Lebanon,,,33.19005,35.33370,10.9,Unknown Period,,Clearance Pile; Field System,Fair,https://database.eamena.org/report/ed8eaddf-be49-4a2f-9e81-fb175e951cad
+EAMENA-0117342,Lebanon,,,33.17956,35.35580,11.0,Unknown Period,,Field System,Fair,https://database.eamena.org/report/53c645e0-437f-4bbb-b0fa-ea16393aaa4d
+EAMENA-0117252,Lebanon,,,33.20227,35.39900,11.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/888d2fdd-4dc5-42a7-8dca-bbdb46c3cd4e
+EAMENA-0274228,Lebanon,,,33.41582,35.65610,11.1,,,,,https://database.eamena.org/report/2cb75f71-fbe4-44b7-866f-86ac2251a362
+EAMENA-0117243,Lebanon,,,33.21309,35.39894,11.1,Unknown Period,,Field System; Farm,Fair,https://database.eamena.org/report/70acd4fe-5974-41f1-8e39-0cf8a88bafcb
+EAMENA-0117325,Lebanon,,,33.19097,35.33691,11.1,Unknown Period,,Field System,Poor,https://database.eamena.org/report/f3a6c6e0-3ada-4416-86c9-bd17f1388b1d
+EAMENA-0134436,Jordan,,,32.50880,35.69862,11.2,Neolithic,"Neolithic, Late/Ceramic/Pottery",Unknown,Unknown,https://database.eamena.org/report/af13133e-2ec6-4c8d-800c-01c9e9f1acee
+EAMENA-0117344,Lebanon,,,33.18005,35.35967,11.2,Unknown Period,,Field System,Fair,https://database.eamena.org/report/f8fc5c82-03c8-41ed-b66f-97d743d7535b
+EAMENA-0184399,Jordan,,,31.84356,35.66776,11.2,Unknown Period,,Tomb/Grave/Burial,Poor,https://database.eamena.org/report/d3d2fbd0-001d-4bb7-967f-0b3183857c1f
+EAMENA-0184653,Jordan,,,32.32980,35.68387,11.3,Islamic; Unknown Period; Classical/Pre-Islamic,"Islamic, Early; Byzantine",Tomb/Grave/Burial,Fair,https://database.eamena.org/report/53b62bfa-7e1e-4d37-9e29-9da8ac09d21c
+EAMENA-0117346,Lebanon,,,33.17795,35.36494,11.3,Unknown Period,,Field System,Very Bad,https://database.eamena.org/report/78c8455c-3df8-4f02-bfa5-9435a791cc2c
+EAMENA-0185153,Jordan,,,31.82424,35.66705,11.3,Islamic,"Islamic, Middle; Islamic, Late",Unknown,Poor,https://database.eamena.org/report/d7c75f52-21c7-4401-8d2b-33cd5123bdb6
+EAMENA-0116838,Lebanon,,,33.19670,35.20040,11.3,Classical/Pre-Islamic,Post-Achaemenid/Hellenistic/Seleucid,Unknown,Unknown,https://database.eamena.org/report/f53ffbd4-78d5-445b-b752-d7ca46e5fee9
+EAMENA-0117337,Lebanon,,,33.18359,35.39318,11.4,Unknown Period,,Field System,Very Bad,https://database.eamena.org/report/8a835d0d-51bd-43df-96ea-cccb75c7a59d
+EAMENA-0117339,Lebanon,,,33.18256,35.36007,11.4,Unknown Period,,Enclosure; Field System,Fair,https://database.eamena.org/report/0bd7e4b3-cf22-4179-881f-a21866442301
+EAMENA-0117294,Lebanon,,,33.20422,35.27728,11.5,Unknown Period,,Enclosure,Fair,https://database.eamena.org/report/b689eb0a-bc04-4a23-82a6-529f75b98d03
+EAMENA-0179538,Jordan,,,31.24839,35.52541,11.5,Bronze Age,Early Bronze Age,Tomb/Grave/Burial; Cemetery,Poor,https://database.eamena.org/report/f1b6a69a-3284-4d31-a2f6-c3b8c726a4c0
+EAMENA-0185523,Jordan,,,32.40190,35.68228,11.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/3a863915-cd1a-4b97-bbe2-825e386e7190
+EAMENA-0185183,Jordan,,,32.53173,35.69846,11.6,Classical/Pre-Islamic,Roman Imperial,Wadi Wall,Good,https://database.eamena.org/report/43870bb8-662b-46a3-b7bd-a58366456732
+EAMENA-0115911,Lebanon,,,33.50107,35.87342,11.6,Classical/Pre-Islamic,Roman Imperial,,,https://database.eamena.org/report/a782029f-dbde-4cec-aaf2-b3331fda0001
+EAMENA-0185567,Jordan,,,32.21201,35.69174,11.6,Unknown Period,,,,https://database.eamena.org/report/52a9a10b-e353-4827-91ed-91e852f89300
+EAMENA-0186046,Jordan,,,32.50717,35.70293,11.6,Unknown Period,,Production/Processing (Animal/'Kill site'),Unknown,https://database.eamena.org/report/7f012886-7cd2-43c3-bdc4-e99ad7d0b06c
+EAMENA-0185908,Jordan,,,31.82305,35.67029,11.6,Classical/Pre-Islamic; Islamic,"Byzantine; Islamic, Late; Islamic, Middle; Roman Imperial",Unknown,Very Bad,https://database.eamena.org/report/53bd90e7-46ab-42e7-a865-630ae88737b3
+EAMENA-0184805,Jordan,,,31.81589,35.66924,11.6,Bronze Age,Early Bronze Age 1; Early Bronze Age 2,Unknown,Poor,https://database.eamena.org/report/1e42abd9-16a0-4a0d-8ec6-91de684865e8
+EAMENA-0184843,Jordan,,,31.85302,35.67183,11.7,Bronze Age,Early Bronze Age 2; Early Bronze Age 3,Tell,Poor,https://database.eamena.org/report/61ce54f2-3757-4186-8d4a-45e63832e3fe
+EAMENA-0117345,Lebanon,,,33.18031,35.36948,11.7,Unknown Period,,,Very Bad,https://database.eamena.org/report/53e72d96-a569-4f32-8429-c182f4f0c9e8
+EAMENA-0116026,Lebanon,,,33.51014,35.84560,11.7,Unknown Period,,,,https://database.eamena.org/report/e5b0119f-f557-4e83-80c0-313318e91bd2
+EAMENA-0134434,Jordan,,,32.50724,35.70465,11.7,Classical/Pre-Islamic; Epipalaeolithic; Neolithic,"Byzantine; Neolithic, Late/Ceramic/Pottery",Tomb/Grave/Burial,Unknown,https://database.eamena.org/report/f4560d3e-8f29-4f00-ab4a-ca2374f3d169
+EAMENA-0184955,Jordan,,,30.99445,35.51235,11.8,Neolithic,"Neolithic, Late/Ceramic/Pottery, Late",,,https://database.eamena.org/report/02a7aa75-8720-401e-b4e6-685f7903a81a
+EAMENA-0185997,Jordan,,,30.99447,35.51237,11.8,Bronze Age; Chalcolithic,"Early Bronze Age; Chalcolithic, Late",,,https://database.eamena.org/report/bd3f7181-0b13-474d-8e6f-9719fa84aae9
+EAMENA-0185948,Jordan,,,31.81884,35.67154,11.8,Classical/Pre-Islamic; Islamic; Iron Age; Chalcolithic,"Post-Achaemenid/Hellenistic/Seleucid; Islamic, Late; Byzantine; Iron Age",Sarcophagus/Coffin; Fort/Fortress/Castle; Settlement/Habitation Site,Poor,https://database.eamena.org/report/67f1e293-885b-44bf-9773-c5e414eebde8
+EAMENA-0185729,Jordan,,,32.60466,35.72745,11.8,Unknown Period,,Production/Processing (Agricultural),Unknown,https://database.eamena.org/report/ac5d1c82-e6ce-4e95-8a4c-2c579cb018a8
+EAMENA-0184298,Jordan,,,31.84578,35.67371,11.8,Iron Age; Classical/Pre-Islamic; Bronze Age,Iron Age; Roman Imperial,Press/Press Element; Production/Processing (Pottery),Poor,https://database.eamena.org/report/9ff2021d-1f7f-4b7f-82da-525442264008
+EAMENA-0184727,Jordan,,,31.84583,35.67375,11.8,Islamic; Bronze Age; Iron Age; Classical/Pre-Islamic,"Islamic, Middle; Islamic, Late",Mill (wind),Poor,https://database.eamena.org/report/5872f956-d123-4076-aeab-9ca1a257bda1
+EAMENA-0185393,Jordan,,,32.51768,35.70374,11.8,Classical/Pre-Islamic,Roman Imperial,Production/Processing (Agricultural),Good,https://database.eamena.org/report/1cccd2c8-11ec-4ef6-a881-ce3388b7de14
+EAMENA-0115901,Lebanon,,,33.51044,35.79364,11.8,Chalcolithic; Neolithic; Palaeolithic,"Chalcolithic, Early; Neolithic, Late/Ceramic/Pottery, Late; Palaeolithic, Upper",,,https://database.eamena.org/report/b845163c-d0fb-417a-9096-5f26ab68e7d0
+EAMENA-0134433,Jordan,,,32.50663,35.70553,11.8,Neolithic; Bronze Age,"Neolithic, Late/Ceramic/Pottery; Early Bronze Age",Settlement/Habitation Site; Sub-surface Material,Very Bad,https://database.eamena.org/report/51b1e762-f82b-404e-81b7-f4490c798730
+EAMENA-0185516,Jordan,,,31.84083,35.67456,11.9,Bronze Age; Islamic; Classical/Pre-Islamic; Iron Age,Roman Imperial; Iron Age; Byzantine; Post-Achaemenid/Hellenistic/Seleucid,Bath-house; Watchtower/Observation Post; Settlement/Habitation Site,Good,https://database.eamena.org/report/1a27f68c-30c6-4a3d-a7b0-beff83e2e28b
+EAMENA-0160586,Jordan,,,32.18616,35.68835,11.9,Neolithic; Classical/Pre-Islamic; Iron Age; Bronze Age; Palaeolithic,"Neolithic, Early/Aceramic/Pre-Pottery; Post-Achaemenid/Hellenistic/Seleucid, Early; Iron Age 2; Iron Age 1; Early Bronze Age; Palaeolithic, Middle; Neolithic, Late/Ceramic/Pottery; Roman Imperial; Byzantine",Settlement/Habitation Site,,https://database.eamena.org/report/8cc228a1-c321-4c71-bca9-ad2f6d39622f
+EAMENA-0116027,Lebanon,,,33.51099,35.85113,11.9,Unknown Period,,,,https://database.eamena.org/report/d614bb05-a5b0-4c7d-865d-b54f0a2f771d
+EAMENA-0185459,Jordan,,,32.60051,35.72393,12.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/eec30364-f497-4771-b0b1-10ce54add3d0
+EAMENA-0184475,Jordan,,,32.58206,35.70500,12.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/92eee6b1-5424-474a-b578-253c84a685b2
+EAMENA-0274227,Lebanon,,,33.48088,35.72697,12.0,,,,,https://database.eamena.org/report/a5437a23-6fd9-4834-b8aa-e35c44739c4b
+EAMENA-0185237,Jordan,,,32.61320,35.74510,12.1,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/99643d3f-a17c-4aab-bfb1-4dbdb5b540b3
+EAMENA-0117248,Lebanon,,,33.20930,35.29962,12.1,Islamic; Iron Age; Classical/Pre-Islamic,"Islamic, Late; Roman Imperial",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/eb43ae37-dd51-4f28-b0ee-3964889f7947
+EAMENA-0133915,Lebanon,,,33.20053,35.33717,12.1,Islamic,"Islamic, Middle",Basin/Tank; Fort/Fortress/Castle,Poor,https://database.eamena.org/report/8e6cab5a-ca2e-4a5e-b150-6cacc00b6988
+EAMENA-0274229,Lebanon,,,33.49660,35.74717,12.1,,,,,https://database.eamena.org/report/07247ca3-109b-4c1f-a995-1046103b7186
+EAMENA-0133975,Lebanon,,,33.26268,35.39865,12.1,Islamic,"Islamic, Middle",Fort/Fortress/Castle,Poor,https://database.eamena.org/report/b2bdbebd-9e1e-49eb-84c0-34b2ee498feb
+EAMENA-0185964,Jordan,,,32.24660,35.70179,12.2,Unknown Period; Classical/Pre-Islamic,Byzantine,Flooring/Mosaic/Paving; Unknown,Poor,https://database.eamena.org/report/b5577164-bed6-4fd5-a19d-cfa9f8fd29b4
+EAMENA-0185896,Jordan,,,31.86258,35.67560,12.2,Classical/Pre-Islamic,"Roman Imperial, Early",Basin/Tank; Watchtower/Observation Post; Building/Enclosure,Good,https://database.eamena.org/report/30204e28-714a-40ac-8a70-c0621d811e0e
+EAMENA-0125088,Jordan,,,32.50290,35.71031,12.2,Neolithic; Epipalaeolithic,"Neolithic, Late/Ceramic/Pottery",,Unknown,https://database.eamena.org/report/964e144c-3283-43b8-bcf2-43b0fdeb590a
+EAMENA-0116024,Lebanon,,,33.51687,35.81748,12.3,Unknown Period,,,,https://database.eamena.org/report/9f50d32e-898c-42ce-be87-8a0f34bf7b8b
+EAMENA-0116025,Lebanon,,,33.51548,35.84423,12.3,Unknown Period,,,,https://database.eamena.org/report/d978af90-f9be-4ab3-9b6f-86544b95f0ff
+EAMENA-0185957,Jordan,,,31.83898,35.67941,12.3,Islamic; Classical/Pre-Islamic,"Islamic, Early; Byzantine; Roman Imperial; Islamic, Late; Islamic, Middle",Basin/Tank; Canal,Good,https://database.eamena.org/report/410b80c7-4340-4131-baf1-ce578c5ba706
+EAMENA-0117247,Lebanon,,,33.20569,35.32755,12.3,Classical/Pre-Islamic,Roman Imperial,Building,Unknown,https://database.eamena.org/report/cbfc3018-bd9c-4212-9779-4414a323c3d8
+EAMENA-0184990,Jordan,,,31.83701,35.67974,12.3,Unknown Period,,,Unknown,https://database.eamena.org/report/29fc0aad-8677-481a-b1ac-aa1eb7624a3a
+EAMENA-0117338,Lebanon,,,33.18371,35.37596,12.4,Unknown Period,,Field System,Poor,https://database.eamena.org/report/7d0a247e-fde2-456a-ab0e-a2315a07a67b
+EAMENA-0185619,Jordan,,,32.53054,35.70720,12.4,Unknown Period,,Unknown,Fair,https://database.eamena.org/report/b4f6a359-66b9-41cc-8d58-bafebbb0f872
+EAMENA-0117315,Lebanon,,,33.19333,35.35864,12.4,Unknown Period,,Field System,Poor,https://database.eamena.org/report/0a476dca-fbf6-4032-aa7e-07c475313638
+EAMENA-0274240,Lebanon,,,33.37750,35.48258,12.4,,,,,https://database.eamena.org/report/3d27c97a-2f59-4a0a-8890-8b9ba688e618
+EAMENA-0184545,Jordan,,,32.40086,35.69282,12.5,Islamic,"Islamic, Late",Mill (water),Good,https://database.eamena.org/report/98dc8a7a-6715-43bb-9090-b7b6fb192080
+EAMENA-0117326,Lebanon,,,33.19158,35.36355,12.5,Unknown Period,,Enclosure,Fair,https://database.eamena.org/report/20441a8f-5446-4892-b7c6-c46fc4a9af1f
+EAMENA-0184948,Jordan,,,31.83412,35.68096,12.5,Unknown Period,,Dolmen,Fair,https://database.eamena.org/report/7e91fb1b-4e5f-40e2-979f-1532d5fbfde1
+EAMENA-0190294,Lebanon,,,33.38453,35.49784,12.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Platform/Terrace,,https://database.eamena.org/report/71663e56-0f76-4f2e-9246-21a17f7a7784
+EAMENA-0185260,Jordan,,,32.59350,35.72231,12.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/24e88e84-0a39-492f-a413-45c2f1bf9b8c
+EAMENA-0116836,Lebanon,,,33.20730,35.22180,12.6,Islamic; Classical/Pre-Islamic,"Islamic, Middle; Byzantine",Unknown,Unknown,https://database.eamena.org/report/5df38fc2-6ec7-4db0-8873-efca48e467b4
+EAMENA-0185172,Jordan,,,32.59459,35.72635,12.6,Unknown Period,,Production/Processing (Agricultural),Unknown,https://database.eamena.org/report/a993eec4-aa50-44d4-bdee-d1953fb61cb7
+EAMENA-0116837,Lebanon,,,33.20693,35.22984,12.6,Iron Age,"Iron Age, Post-Assyrian/Achaemenid/Persian",Unknown,Unknown,https://database.eamena.org/report/6cfad580-5aba-4884-8e47-6c72fd450d5d
+EAMENA-0190265,Lebanon,,,33.38502,35.49468,12.6,Islamic; Contemporary Islamic,"Islamic, Late; Contemporary Islamic, Early 20th century",Settlement/Habitation Site; Cistern,,https://database.eamena.org/report/8f45046a-ace6-41ca-a1e0-2fc1427f0c54
+EAMENA-0117295,Lebanon,,,33.20153,35.34750,12.6,Unknown Period,,Settlement/Habitation Site,Very Bad,https://database.eamena.org/report/373f8347-fbf5-4de1-ab58-7ca34f2261ce
+EAMENA-0185464,Jordan,,,32.57398,35.71425,12.7,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/e36547e0-9c2a-46c2-b760-175ffe17d0e0
+EAMENA-0184448,Jordan,,,31.84112,35.68330,12.7,Chalcolithic; Bronze Age; Iron Age; Classical/Pre-Islamic,Late Bronze Age; Iron Age 3; Roman Imperial,Canal; Fort/Fortress/Castle; Dolmen,,https://database.eamena.org/report/e8a4ed5d-8a78-44e4-b006-a87dd41c29c2
+EAMENA-0184474,Jordan,,,32.24655,35.70730,12.7,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/28afef8b-edae-4eab-980c-8496e3736ad7
+EAMENA-0185033,Jordan,Ajloun,,32.24519,35.70746,12.7,Classical/Pre-Islamic,Byzantine,Church/Chapel,Fair,https://database.eamena.org/report/5de015e4-16fa-455e-8a44-604997984593
+EAMENA-0185681,Jordan,,,31.99534,35.67046,12.7,Contemporary Islamic,"Contemporary Islamic, Early 20th century",Settlement/Habitation Site,Good,https://database.eamena.org/report/c696c704-df7f-40b2-9e1c-4c1fee7a95d1
+EAMENA-0115775,Lebanon,,,33.52100,35.81138,12.7,Classical/Pre-Islamic,Roman Imperial,,,https://database.eamena.org/report/0c008cec-3187-410c-afda-807104d0465f
+EAMENA-0117250,Lebanon,,,33.21559,35.29281,12.7,Contemporary Islamic; Classical/Pre-Islamic; Islamic,"Contemporary Islamic, Early 20th century; Roman Imperial; Contemporary Islamic, Modern; Byzantine; Islamic, Late",Inscription/Rock Art/Relief; Church/Chapel,Unknown,https://database.eamena.org/report/215b0307-6e92-4608-b340-4fdbcc58968e
+EAMENA-0190448,Lebanon,,,33.38567,35.49258,12.8,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/6f4a34a3-0aee-4efa-a772-143fdea392c7
+EAMENA-0133974,Lebanon,,,33.27236,35.39594,12.8,Islamic,"Islamic, Middle",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/90dcd6a6-5739-4128-b84b-1714b4cd366e
+EAMENA-0117270,Lebanon,,,33.21532,35.26378,12.8,Unknown Period,,Field System,Fair,https://database.eamena.org/report/41bac58b-a8b7-46c1-ac0d-d9d00fbfd9df
+EAMENA-0185597,Jordan,,,30.99917,35.52782,12.8,Chalcolithic,"Chalcolithic, Late",,,https://database.eamena.org/report/83c0444c-4536-455c-94ac-3ac38c100680
+EAMENA-0190422,Lebanon,,,33.38765,35.49526,12.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building; Cistern,Destroyed,https://database.eamena.org/report/6e87a38f-43ff-4640-9088-4999b55bf023
+EAMENA-0184240,Jordan,,,32.36593,35.70312,12.9,Classical/Pre-Islamic; Unknown Period; Islamic,"Byzantine; Islamic, Late; Islamic, Early; Islamic, Middle; Roman Imperial",Flooring/Mosaic/Paving; Well; Tomb/Grave/Burial; Tell,Poor,https://database.eamena.org/report/aa03002b-4a1d-4dbf-9c62-458c2c5f4bd2
+EAMENA-0185326,Jordan,,,31.91773,35.68025,12.9,Iron Age; Bronze Age; Classical/Pre-Islamic,Iron Age; Byzantine,,,https://database.eamena.org/report/8326c473-10b1-4f62-8438-8b6d5c9edd25
+EAMENA-0117246,Lebanon,,,33.20919,35.33555,12.9,Islamic,"Islamic, Middle",Unknown,Unknown,https://database.eamena.org/report/e8dbc7f3-88df-4090-b656-9a797de9af1a
+EAMENA-0185685,Jordan,,,30.99610,35.52733,12.9,Chalcolithic,"Chalcolithic, Late",,,https://database.eamena.org/report/92a47165-c122-4f67-b777-2dfc8942ca2a
+EAMENA-0190450,Lebanon,,,33.38894,35.49721,12.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/cd1dc9e9-7d32-49f5-a66f-9bb589d3eed6
+EAMENA-0184241,Jordan,,,30.41418,35.28676,13.0,Islamic,"Islamic, Late",,,https://database.eamena.org/report/1e10d947-6bdb-45d4-bc2e-32e85b293945
+EAMENA-0190421,Lebanon,,,33.38801,35.49277,13.0,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Destroyed,https://database.eamena.org/report/ad9e7470-dc7c-4773-ad5f-143107a36bdc
+EAMENA-0117233,Lebanon,,,33.21760,35.26505,13.1,Unknown Period,,Building,Poor,https://database.eamena.org/report/dab4a5df-82bc-43da-b8e9-e2a1fe0e1fbc
+EAMENA-0190449,Lebanon,,,33.38891,35.49230,13.1,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/4a66140c-27e6-44fd-ae17-6e43f12b48e0
+EAMENA-0190456,Lebanon,,,33.39158,35.49996,13.1,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/e03e6c53-102a-4ef0-bf14-469ebc2247c1
+EAMENA-0117272,Lebanon,,,33.21886,35.29613,13.1,Unknown Period,,Field System,Destroyed,https://database.eamena.org/report/d82fce35-404d-4f76-ae35-32ba33399c42
+EAMENA-0185345,Jordan,,,32.58804,35.72549,13.1,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/22d37936-0ee1-4f09-841a-8d6fb37676f7
+EAMENA-0190455,Lebanon,,,33.39129,35.49843,13.1,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/b33c0690-e7ba-48c4-bee0-905986a4c578
+EAMENA-0185668,Jordan,,,31.82631,35.68752,13.2,Unknown Period,,Dolmen,Poor,https://database.eamena.org/report/4ef67279-ef24-4e65-abf7-4d72238922e9
+EAMENA-0117271,Lebanon,,,33.21883,35.29888,13.2,Unknown Period,,Field System,Poor,https://database.eamena.org/report/6a70e8eb-62b5-45fb-af1a-05bdd826863a
+EAMENA-0185240,Jordan,,,30.99476,35.52904,13.2,Chalcolithic,"Chalcolithic, Late",,,https://database.eamena.org/report/2e4a8cb5-d63f-460d-b8ea-b037d49c32ce
+EAMENA-0184751,Jordan,,,32.60507,35.75195,13.2,Unknown Period,,Tell,Unknown,https://database.eamena.org/report/2ec9fdf4-ad02-49d5-a97d-eb03fcb879d4
+EAMENA-0134589,Jordan,,,30.67237,35.38990,13.2,Classical/Pre-Islamic; Iron Age,Nabataean; Iron Age 1; Iron Age 2; Roman Imperial,Field System,Fair,https://database.eamena.org/report/86aa8978-e604-423e-b381-66c09674466c
+EAMENA-0185561,Jordan,,,30.99345,35.52855,13.2,Chalcolithic,"Chalcolithic, Late",,,https://database.eamena.org/report/524fd01c-3806-4540-9dfe-df65321e3f67
+EAMENA-0190454,Lebanon,,,33.39155,35.49764,13.2,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/417ae3be-fc21-4381-bae7-66f09b51fb26
+EAMENA-0134588,Jordan,,,30.67224,35.39029,13.2,Neolithic; Classical/Pre-Islamic; Iron Age; Bronze Age; Islamic; Chalcolithic,"Neolithic, Late/Ceramic/Pottery; Byzantine; Iron Age 2; Early Bronze Age",Tomb/Grave/Burial; Unknown,Fair,https://database.eamena.org/report/d4b6bebb-b93a-45d2-acfb-65b39cc766dc
+EAMENA-0184459,Jordan,,,30.99267,35.52857,13.2,Chalcolithic,"Chalcolithic, Late",,,https://database.eamena.org/report/607c6db0-582b-4600-9a36-50255f17b559
+EAMENA-0186031,Jordan,,,30.99504,35.52997,13.2,Chalcolithic,"Chalcolithic, Late",,,https://database.eamena.org/report/f09f5853-1069-4e24-8ba7-6c5a65103355
+EAMENA-0236804,Syria,,,33.06199,35.99197,13.2,Islamic; العصر الكلاسيكي/ماقبل الأسلام (الشام/بلاد الرافدين/إيران/شمال اجزيرة العربية/; Islamic,"Islamic, Middle; بعد الأخميني/ هلنستي/ سيلوقي (الشام/ بلاد الرافدين/ إيران); Roman Imperial; Byzantine",,Poor,https://database.eamena.org/report/747b6f7d-0ee6-4b3b-a48c-c2ed9c326023
+EAMENA-0117219,Lebanon,,,33.22027,35.27713,13.3,Iron Age; Islamic; Classical/Pre-Islamic,"Iron Age, Post-Assyrian/Achaemenid/Persian; Islamic, Middle; Post-Achaemenid/Hellenistic/Seleucid; Byzantine",Tomb/Grave/Burial; Church/Chapel,Destroyed,https://database.eamena.org/report/a3d63c29-71b5-4aef-ab2b-c050488833dc
+EAMENA-0185296,Jordan,,wardeh,32.22312,35.71256,13.3,Islamic,"Islamic, Middle",Production/Processing (Metal),Fair,https://database.eamena.org/report/b80f709c-8489-4a44-944b-ec2ca3b5e39a
+EAMENA-0190262,Lebanon,,,33.38943,35.48971,13.3,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Settlement/Habitation Site,,https://database.eamena.org/report/eeb87474-4bda-41dc-abbe-387bc6ef29d5
+EAMENA-0117236,Lebanon,,,33.22059,35.28703,13.3,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/0344b8d3-5a69-438e-9635-f66230a1cb15
+EAMENA-0117235,Lebanon,,,33.22066,35.28715,13.3,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/ec5cd0a6-f0b3-49aa-9e02-34bfe4e3ab0b
+EAMENA-0117251,Lebanon,,,33.20158,35.37453,13.3,Unknown Period,,Building,Poor,https://database.eamena.org/report/bd84f5bc-1f16-4e95-9815-f0e3c1a95f9b
+EAMENA-0134446,Jordan,,,30.67085,35.39066,13.3,Classical/Pre-Islamic; Bronze Age; Neolithic,"Nabataean; Early Bronze Age; Neolithic, Late/Ceramic/Pottery",Barrage/Dam; Field System; Aqueduct,Destroyed,https://database.eamena.org/report/1df6939c-ea05-4d60-94e1-715fc5dd1ef4
+EAMENA-0190420,Lebanon,,,33.39229,35.49656,13.3,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Destroyed,https://database.eamena.org/report/b6fd8e57-e6cd-4fdc-bb91-b12000df45a3
+EAMENA-0116022,Lebanon,,,33.52405,35.79241,13.3,Unknown Period,,,,https://database.eamena.org/report/2aec2dda-141d-4a0b-84b2-0658f893dc34
+EAMENA-0190261,Lebanon,,,33.38860,35.48628,13.3,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Settlement/Habitation Site,,https://database.eamena.org/report/7631311f-e08c-437c-88c7-a708deec3f5b
+EAMENA-0190453,Lebanon,,,33.39274,35.49749,13.3,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/5a9dfa6c-fc82-4f44-9ded-9504744efa3d
+EAMENA-0184560,Jordan,,,32.60148,35.74972,13.3,Unknown Period,,Production/Processing (Agricultural),Unknown,https://database.eamena.org/report/28172d98-f96b-450b-9c4c-27d8bd1c7915
+EAMENA-0190452,Lebanon,,,33.39263,35.49557,13.4,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/4f3d7727-26ed-40d9-8f0b-3d423e2a4c79
+EAMENA-0184371,Jordan,,,32.50961,35.72243,13.4,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/c8ee4dd0-bc69-4b11-8adf-4b22aaddb877
+EAMENA-0185660,Jordan,,,32.29989,35.70758,13.4,Classical/Pre-Islamic; Iron Age,Byzantine; Iron Age,Unknown,Fair,https://database.eamena.org/report/f59c0b18-309c-4d1c-b5ac-7ae8bbf87bb4
+EAMENA-0115774,Lebanon,,,33.52623,35.84228,13.4,Chalcolithic; Neolithic; Palaeolithic,"Chalcolithic, Early; Neolithic, Late/Ceramic/Pottery, Late",,,https://database.eamena.org/report/288d807b-e3a9-4294-b700-9b0a01e14c8a
+EAMENA-0117273,Lebanon,,,33.22184,35.29300,13.4,Unknown Period,,Field System,Poor,https://database.eamena.org/report/6cb9f219-b9b0-49d8-bf3e-21f93d87ae46
+EAMENA-0190417,Lebanon,,,33.39082,35.48760,13.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Destroyed,https://database.eamena.org/report/6045bda4-db58-4fa6-99dd-c8463ed87d43
+EAMENA-0115900,Lebanon,,,33.52475,35.78608,13.5,Chalcolithic; Neolithic,"Chalcolithic, Early; Neolithic, Late/Ceramic/Pottery, Early; Neolithic, Late/Ceramic/Pottery, Late",,,https://database.eamena.org/report/aa1e9701-d4be-4bb7-b37f-be9fcb88ecc6
+EAMENA-0185837,Jordan,,,32.41137,35.70628,13.5,Contemporary Islamic,Second World War,House/Dwelling,Fair,https://database.eamena.org/report/3738b36e-a5ce-425e-9709-723f4e730cff
+EAMENA-0186056,Jordan,,,32.50959,35.72378,13.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/a34a341e-a27b-4b9f-bd2e-2683fa457c24
+EAMENA-0190415,Lebanon,,,33.38974,35.48329,13.6,Unknown Period,,Tell,Good,https://database.eamena.org/report/7c1bfade-8c0b-4a79-aaaa-ab27aacc6e4a
+EAMENA-0186038,Jordan,,,30.99204,35.53225,13.6,Chalcolithic,"Chalcolithic, Late",,,https://database.eamena.org/report/386461d8-0011-4138-8ca7-feef55caf804
+EAMENA-0190416,Lebanon,,,33.39156,35.48670,13.6,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern; Building,Unknown,https://database.eamena.org/report/628225bc-715a-48d8-b59b-2aee3e97cf23
+EAMENA-0190451,Lebanon,,,33.39440,35.49397,13.6,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Destroyed,https://database.eamena.org/report/a355c53a-257d-490e-9852-28a745d28bc6
+EAMENA-0116023,Lebanon,,,33.52749,35.84597,13.6,Unknown Period,,,,https://database.eamena.org/report/782e9681-4e75-440d-b0d1-df433d19e5ae
+EAMENA-0190263,Lebanon,,,33.39292,35.48953,13.6,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Settlement/Habitation Site,,https://database.eamena.org/report/19c220a8-8ef6-4465-a1a9-be8d6189feb4
+EAMENA-0184804,Jordan,,,32.60329,35.75772,13.6,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/a5933f51-c00b-426f-a305-46fcdf78e035
+EAMENA-0184268,Jordan,,,32.40737,35.70566,13.7,Unknown Period,,Tomb/Grave/Burial,Fair,https://database.eamena.org/report/3ef66ecc-680e-4557-b27e-dc551a8f28c1
+EAMENA-0185027,Jordan,,,32.50989,35.72488,13.7,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/0c08434d-636d-4b12-86a1-91c4a5962009
+EAMENA-0135619,Jordan,,,31.75314,35.70316,13.7,Neolithic,"Neolithic, Early/Aceramic/Pre-Pottery",Settlement/Habitation Site,Poor,https://database.eamena.org/report/5e7fb37c-e32a-46bf-86ce-9393a1384e18
+EAMENA-0117296,Lebanon,,,33.20235,35.36786,13.7,Unknown Period,,Clearance Pile,Good,https://database.eamena.org/report/5dad1d6f-ad25-4951-afb0-01bd2afc974a
+EAMENA-0186085,Jordan,,,30.97875,35.52910,13.7,Bronze Age; Chalcolithic,"Early Bronze Age 1; Chalcolithic, Late",,,https://database.eamena.org/report/bb653270-3c4e-4071-a908-aa7ba0988d5d
+EAMENA-0117238,Lebanon,,,33.22469,35.28908,13.7,Unknown Period,,Enclosure; Building,Fair,https://database.eamena.org/report/f18f8fc6-20ee-435b-a862-0be9815562f4
+EAMENA-0185054,Jordan,,,32.39003,35.70978,13.8,Unknown Period,,Unknown,Good,https://database.eamena.org/report/70efd80e-dc77-4486-b6a5-48508a52a672
+EAMENA-0185713,Jordan,,,32.47662,35.72579,13.8,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/8b83af8d-f035-4f28-a53b-746f08229b32
+EAMENA-0184905,Jordan,,,32.40672,35.70679,13.8,Contemporary Islamic,"Contemporary Islamic, Modern",House/Dwelling,Fair,https://database.eamena.org/report/f6ed702b-b026-44c9-bc5d-845191434574
+EAMENA-0190419,Lebanon,,,33.39626,35.49457,13.8,Unknown Period,,Tell,Good,https://database.eamena.org/report/31e1cd58-3b70-4cd6-97ef-eedf5ec18a4b
+EAMENA-0135617,Jordan,,,31.75362,35.70466,13.8,Unknown Period,,Building/Enclosure,Fair,https://database.eamena.org/report/c6208f69-d04c-4861-87c5-1021bdf8aa32
+EAMENA-0185509,Jordan,,,30.38359,35.30366,13.8,Classical/Pre-Islamic,"Nabataean; Roman Imperial, Late",,Fair,https://database.eamena.org/report/bb61dd31-2bf1-4282-a83f-92f4adb9bea4
+EAMENA-0185666,Jordan,,,32.62253,35.79443,13.8,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/02d519d4-1d6d-490d-b8ba-ae8454612db8
+EAMENA-0184825,Jordan,,,32.27346,35.71752,13.8,Islamic; Classical/Pre-Islamic,"Islamic, Early; Roman Imperial; Islamic, Late; Byzantine",Tomb/Grave/Burial; Well; Mosque/Imam/Marabout; Church/Chapel; Building,Good,https://database.eamena.org/report/805a58ff-9d49-44f2-9497-77f70ff43ac8
+EAMENA-0116021,Lebanon,,,33.53126,35.81831,13.9,Unknown Period,,,,https://database.eamena.org/report/464ec075-8817-4399-a9fd-9e8f4d29848c
+EAMENA-0185433,Jordan,,,31.79270,35.70240,13.9,Unknown Period,,,,https://database.eamena.org/report/89e5dce5-c973-4c2e-b358-56ac758890e8
+EAMENA-0184273,Jordan,,,30.27471,35.27992,13.9,Contemporary Islamic,First World War,,Fair,https://database.eamena.org/report/30ea08b3-22b7-4963-b91b-4ff83a67cd3e
+EAMENA-0135618,Jordan,,,31.75123,35.70535,13.9,Classical/Pre-Islamic,Roman/Byzantine,Unknown,Poor,https://database.eamena.org/report/4dbeca20-e04c-4d25-b737-ae9671c87f76
+EAMENA-0186076,Jordan,,,32.40586,35.70782,13.9,Contemporary Islamic,"Contemporary Islamic, Modern",House/Dwelling,Fair,https://database.eamena.org/report/a54af8e5-a613-4b63-9038-289b52909054
+EAMENA-0117232,Lebanon,,,33.22610,35.27356,13.9,Unknown Period,,Building,Poor,https://database.eamena.org/report/0870557b-27fe-49f1-85ef-0df05d86b359
+EAMENA-0274205,Lebanon,,,33.22617,35.27402,13.9,,,,,https://database.eamena.org/report/d8058599-3221-4fc8-af66-65e2f9497dec
+EAMENA-0184622,Jordan,,,32.40628,35.70859,14.0,Unknown Period,,Tomb/Grave/Burial,Fair,https://database.eamena.org/report/3c9d08ad-1dfb-4e94-911f-779e4eacaca6
+EAMENA-0190447,Lebanon,,,33.39310,35.48192,14.0,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Unknown,https://database.eamena.org/report/b7ea6593-9ee7-492d-a7b5-3af7acef03bd
+EAMENA-0116834,Lebanon,,,33.22276,35.24605,14.0,Classical/Pre-Islamic,Byzantine; Roman Imperial,Settlement/Habitation Site,Unknown,https://database.eamena.org/report/52d89d28-344c-4e6f-86d2-1cb211914888
+EAMENA-0190293,Lebanon,,,33.39958,35.49971,14.0,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Wadi Wall; Field System,,https://database.eamena.org/report/a8232426-6620-4155-9a2f-d4ce74e57f25
+EAMENA-0185726,Jordan,,,32.39373,35.71157,14.0,Unknown Period,,Unknown,Fair,https://database.eamena.org/report/d4400432-03fd-4e8c-ad33-988931081e36
+EAMENA-0184591,Jordan,,,32.58706,35.73921,14.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/a634561e-c3e0-4e09-8162-10d0b5d48de7
+EAMENA-0133883,Jordan,,,31.75152,35.70675,14.0,Neolithic,"Neolithic, Late/Ceramic/Pottery",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/145ab304-fe85-4504-afb4-db2b4b764d0b
+EAMENA-0116835,Lebanon,,,33.22033,35.23084,14.0,Classical/Pre-Islamic,Roman Imperial; Post-Achaemenid/Hellenistic/Seleucid,Unknown,Unknown,https://database.eamena.org/report/fd767ef9-8a30-480e-a46a-3b4c54a52f2e
+EAMENA-0184909,Jordan,,,32.06375,35.69182,14.1,Classical/Pre-Islamic; Iron Age,Post-Achaemenid/Hellenistic/Seleucid; Iron Age; Roman Imperial; Byzantine,Unknown,Fair,https://database.eamena.org/report/8c1c890d-fdd8-4b3d-95fc-34faa20dc7fe
+EAMENA-0152770,Jordan,,,29.50219,35.08822,14.1,Unknown Period,,Enclosure,Unknown,https://database.eamena.org/report/630a6ccf-93d9-41eb-aeb6-f3e7173af6fb
+EAMENA-0117274,Lebanon,,,33.21889,35.36704,14.1,Unknown Period,,Field System,Poor,https://database.eamena.org/report/93c7d3eb-a7d8-464a-9592-337e0d5a145b
+EAMENA-0133882,Jordan,,,31.75390,35.70841,14.1,Neolithic,"Neolithic, Late/Ceramic/Pottery; Neolithic, Early/Aceramic/Pre-Pottery A",Settlement/Habitation Site,Very Bad,https://database.eamena.org/report/54e389de-2354-405f-8789-9e51937049d3
+EAMENA-0185400,Jordan,,,32.06307,35.69327,14.2,Contemporary Islamic,"Contemporary Islamic, Early 20th century",Building/Enclosure,Fair,https://database.eamena.org/report/0cba060f-2524-4e6e-84b9-fbeabcbe87e9
+EAMENA-0117231,Lebanon,,,33.22775,35.30656,14.2,Classical/Pre-Islamic,Roman Imperial,Tomb/Grave/Burial,Unknown,https://database.eamena.org/report/6856c4a1-3654-47a7-8e9e-1990ee354f1e
+EAMENA-0152771,Jordan,,,29.50350,35.09035,14.2,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/99e46c1d-6e16-4eea-9c79-ce9e8dffbb07
+EAMENA-0116020,Lebanon,,,33.53290,35.84798,14.3,Unknown Period,,,,https://database.eamena.org/report/d10e0697-4e7b-4d8c-9e7d-8958d9e773d4
+EAMENA-0185306,Jordan,,,32.06276,35.69403,14.3,Islamic; Classical/Pre-Islamic,Byzantine; Roman Imperial,Unknown,Unknown,https://database.eamena.org/report/169617ae-0a9c-431f-94dd-5c7664ec69bc
+EAMENA-0185894,Jordan,,,32.36590,35.71823,14.3,Unknown Period,,Settlement/Habitation Site; House/Dwelling; Unknown,Poor,https://database.eamena.org/report/cda53709-f6cd-47e6-9f7a-c7f09b083759
+EAMENA-0184414,Jordan,,,32.58649,35.74468,14.4,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/fcd98bf9-d5dc-46ab-a36b-57ee79818423
+EAMENA-0184654,Jordan,,,32.36500,35.71875,14.4,Islamic,"Islamic, Early",Mosque/Imam/Marabout,Good,https://database.eamena.org/report/e67ea55b-a5cd-46c0-9fad-dd03e7599d28
+EAMENA-0190446,Lebanon,,,33.39658,35.47863,14.4,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Destroyed,https://database.eamena.org/report/6162f925-1217-4045-a9ad-14699a05c527
+EAMENA-0184783,Jordan,,,32.35114,35.71816,14.5,Classical/Pre-Islamic; Contemporary Islamic; Islamic,"Roman Imperial; First World War; Islamic, Middle; Islamic, Late; Islamic, Early; Byzantine; Islamic, Late",Tomb/Grave/Burial; House/Dwelling; Church/Chapel,Very Bad,https://database.eamena.org/report/e2995243-6926-4ed4-9277-34b5bac56b00
+EAMENA-0135616,Jordan,,,31.75360,35.71176,14.5,Classical/Pre-Islamic,Byzantine,Monastic Complex,,https://database.eamena.org/report/f156e869-1ba7-4fa6-a2c5-d165f0c09b7e
+EAMENA-0274241,Lebanon,,,33.37440,35.44067,14.5,,,,,https://database.eamena.org/report/fadf4ac0-9de8-4194-afc9-e637d6f3659a
+EAMENA-0185732,Jordan,,,32.55745,35.73505,14.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/37f5f179-6f94-42a8-8e90-ebb601d3ed69
+EAMENA-0135913,Jordan,,,31.00126,35.54989,14.6,Neolithic,"Neolithic, Early/Aceramic/Pre-Pottery A",Tomb/Grave/Burial; Settlement/Habitation Site; Storage Facility; Funerary Complex,Poor,https://database.eamena.org/report/b88a40d1-617c-4162-8c36-a3623a474b6c
+EAMENA-0190292,Lebanon,,,33.39595,35.47240,14.6,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Wadi Wall,,https://database.eamena.org/report/cc0c5e2e-cda6-48a2-9094-008ca8bb119d
+EAMENA-0190260,Lebanon,,,33.39701,35.47455,14.7,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Settlement/Habitation Site,,https://database.eamena.org/report/a43251f7-65ce-4446-b574-f6b6301cf974
+EAMENA-0117269,Lebanon,,,33.22190,35.36151,14.7,Unknown Period,,Field System,Poor,https://database.eamena.org/report/23d72369-f5dc-4387-b479-55be39de4b49
+EAMENA-0184953,Jordan,قصبة عجلون,,32.36218,35.72213,14.7,Classical/Pre-Islamic; إسلامي (الشام/ الجزيرة العربية),Byzantine; روماني/ بيزنطي (الشام/ بلاد الرافدين); إسلامي، متأخر (مملوكي/ رسولي) (الشام/ الجزيرة العربية),Church/Chapel; Well; Tomb/Grave/Burial; تبليط/فسيفساء/رصف; حوض/ خزان,Good,https://database.eamena.org/report/ad30fb19-2363-4e65-a144-254483f6e164
+EAMENA-0117223,Lebanon,,,33.23387,35.26981,14.8,Classical/Pre-Islamic,Post-Achaemenid/Hellenistic/Seleucid; Roman Imperial,Unknown,Unknown,https://database.eamena.org/report/41d4d621-fb76-420b-8bc9-fe653ac77b1b
+EAMENA-0185362,Jordan,,,32.59779,35.77011,14.8,Unknown Period,,Tell,Unknown,https://database.eamena.org/report/7fb03bb7-b602-41b5-9163-9648e43b053f
+EAMENA-0133973,Lebanon,,,33.28058,35.37580,14.9,Classical/Pre-Islamic; Islamic,"Roman Imperial; Byzantine; Islamic, Middle",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/f72d146d-d14e-416d-83cd-94a7e5ea2915
+EAMENA-0116833,Lebanon,,,33.22834,35.21646,14.9,Classical/Pre-Islamic; Neolithic; Islamic,"Roman Imperial; Byzantine; Post-Achaemenid/Hellenistic/Seleucid; Islamic, Middle; Islamic, Early",Reservoir/Birka; Aqueduct; Well,Unknown,https://database.eamena.org/report/084f5501-1556-4b74-a80e-a206b49f8ff1
+EAMENA-0185672,Jordan,,,31.56522,35.62338,14.9,Classical/Pre-Islamic,Roman Imperial,Cemetery,Fair,https://database.eamena.org/report/9a3a8f1d-611e-480f-962c-5948af270e91
+EAMENA-0184926,Jordan,,,31.56533,35.62345,14.9,Classical/Pre-Islamic,Roman Imperial,Cemetery,Poor,https://database.eamena.org/report/f998e284-4332-46c5-8ab4-97cfe1634509
+EAMENA-0117240,Lebanon,,,33.22258,35.35157,14.9,Unknown Period,,Clearance Pile; Field System,Good,https://database.eamena.org/report/8d76d9db-71b5-4396-8c1c-cfd050be519b
+EAMENA-0115899,Lebanon,,,33.53406,35.77097,14.9,Unknown Period,,,,https://database.eamena.org/report/04abb3d0-5038-40e9-8f7b-0f6bcd406739
+EAMENA-0190264,Lebanon,,,33.40391,35.48528,14.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Settlement/Habitation Site; Cistern,,https://database.eamena.org/report/21e7e042-ce28-46d4-b01a-4565c9266359
+EAMENA-0185096,Jordan,,,31.56728,35.62409,14.9,Classical/Pre-Islamic,Roman Imperial,Cistern; Fort/Fortress/Castle; Column/Obelisk; Channel; Basin/Tank,Fair,https://database.eamena.org/report/6ca0aced-d2da-49a4-8b91-b10dc0f54c07
+EAMENA-0190291,Lebanon,,,33.39826,35.47103,14.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Wadi Wall,,https://database.eamena.org/report/c16626c7-9b65-437e-a83b-510fdb15207d
+EAMENA-0184927,Jordan,,,32.46710,35.73672,15.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/1002832b-d8d3-4261-ad1e-7e1c7327b32e
+EAMENA-0184488,Jordan,,,32.32345,35.72509,15.0,Islamic,"Islamic, Late; Islamic, Early; Islamic, Middle",Unknown,Fair,https://database.eamena.org/report/56284f80-2828-4018-bd0f-7be8d8b43c40
+EAMENA-0138637,Lebanon,,,33.23109,35.20976,15.2,Unknown Period,,Ship/Wreck,Good,https://database.eamena.org/report/faca3886-441d-4ef0-869f-e6bdab48d1da
+EAMENA-0190290,Lebanon,,,33.40170,35.47328,15.2,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Wadi Wall; Field System; Platform/Terrace,,https://database.eamena.org/report/7ce16c66-e05d-4ee4-a6b5-cd02e823dd27
+EAMENA-0184920,Jordan,,,32.32742,35.72630,15.2,Contemporary Islamic,Second World War,House/Dwelling,Very Bad,https://database.eamena.org/report/7700cf01-d147-4a3f-b2d7-7bbab29cc659
+EAMENA-0086145,Jordan,,,31.05195,35.58615,15.2,Islamic; Iron Age; Classical/Pre-Islamic; Bronze Age,"Islamic, Late; Islamic, Late; Iron Age 2; Islamic, Middle; Nabataean; Early Bronze Age 1; Late Bronze Age",House/Dwelling; Ramparts/Fortification/Defensive Earthwork; Fort/Fortress/Castle,Fair,https://database.eamena.org/report/3a7b3c33-93fb-4be2-8879-4799aa238db1
+EAMENA-0185336,Jordan,,,32.57405,35.74194,15.3,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/7fb5e99f-2e5d-4cad-816d-0de0f3e9e146
+EAMENA-0274238,Lebanon,,,33.28135,35.37166,15.3,,,,,https://database.eamena.org/report/188c5ec8-31aa-4c12-b4aa-3ce60fcb5f9b
+EAMENA-0236315,Syria,,,32.92639,36.05028,15.3,العصر الكلاسيكي/ماقبل الأسلام (الشام/بلاد الرافدين/إيران/شمال اجزيرة العربية/; Islamic,"Roman Imperial; Islamic, Middle",,Fair,https://database.eamena.org/report/aa604940-766e-4892-90e2-9d802a46f51a
+EAMENA-0137702,Jordan,,,30.60654,35.37708,15.3,Epipalaeolithic,"Epipalaeolithic, Late",Settlement/Habitation Site,,https://database.eamena.org/report/a182926a-cdb2-4eef-a4bf-5c185499739d
+EAMENA-0185204,Jordan,,,32.32831,35.72747,15.3,Islamic,"Islamic, Middle",Unknown,Fair,https://database.eamena.org/report/f53f5e34-eaa7-446f-97dc-e16bb7fdb2d6
+EAMENA-0185833,Jordan,قصبة عجلون,,32.32429,35.72833,15.3,Islamic; Classical/Pre-Islamic; إسلامي (الشام/ الجزيرة العربية),إسلامي، وسيط (فاطمي/ أيوبي) (الشام/ الجزيرة العربية); Byzantine; إسلامي، متأخر (مملوكي/ رسولي) (الشام/ الجزيرة العربية),Church/Chapel; Well; Fort/Fortress/Castle; Production/Processing (Metal); برج مراقبة/ نقطة مراقبة; متاريس/ تحصينات/ منشآت طينية دفاعية,Good,https://database.eamena.org/report/70846cef-698f-4c16-a62e-66c6a14b610f
+EAMENA-0185338,Jordan,,,32.48865,35.74420,15.4,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/3bc58a69-9ea8-474a-ab3c-f6617651b193
+EAMENA-0115898,Lebanon,,,33.53308,35.75241,15.4,Unknown Period,,,,https://database.eamena.org/report/c00ae8cb-9ae4-4b8d-9d1a-90345a8c78a3
+EAMENA-0190418,Lebanon,,,33.41012,35.48796,15.5,Unknown Period,,Tell,Good,https://database.eamena.org/report/e3dcccac-bb66-4df5-9c8b-3de4dd6fb2d8
+EAMENA-0184957,Jordan,,,32.07100,35.70905,15.5,Islamic; Unknown Period,"Islamic, Middle; Islamic, Late",Tomb/Grave/Burial; Mosque/Imam/Marabout,Poor,https://database.eamena.org/report/f374e9c4-9558-496a-a562-0557afa5da98
+EAMENA-0086061,Jordan,,,31.13685,35.60656,15.6,Islamic; Classical/Pre-Islamic; Iron Age,"Byzantine; Roman Imperial, Late; Nabataean; Post-Achaemenid/Hellenistic/Seleucid; Iron Age 1",Settlement/Habitation Site; Ramparts/Fortification/Defensive Earthwork,Unknown,https://database.eamena.org/report/46a10ebd-5422-4b72-91f1-52c6695826a4
+EAMENA-0137320,Jordan,,,30.60519,35.37970,15.6,Bronze Age; Neolithic; Epipalaeolithic; Palaeolithic,Early Bronze Age,Settlement/Habitation Site,,https://database.eamena.org/report/bea7e43c-2ed6-414e-b5ba-0e702560918a
+EAMENA-0115773,Lebanon,,,33.53365,35.89262,15.6,Unknown Period,,,,https://database.eamena.org/report/9f69ad3c-4fa3-44d5-950e-d3c50e99c6e7
+EAMENA-0190414,Lebanon,,,33.40852,35.47760,15.7,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Destroyed,https://database.eamena.org/report/1fa48fc4-85f1-4dd0-84c9-4325bd779b60
+EAMENA-0184574,Jordan,,,32.34087,35.72960,15.7,Unknown Period,,Well,Good,https://database.eamena.org/report/c455d5ab-05b4-415d-b26a-e41a88869092
+EAMENA-0185504,Jordan,,,32.00431,35.70107,15.7,Classical/Pre-Islamic; Islamic,Roman Imperial,Tomb/Grave/Burial; Flooring/Mosaic/Paving,Destroyed,https://database.eamena.org/report/b7f1bf23-8eec-4c59-bba9-4a940d044a75
+EAMENA-0190445,Lebanon,,,33.40854,35.47629,15.7,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Good,https://database.eamena.org/report/09965a40-2b95-4afa-9b81-cbeb36d389e5
+EAMENA-0190295,Lebanon,,,33.41211,35.48400,15.8,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Platform/Terrace,,https://database.eamena.org/report/0c3eb355-3579-4697-9046-98e6dc2fe65d
+EAMENA-0116832,Lebanon,,,33.23671,35.21613,15.8,Iron Age; Bronze Age; Chalcolithic; Classical/Pre-Islamic,Middle Bronze Age; Early Bronze Age; Byzantine; Roman Imperial,Tell,Unknown,https://database.eamena.org/report/78654cbb-6164-4d94-8320-943a42a5faf9
+EAMENA-0086062,Jordan,,,31.13383,35.60926,15.8,Islamic; Classical/Pre-Islamic; Iron Age,"Islamic, Late; Nabataean; Iron Age 1; Byzantine; Islamic, Middle; Islamic, Late",Building; Enclosure,Unknown,https://database.eamena.org/report/83ac747a-ed2d-495d-868b-aa89f537a593
+EAMENA-0185352,Jordan,,,31.96318,35.71210,15.8,Islamic; Classical/Pre-Islamic,Byzantine; Post-Achaemenid/Hellenistic/Seleucid,Settlement/Habitation Site,Unknown,https://database.eamena.org/report/9f59a46a-97b8-4d5a-b718-37c3a9957e7a
+EAMENA-0184361,Jordan,,,31.56618,35.63361,15.8,Classical/Pre-Islamic,Byzantine,,Fair,https://database.eamena.org/report/40146755-0206-4265-93b4-2ca9f6a0e491
+EAMENA-0185518,Jordan,,,31.79866,35.72240,15.8,Iron Age; Classical/Pre-Islamic; Islamic,"Iron Age 2; Post-Achaemenid/Hellenistic/Seleucid; Islamic, Late; Byzantine; Roman Imperial",Road/Track; Sub-surface Material; Fort/Fortress/Castle,Unknown,https://database.eamena.org/report/1d24f097-b950-4342-bb8a-fdda3bdca97a
+EAMENA-0190413,Lebanon,,,33.41066,35.47870,15.8,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Destroyed,https://database.eamena.org/report/ebd1ca16-e693-4180-8626-1583a0122fa8
+EAMENA-0117224,Lebanon,,,33.23656,35.33871,15.9,Bronze Age; Iron Age; Classical/Pre-Islamic,Late Bronze Age; Byzantine; Middle Bronze Age,Cemetery,Unknown,https://database.eamena.org/report/1eb5b9a3-ca61-490a-972b-412f685f17b7
+EAMENA-0186035,Jordan,,,32.40047,35.73147,16.0,Classical/Pre-Islamic; Iron Age; Contemporary Islamic; Unknown Period,Byzantine; Iron Age 2; First World War,Unknown,Very Bad,https://database.eamena.org/report/070c720b-5981-417d-a932-1ebb2c414567
+EAMENA-0185691,Jordan,,,32.58017,35.76313,16.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/5323cab9-fbe0-41dc-bae4-1e1d15e241ab
+EAMENA-0135615,Jordan,,,31.24423,35.57588,16.0,Unknown Period,,Mill (water),Good,https://database.eamena.org/report/a64541c7-4851-4f21-9062-869b730d8716
+EAMENA-0136885,Jordan,Madaba,,31.73155,35.72419,16.0,Unknown Period,,Building/Enclosure,,https://database.eamena.org/report/00b7cf09-e18f-436d-b68f-338e447ccb49
+EAMENA-0119703,Jordan,,,31.24139,35.57752,16.1,Neolithic,"Neolithic, Late/Ceramic/Pottery; Neolithic, Early/Aceramic/Pre-Pottery A",Unknown; Building; Hearth/Oven,Fair,https://database.eamena.org/report/018573a2-bc20-413c-a7d3-dada557969b6
+EAMENA-0086146,Jordan,,,31.04177,35.59139,16.1,Classical/Pre-Islamic; Iron Age,Byzantine; Nabataean,Unknown,Fair,https://database.eamena.org/report/a0df655b-de07-4c99-90ee-a8be44ff6b4d
+EAMENA-0115909,Lebanon,,,33.54958,35.85312,16.2,Unknown Period,,,,https://database.eamena.org/report/9213d1cc-68a9-4473-9e69-7bb5130d2bb6
+EAMENA-0117222,Lebanon,,,33.24515,35.30823,16.2,Unknown Period,,Cemetery,Unknown,https://database.eamena.org/report/629361dd-646d-4817-af2d-b7f190c064ee
+EAMENA-0190412,Lebanon,,,33.41428,35.47909,16.2,Islamic; Contemporary Islamic,"Islamic, Late; Contemporary Islamic, Early 20th century",Building,Destroyed,https://database.eamena.org/report/7a9313c0-62b1-4611-af0a-de6499187e02
+EAMENA-0184977,Jordan,,,32.59165,35.78454,16.2,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/fc261269-6bf8-4f06-ad3b-06689599b986
+EAMENA-0134424,Jordan,,,31.24245,35.57867,16.2,Neolithic; Chalcolithic,"Neolithic, Late/Ceramic/Pottery",Building; Settlement/Habitation Site; Hearth/Oven,Fair,https://database.eamena.org/report/0e0a53a4-81f7-4461-8f1c-0363b87ea0d0
+EAMENA-0136874,Jordan,Madaba,,31.74560,35.72996,16.3,Contemporary Islamic; Islamic; Unknown Period; Neolithic; Palaeolithic,"Contemporary Islamic, Modern; Islamic, Late",,,https://database.eamena.org/report/2fcf8fcd-641b-489e-8485-85cf5a10cc85
+EAMENA-0184870,Jordan,,,32.33279,35.73746,16.3,Classical/Pre-Islamic,"Roman Imperial, Late",Press/Press Element,Fair,https://database.eamena.org/report/4ef5a414-92b2-4324-9727-f4a579337f84
+EAMENA-0136876,Jordan,Madaba,,31.71834,35.72264,16.3,Unknown Period,,Tomb/Grave/Burial; Building; Enclosure,Poor,https://database.eamena.org/report/496a0609-5932-4905-8f2a-478a86ac9003
+EAMENA-0185202,Jordan,,,32.21491,35.74445,16.4,Islamic; Classical/Pre-Islamic,Byzantine; Roman Imperial,Unknown,Poor,https://database.eamena.org/report/3a53c0fd-7d0d-4379-b774-f5c128a35c14
+EAMENA-0185877,Jordan,,,32.53764,35.75276,16.4,Unknown Period,,Wadi Wall,Unknown,https://database.eamena.org/report/c3f9ba96-25d4-4178-b9db-301852fc9f69
+EAMENA-0185838,Jordan,,,32.31598,35.74012,16.4,Islamic; Classical/Pre-Islamic,"Islamic, Late; Byzantine; Islamic, Middle; Islamic, Early",Building; Flooring/Mosaic/Paving; Unknown,Fair,https://database.eamena.org/report/39804c43-331a-477e-8ae5-1dd41f418541
+EAMENA-0086144,Jordan,,,31.05571,35.60143,16.4,Islamic; Classical/Pre-Islamic; Iron Age,"Islamic, Middle; Post-Achaemenid/Hellenistic/Seleucid; Iron Age 2; Roman Imperial, Early; Islamic, Late; Byzantine; Islamic, Late; Nabataean",Cistern; House/Dwelling; Settlement/Habitation Site,Fair,https://database.eamena.org/report/ec2b0168-fbbf-4afe-96aa-d98bfb57bc27
+EAMENA-0136875,Jordan,Madaba,,31.74101,35.73082,16.4,Bronze Age,Early Bronze Age,Dolmen,Unknown,https://database.eamena.org/report/b27491ff-e77a-412d-8b36-2a5e6d41ad8b
+EAMENA-0186064,Jordan,,,32.28349,35.74332,16.4,Unknown Period; Classical/Pre-Islamic,Byzantine,Well; House/Dwelling,Fair,https://database.eamena.org/report/79b875e4-edba-47ff-a391-5b9c614d6360
+EAMENA-0184281,Jordan,,,32.59744,35.80043,16.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/61da3c6c-c2b8-443d-bd9c-d89b85de112f
+EAMENA-0184338,Jordan,,,32.21459,35.74557,16.5,Classical/Pre-Islamic,"Roman Imperial, Late; Byzantine",Mine/Quarry/Extraction; Tomb/Grave/Burial,Poor,https://database.eamena.org/report/6f2077ee-552b-4ba7-8fd1-cb0f6cf03c46
+EAMENA-0185534,Jordan,,,32.40357,35.73640,16.5,Islamic,"Islamic, Late",Mill (water),Poor,https://database.eamena.org/report/2d44d3b7-971e-4674-aca2-37a629742d74
+EAMENA-0136997,Jordan,Madaba,,31.74596,35.73225,16.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Modern; Islamic, Late",Building,Good,https://database.eamena.org/report/7a7d9bf4-9c08-4dec-945f-9285464e98b1
+EAMENA-0190289,Lebanon,,,33.41279,35.46798,16.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Platform/Terrace; Wadi Wall,,https://database.eamena.org/report/129593d8-946c-433c-9cbf-0862f0b36a69
+EAMENA-0190411,Lebanon,,,33.41522,35.47333,16.5,Unknown Period,,Building,Destroyed,https://database.eamena.org/report/28c9ddc0-648d-4832-9db4-e51c16989c62
+EAMENA-0190296,Lebanon,,,33.41712,35.47807,16.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Platform/Terrace,,https://database.eamena.org/report/e029d910-61b0-4513-8599-7f6f8c527f5d
+EAMENA-0185599,Jordan,,,31.77921,35.73397,16.6,Classical/Pre-Islamic,,Building,Poor,https://database.eamena.org/report/350c6c05-077f-4278-8e07-1c8b1d83ef39
+EAMENA-0135620,Jordan,,,31.77916,35.73404,16.6,Classical/Pre-Islamic,Byzantine,Monastic Complex; Church/Chapel,,https://database.eamena.org/report/ed397baa-5d77-461f-847e-e92dfc8bc4e4
+EAMENA-0133884,Jordan,,,31.77936,35.73415,16.6,Neolithic; Classical/Pre-Islamic; Islamic,"Neolithic, Late/Ceramic/Pottery; Roman Imperial; Byzantine",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/7d9aebe1-6308-4591-905d-6ececae1b23e
+EAMENA-0184242,Jordan,,new1.1,31.74687,35.73385,16.6,Islamic,"Islamic, Late",,,https://database.eamena.org/report/ce76e4ab-3baa-43ab-9e7f-64aa28d9d7c0
+EAMENA-0185253,Jordan,,,32.40496,35.73870,16.6,Unknown Period,,Unknown,Poor,https://database.eamena.org/report/b0c2bd86-9c39-4b78-94fb-c7aca1428557
+EAMENA-0136993,Jordan,Madaba,,31.74345,35.73354,16.6,Unknown Period,,Field System; Farm Building,Good,https://database.eamena.org/report/6716e030-21ab-49b2-9f72-6b14fe1749a4
+EAMENA-0116016,Lebanon,,,33.55657,35.82276,16.7,Unknown Period,,,,https://database.eamena.org/report/2532a29d-95d7-4a80-afbb-b9485329d812
+EAMENA-0185173,Jordan,,,32.60508,35.82450,16.7,Unknown Period,,Unknown,Poor,https://database.eamena.org/report/6055cc32-b388-4460-8066-248bc667a542
+EAMENA-0115772,Lebanon,,,33.55671,35.81184,16.7,Islamic,"Islamic, Late",,,https://database.eamena.org/report/94dbe57a-c6ea-447e-9b86-1c579996d3c8
+EAMENA-0185303,Jordan,,,32.60500,35.82501,16.7,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/74f5ea24-7555-4e6d-af5c-84e7399bdb58
+EAMENA-0134587,Jordan,,,31.77845,35.73575,16.7,Classical/Pre-Islamic,Byzantine,Church/Chapel,Poor,https://database.eamena.org/report/e14c7390-6188-46f0-8a4e-48be6015d6fc
+EAMENA-0185761,Jordan,,,31.77845,35.73576,16.7,Unknown Period,,Church/Chapel,Good,https://database.eamena.org/report/9fae3961-b2b6-446c-9e6b-2c8aa452cc9e
+EAMENA-0122305,Jordan,,,30.93966,35.55859,16.7,Islamic; Classical/Pre-Islamic; Iron Age; Bronze Age,Byzantine; Iron Age 1; Early Bronze Age,Settlement/Habitation Site,,https://database.eamena.org/report/b9667c52-ae00-4a34-8772-dfa81ee01bb1
+EAMENA-0185569,Jordan,,,30.42722,35.32344,16.8,Islamic; Classical/Pre-Islamic,"Islamic, Late; Roman Imperial, Late",,Poor,https://database.eamena.org/report/c36215df-cfbc-43aa-990c-58a149874bf6
+EAMENA-0184639,Jordan,,,30.42410,35.32499,16.8,Classical/Pre-Islamic,"Nabataean; Roman Imperial, Late",,Fair,https://database.eamena.org/report/0a563689-e61c-4b39-b65f-a0e41ca22e70
+EAMENA-0136989,Jordan,Madaba,,31.76139,35.73712,16.8,Unknown Period,,Fort/Fortress/Castle,Unknown,https://database.eamena.org/report/95fbf4d5-9405-497d-9b44-ebb6d5b70053
+EAMENA-0136878,Jordan,Madaba,,31.74115,35.73488,16.8,Islamic,"Islamic, Late",Building,,https://database.eamena.org/report/fd9a003b-1687-4f0c-b71d-36b3b19a8e14
+EAMENA-0185324,Jordan,,,32.36303,35.74467,16.8,Classical/Pre-Islamic; Bronze Age; Islamic,"Post-Achaemenid/Hellenistic/Seleucid, Early; Early Bronze Age 1; Islamic, Early; Byzantine; Roman Imperial; Islamic, Middle",Tell,Fair,https://database.eamena.org/report/3b49f758-eb1a-4666-b59e-5c6d27f20aba
+EAMENA-0086083,Jordan,,,31.11665,35.61935,16.9,Classical/Pre-Islamic; Islamic,"Nabataean; Islamic, Late; Islamic, Middle; Islamic, Late; Byzantine",Tomb/Grave/Burial; Settlement/Habitation Site,Poor,https://database.eamena.org/report/06b2cea7-aede-40bf-bb66-15e74db0eb8f
+EAMENA-0086147,Jordan,,,31.03332,35.59526,16.9,Islamic; Bronze Age; Classical/Pre-Islamic,"Islamic, Late; Early Bronze Age; Roman Imperial, Early; Islamic, Late; Byzantine; Nabataean; Islamic, Middle",Settlement/Habitation Site; Building/Enclosure; Building,Poor,https://database.eamena.org/report/97f7eb5f-4941-437f-acbc-30b4615f79fd
+EAMENA-0137006,Jordan,Madaba,,31.74115,35.73567,16.9,Bronze Age; Chalcolithic,"Early Bronze Age; Chalcolithic, Late",Building; Unknown; Ramparts/Fortification/Defensive Earthwork,Fair,https://database.eamena.org/report/b929e163-5f20-41ab-9244-95f906221990
+EAMENA-0185706,Jordan,,,30.42761,35.32475,16.9,Classical/Pre-Islamic,"Roman Imperial, Late",,Poor,https://database.eamena.org/report/8474c7a3-1cc7-4142-9f93-6d7ece5f740a
+EAMENA-0190410,Lebanon,,,33.41825,35.47149,16.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Tell,Fair,https://database.eamena.org/report/4fe4e057-0df6-4dc6-b9a4-5005a8ed6a1c
+EAMENA-0184456,Jordan,,,32.47504,35.75939,16.9,Unknown Period,,Tell,Poor,https://database.eamena.org/report/44be398b-e6e4-4877-a472-5cd69678923c
+EAMENA-0116018,Lebanon,,,33.54574,35.89795,17.0,Unknown Period,,,,https://database.eamena.org/report/1007d514-dc9b-4ed1-9ce6-fdda93da277a
+EAMENA-0236333,Syria,,,32.80428,36.01554,17.1,Unknown Period,,,Poor,https://database.eamena.org/report/875cd207-7d9c-41e6-b28d-88d33ceafb6e
+EAMENA-0137705,Jordan,,,30.89368,35.54501,17.1,Iron Age,Iron Age 2,Fort/Fortress/Castle,,https://database.eamena.org/report/1c50e813-9fd7-4f94-bd36-ac7baa1ae52e
+EAMENA-0116017,Lebanon,,,33.56022,35.80759,17.1,Unknown Period,,,,https://database.eamena.org/report/5060821e-9539-4241-8146-d24dc739578c
+EAMENA-0086063,Jordan,,,31.13817,35.62306,17.1,Classical/Pre-Islamic; Islamic; Iron Age,"Byzantine; Roman Imperial, Late; Islamic, Middle; Iron Age 2; Islamic, Late; Nabataean; Islamic, Late",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/dff96e14-1808-401e-9b13-b9ab589a6131
+EAMENA-0122306,Jordan,,,30.93604,35.56276,17.2,Contemporary Islamic; Islamic; Classical/Pre-Islamic,"Contemporary Islamic, Modern; Contemporary Islamic, Early 20th century; Islamic, Late; Nabataean",Camp (temporary),,https://database.eamena.org/report/2fd43871-0b4c-496f-b2d7-58c3fce16ffc
+EAMENA-0185134,Jordan,,,32.52030,35.76153,17.2,Unknown Period,,Unknown,Poor,https://database.eamena.org/report/2eb5e8b0-9c82-4370-b352-26fbec57cbed
+EAMENA-0136879,Jordan,Madaba,,31.71749,35.73268,17.2,Contemporary Islamic; Islamic,"Contemporary Islamic, Modern; Islamic, Late",Field System; Building; Settlement/Habitation Site,,https://database.eamena.org/report/5c2530c2-ae28-46c9-b69f-b1eea3c6f7ff
+EAMENA-0138648,Jordan,,,29.54365,35.13374,17.3,Classical/Pre-Islamic,Roman/Byzantine,Fort/Fortress/Castle,Poor,https://database.eamena.org/report/1b3a7f5e-3ba7-47a6-abac-2074c9babdff
+EAMENA-0184366,Jordan,,,31.97258,35.72664,17.3,Classical/Pre-Islamic; Neolithic,Byzantine; Roman Imperial,Settlement/Habitation Site; Tomb/Grave/Burial,Unknown,https://database.eamena.org/report/34412f97-a1cd-40fb-8070-45507fbb863b
+EAMENA-0086019,Jordan,,,31.20845,35.60954,17.4,Classical/Pre-Islamic,Byzantine; Nabataean,Watchtower/Observation Post,Unknown,https://database.eamena.org/report/bbeafae1-5d00-42c1-8ca3-bee5ba9881cd
+EAMENA-0179904,Jordan,Irbid - Bait Ras,,32.60362,35.83898,17.4,Classical/Pre-Islamic,,,Poor,https://database.eamena.org/report/606fe3f3-d769-4e3c-b85b-fdcd6a5b5969
+EAMENA-0133958,Lebanon,,,33.25233,35.23496,17.4,Islamic,"Islamic, Middle",Watchtower/Observation Post,Unknown,https://database.eamena.org/report/562f8f6d-9382-476e-8abb-3a02e9ce4bf4
+EAMENA-0137003,Jordan,Madaba,,31.74647,35.74214,17.4,Unknown Period,,Building,Poor,https://database.eamena.org/report/41046743-8d29-4750-a131-83562b755572
+EAMENA-0134454,Jordan,,,31.97354,35.72768,17.4,Neolithic,"Neolithic, Late/Ceramic/Pottery; Neolithic, Early/Aceramic/Pre-Pottery C; Neolithic, Early/Aceramic/Pre-Pottery B",Settlement/Habitation Site; Building,Very Bad,https://database.eamena.org/report/debda25f-5a01-4bf8-bacb-f557bdff3dea
+EAMENA-0185402,Jordan,,,32.33180,35.75006,17.5,Unknown Period,,Tomb/Grave/Burial,Good,https://database.eamena.org/report/405df9c7-a79f-4a2e-b3ba-ba23ba143fe3
+EAMENA-0136873,Jordan,Madaba,,31.73227,35.73982,17.5,Islamic; Contemporary Islamic; Bronze Age; Unknown Period,"Islamic, Late; Contemporary Islamic, Modern; Early Bronze Age",Settlement/Habitation Site; Tomb/Grave/Burial; Dolmen; Mine/Quarry/Extraction; Cistern; Building,,https://database.eamena.org/report/61b20125-ec7d-4663-a203-8e1b915c5f62
+EAMENA-0136992,Jordan,Madaba,,31.75742,35.74381,17.5,Unknown Period,,Enclosure; Unknown; Cistern,,https://database.eamena.org/report/24895f9e-39fb-418f-97b1-e449961561f0
+EAMENA-0136886,Jordan,Madaba,,31.72486,35.73779,17.5,Unknown Period,,Enclosure,,https://database.eamena.org/report/1e0ce5c6-e79e-46f7-8399-1a9c5409b2e1
+EAMENA-0137002,Jordan,Madaba,,31.74806,35.74313,17.5,Classical/Pre-Islamic,Byzantine,Church/Chapel,Fair,https://database.eamena.org/report/89c094f4-73cc-44d1-ad7b-df9902ad6ccf
+EAMENA-0190297,Lebanon,,,33.42405,35.47058,17.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Field System,,https://database.eamena.org/report/6c250ffc-14f6-4845-afac-eab84d2e8050
+EAMENA-0137004,Jordan,Madaba,,31.74898,35.74361,17.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/b76c6bbc-71f7-41ae-91fe-8430859d783f
+EAMENA-0136881,Jordan,Madaba,,31.69655,35.72603,17.5,Unknown Period,,Well,,https://database.eamena.org/report/be2ec580-3e5b-4d6d-a38d-d5562703a464
+EAMENA-0086105,Jordan,,,31.07467,35.61954,17.5,Islamic; Classical/Pre-Islamic; Bronze Age,"Islamic, Late; Nabataean; Islamic, Middle; Late Bronze Age; Islamic, Late; Early Bronze Age 1; Byzantine; Middle Bronze Age; Roman Imperial, Late",Inscription/Rock Art/Relief; Settlement/Habitation Site,Poor,https://database.eamena.org/report/bf8f9a99-3191-45d2-bf45-8e862aee9fa2
+EAMENA-0136999,Jordan,Madaba,,31.74863,35.74388,17.5,Islamic; Classical/Pre-Islamic,"Islamic, Late; Byzantine",Ramparts/Fortification/Defensive Earthwork; Settlement/Habitation Site,Fair,https://database.eamena.org/report/8d06e64f-23da-4a2f-92ed-7b89011f8806
+EAMENA-0185634,Jordan,Ajloun,,32.33061,35.75134,17.6,Islamic,"Islamic, Middle",Tomb/Grave/Burial,Good,https://database.eamena.org/report/438171f0-c692-4f85-ad1c-b9b1bd12f2a6
+EAMENA-0184932,Jordan,,,32.33225,35.75118,17.6,Islamic,"Islamic, Middle; Islamic, Late",Minaret; Mosque/Imam/Marabout,Good,https://database.eamena.org/report/27926aca-6168-4a41-b0cd-f6a4b31f26ed
+EAMENA-0137001,Jordan,Madaba,,31.74971,35.74457,17.6,Classical/Pre-Islamic,Byzantine,Church/Chapel,Destroyed,https://database.eamena.org/report/26274ecf-56e6-4794-8d1d-4290f7e931f9
+EAMENA-0137005,Jordan,Madaba,,31.74717,35.74470,17.6,Unknown Period,,Unknown; Cistern,Unknown,https://database.eamena.org/report/eb478fe6-c686-4ae2-806b-3c5f4ba7fac2
+EAMENA-0122304,Jordan,,,30.94396,35.56897,17.6,Classical/Pre-Islamic; Bronze Age,Byzantine; Early Bronze Age 2; Early Bronze Age 1,Field System; Settlement/Habitation Site,,https://database.eamena.org/report/45c64302-2dd5-45c1-bd80-65492a5765c3
+EAMENA-0086082,Jordan,,,31.11750,35.62781,17.7,Classical/Pre-Islamic,Nabataean,Tomb/Grave/Burial,Unknown,https://database.eamena.org/report/78dabb06-e5d2-4d26-8345-78a18e3f7d35
+EAMENA-0137000,Jordan,Madaba,,31.74991,35.74549,17.7,Classical/Pre-Islamic,Byzantine,Church/Chapel,Fair,https://database.eamena.org/report/99a29ec8-80f3-497f-a619-9f96d4634771
+EAMENA-0184632,Jordan,,,32.28431,35.75673,17.7,Contemporary Islamic; Classical/Pre-Islamic,First World War; Byzantine; Roman Imperial,House/Dwelling; Unknown,Very Bad,https://database.eamena.org/report/c009802c-74e1-4193-9e26-b6167daf8c86
+EAMENA-0184765,Jordan,,,30.39741,35.34213,17.7,Islamic; Classical/Pre-Islamic,"Islamic, Late; Roman Imperial, Late",,Good,https://database.eamena.org/report/9894a3ee-5b92-49c6-b3bb-adf7301f3160
+EAMENA-0184369,Jordan,,,32.33581,35.75215,17.7,Contemporary Islamic,Second World War,Unknown,Unknown,https://database.eamena.org/report/3bec9b2d-50c3-4284-83f0-c4ed0fa59652
+EAMENA-0115770,Lebanon,,,33.56591,35.82406,17.7,Islamic; Unknown Period; Bronze Age,"Islamic, Late; Middle Bronze Age 1; Islamic, Middle",,,https://database.eamena.org/report/3bca6dee-6a8f-4552-a137-a4bc93f63035
+EAMENA-0122303,Jordan,,,30.94774,35.57013,17.7,Contemporary Islamic; Islamic; Classical/Pre-Islamic; Bronze Age,"Contemporary Islamic, Modern; Contemporary Islamic, Early 20th century; Islamic, Late; Byzantine; Roman Imperial, Late; Nabataean; Early Bronze Age 1",Field System,,https://database.eamena.org/report/6ed6a3cb-7dc2-4695-9224-8f3a39485b6c
+EAMENA-0185042,Jordan,,,32.54007,35.76765,17.7,Classical/Pre-Islamic; Bronze Age,Roman Imperial; Early Bronze Age,Production/Processing (Pottery); Church/Chapel,Very Bad,https://database.eamena.org/report/456a0a13-7adb-4ef3-a50c-35b9d3e4d290
+EAMENA-0184994,Jordan,,,32.49082,35.76924,17.7,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/714af75f-bb57-4d5a-a95e-bf990f45d11f
+EAMENA-0184600,Jordan,,,32.33360,35.75304,17.8,Unknown Period,,Unknown,Poor,https://database.eamena.org/report/4b24117f-03da-41c6-aaf9-1afcee2778f7
+EAMENA-0184263,Jordan,,,31.97566,35.73072,17.8,Islamic; Classical/Pre-Islamic; Iron Age,"Islamic, Early; Byzantine; Roman Imperial; Iron Age",House/Dwelling; Basin/Tank; Well; Tell; Press/Press Element; Palace/High Status Complex,Fair,https://database.eamena.org/report/f404952b-30b3-4fdc-932f-c41cdcde95e5
+EAMENA-0185166,Jordan,,,30.40002,35.34257,17.8,Classical/Pre-Islamic,"Roman Imperial, Late",,,https://database.eamena.org/report/b340cc2e-ecb3-4c7f-9ed1-1636470a3cfa
+EAMENA-0086057,Jordan,,,31.14926,35.62935,17.8,Iron Age; Bronze Age; Islamic; Classical/Pre-Islamic,"Late Bronze Age; Byzantine; Roman Imperial, Early; Nabataean; Iron Age 2; Iron Age 1; Middle Bronze Age",Unknown,Unknown,https://database.eamena.org/report/6382937e-aece-4c67-a49f-be04d9047543
+EAMENA-0136995,Jordan,Madaba,,31.72736,35.74244,17.8,Islamic,"Islamic, Late",Field System; Farm Building,Fair,https://database.eamena.org/report/1b1b64fc-fdab-4db0-8f6a-9fdc6e8c50e5
+EAMENA-0185041,Jordan,,,32.49147,35.77011,17.8,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/ff6ac279-17ac-464f-a505-8859a62c9e02
+EAMENA-0136991,Jordan,Madaba,,31.75463,35.74758,17.8,Unknown Period,,Reservoir/Birka; Enclosure; Field System,,https://database.eamena.org/report/574248f0-ecfd-4023-bb16-0f26f7467ba9
+EAMENA-0185528,Jordan,,,30.40002,35.34317,17.8,Islamic; Contemporary Islamic; Classical/Pre-Islamic,"Islamic, Late; First World War; Roman Imperial, Late",,Fair,https://database.eamena.org/report/a7903a6c-0418-45c1-8af5-c8bb17012fd4
+EAMENA-0185276,Jordan,,,32.27338,35.76057,17.8,Islamic; Classical/Pre-Islamic,"Islamic, Middle; Islamic, Late; Byzantine; Islamic, Late",House/Dwelling,Fair,https://database.eamena.org/report/c0b03650-dd97-423c-90b4-393e8d7b7db6
+EAMENA-0136990,Jordan,Madaba,,31.75700,35.74799,17.9,Unknown Period,,Cistern; Mine/Quarry/Extraction,Fair,https://database.eamena.org/report/e95a002f-5d53-4199-81b9-22cb476bb407
+EAMENA-0133972,Lebanon,,,33.26129,35.30110,17.9,Iron Age; Islamic,"Iron Age, Post-Assyrian/Achaemenid/Persian; Islamic, Middle",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/27d97423-d448-4be7-b432-b084486cbc10
+EAMENA-0136880,Jordan,Madaba,,31.71093,35.73747,17.9,Unknown Period,,Tomb/Grave/Burial,,https://database.eamena.org/report/70c08c49-908b-4c2f-a7a6-a386222fc84f
+EAMENA-0190259,Lebanon,,,33.42528,35.46404,17.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Settlement/Habitation Site,,https://database.eamena.org/report/9947ccf4-80e8-40c1-8bc8-e708f8f27bc9
+EAMENA-0179421,Jordan,,,30.81617,35.50399,17.9,Unknown Period,,Settlement/Habitation Site,Good,https://database.eamena.org/report/077e61d6-0c74-4637-bc41-0ccadef281f9
+EAMENA-0086016,Jordan,,,31.18601,35.62207,17.9,Islamic; Classical/Pre-Islamic; Bronze Age,Nabataean; Early Bronze Age 3; Early Bronze Age 2,Cistern,Unknown,https://database.eamena.org/report/10ce2f05-570b-4c52-baea-e4f63257c8c3
+EAMENA-0086015,Jordan,,,31.17813,35.62408,17.9,Classical/Pre-Islamic; Iron Age; Bronze Age,"Roman Imperial, Early; Nabataean; Post-Achaemenid/Hellenistic/Seleucid; Iron Age 2; Iron Age 1; Late Bronze Age; Middle Bronze Age",Cistern,Poor,https://database.eamena.org/report/727b588e-35d4-453f-8605-1b90b6e13460
+EAMENA-0086020,Jordan,,,31.21300,35.61395,17.9,Islamic; Classical/Pre-Islamic; Iron Age,"Islamic, Late; Post-Achaemenid/Hellenistic/Seleucid; Islamic, Late; Byzantine; Islamic, Middle; Islamic, Early; Nabataean; Iron Age 2",Basin/Tank; Settlement/Habitation Site,Unknown,https://database.eamena.org/report/4259202a-2b6b-4b54-85cd-84d8f82b42f7
+EAMENA-0187022,Jordan,,,31.75483,35.74876,17.9,Unknown Period,,Reservoir/Birka,Poor,https://database.eamena.org/report/0bf71aa7-8c43-49f5-9df5-6b5a5c1f3438
+EAMENA-0115908,Lebanon,,,33.56519,35.85973,18.0,Unknown Period,,,,https://database.eamena.org/report/b1557431-d47b-4466-8de0-da0b84a39f64
+EAMENA-0136996,Jordan,Madaba,,31.74406,35.74833,18.0,Iron Age,Iron Age,Field System; Building,Good,https://database.eamena.org/report/237405d8-60f1-4711-96bf-ede226005bcd
+EAMENA-0190285,Lebanon,,,33.42190,35.45351,18.0,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Field System,,https://database.eamena.org/report/a7e89478-2b52-4690-acd3-b9fb226c7df5
+EAMENA-0137007,Jordan,Madaba,,31.74915,35.74938,18.1,Islamic; Classical/Pre-Islamic,"Islamic, Early; Byzantine",Monastic Complex,Fair,https://database.eamena.org/report/437240d9-b708-4d6a-8109-aa6c21354367
+EAMENA-0136994,Jordan,Madaba,,31.73867,35.74834,18.1,Unknown Period,,Tomb/Grave/Burial,Good,https://database.eamena.org/report/4258e30b-0b52-4abd-84e8-175514bfa415
+EAMENA-0086018,Jordan,,,31.19793,35.62164,18.1,Classical/Pre-Islamic,Nabataean,Tomb/Grave/Burial,Unknown,https://database.eamena.org/report/5863cdb8-7743-4d8f-be0d-f7df4d0ec22e
+EAMENA-0190409,Lebanon,,,33.42720,35.46243,18.2,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Destroyed,https://database.eamena.org/report/f684bae8-867e-4eb4-acfa-14549c289f47
+EAMENA-0190408,Lebanon,,,33.42690,35.46144,18.2,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Unknown,https://database.eamena.org/report/838a0207-e5bb-4ec9-9217-169b7783dc55
+EAMENA-0136888,Jordan,Madaba,,31.75624,35.75124,18.2,Unknown Period,,Mine/Quarry/Extraction; Reservoir/Birka; Field System,,https://database.eamena.org/report/33803afd-ddcd-4a97-b4f9-b4eb5f1837ed
+EAMENA-0122302,Jordan,,,30.94285,35.57547,18.3,Contemporary Islamic; Islamic; Classical/Pre-Islamic; Iron Age,"Contemporary Islamic, Modern; Contemporary Islamic, Early 20th century; Islamic, Late; Byzantine; Iron Age 1",Settlement/Habitation Site,,https://database.eamena.org/report/26870af9-8e7f-4533-a7dc-71cec97c22bd
+EAMENA-0086143,Jordan,,,31.03500,35.61279,18.3,Islamic; Classical/Pre-Islamic,"Islamic, Late; Byzantine; Islamic, Middle; Nabataean",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/71217b44-4049-40db-9110-42f6b2bf88c7
+EAMENA-0184947,Jordan,,,32.26162,35.76673,18.3,Classical/Pre-Islamic; Islamic,"Roman Imperial; Byzantine; Islamic, Middle; Islamic, Late; Islamic, Early",Building; Tomb/Grave/Burial,Poor,https://database.eamena.org/report/7709c517-efb4-4bf2-9157-679ea193e71a
+EAMENA-0184840,Jordan,,,32.42616,35.76407,18.3,Classical/Pre-Islamic,Byzantine; Roman Imperial,Reservoir/Birka; Tomb/Grave/Burial; Production/Processing (Knapping Floor/Stone Processing); Production/Processing (Agricultural),Fair,https://database.eamena.org/report/93034d5f-af1e-47bb-bee5-8043f48545fb
+EAMENA-0133959,Lebanon,,,33.26135,35.23818,18.3,Islamic,"Islamic, Middle",Watchtower/Observation Post,Unknown,https://database.eamena.org/report/a322f653-0c4f-4aeb-bda0-dca2ff20b3c9
+EAMENA-0190407,Lebanon,,,33.42919,35.46349,18.3,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building; Cistern,Unknown,https://database.eamena.org/report/28e371bd-d5c3-4c34-819a-c4fcd230536b
+EAMENA-0185673,Jordan,,,32.53241,35.77251,18.3,Unknown Period,,Production/Processing (Agricultural),Unknown,https://database.eamena.org/report/0289478f-137a-414a-8784-292ecd0d2d94
+EAMENA-0184728,Jordan,,,32.55407,35.77585,18.4,Classical/Pre-Islamic,Roman Imperial,House/Dwelling,Good,https://database.eamena.org/report/c4a2d9b7-f7fb-495a-8807-6b517e1ac1ef
+EAMENA-0190286,Lebanon,,,33.42611,35.45453,18.4,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Field System; Wadi Wall,,https://database.eamena.org/report/26bb1144-6550-4cf1-b49e-bc1ca2660046
+EAMENA-0185193,Jordan,,,31.79497,35.75086,18.4,Unknown Period,,Large Circle,Good,https://database.eamena.org/report/a41ec5d8-c264-476a-ab4d-3ed20588f320
+EAMENA-0136972,Jordan,Madaba,,31.74454,35.75275,18.4,Unknown Period,,Building,Destroyed,https://database.eamena.org/report/87163d06-5e19-441e-808f-5ed1e75878d2
+EAMENA-0136971,Jordan,Madaba,,31.74746,35.75325,18.4,Unknown Period,,Cistern,Fair,https://database.eamena.org/report/1da97005-674b-4bd1-9922-88ae9192328b
+EAMENA-0179903,Jordan,Irbid - Bait Ras,,32.59785,35.84996,18.4,Contemporary Islamic,,,Very Bad,https://database.eamena.org/report/07559ce5-172c-4848-8321-97a69afa34a4
+EAMENA-0274216,Lebanon,,,33.47965,35.63411,18.4,,,,,https://database.eamena.org/report/c93cfc6b-33e3-485b-97c6-8134eafeadba
+EAMENA-0136907,Jordan,Madaba,,31.76661,35.75462,18.5,Unknown Period,,Building,Fair,https://database.eamena.org/report/7bfd2911-74b7-4ac0-a4a8-39729b2821f7
+EAMENA-0136973,Jordan,Madaba,,31.74268,35.75317,18.5,Unknown Period,,Building/Enclosure,Destroyed,https://database.eamena.org/report/7d3e426c-5a63-4b6d-a131-1fc7e9645854
+EAMENA-0190402,Lebanon,,,33.42847,35.45724,18.5,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Unknown,https://database.eamena.org/report/fee03eef-07be-450f-a074-dcfe8d581247
+EAMENA-0186057,Jordan,,,32.50257,35.77721,18.5,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/f20f4f99-d68d-4376-b43e-2c8fc4118440
+EAMENA-0136904,Jordan,Madaba,,31.75928,35.75497,18.5,Unknown Period,,Mine/Quarry/Extraction; Reservoir/Birka,Good,https://database.eamena.org/report/6c846be7-df98-4fc2-b52e-d433b6db6e44
+EAMENA-0184584,Jordan,,,31.78234,35.75426,18.5,Classical/Pre-Islamic,Byzantine,Field System,Poor,https://database.eamena.org/report/7a79a985-0cb3-4e96-b2cd-bfe6d6defa9a
+EAMENA-0185929,Jordan,,,32.03347,35.73123,18.5,Islamic,,Tomb/Grave/Burial,Good,https://database.eamena.org/report/3aef9194-3898-4c66-b772-ed7cf8feddf4
+EAMENA-0136901,Jordan,Madaba,,31.76253,35.75529,18.5,Classical/Pre-Islamic,Byzantine,Monastic Complex,Unknown,https://database.eamena.org/report/302ed168-84cf-4b46-a310-900de2a7a67b
+EAMENA-0274182,Lebanon,,,33.26155,35.21111,18.5,,,,Unknown,https://database.eamena.org/report/28e3c4a3-f7be-4880-beab-548f0f6496ce
+EAMENA-0179905,Jordan,Irbid - Bait Ras,,32.59668,35.85008,18.6,Classical/Pre-Islamic,,,Unknown,https://database.eamena.org/report/65777f3d-1fe5-4310-91d9-77218697a164
+EAMENA-0136970,Jordan,Madaba,,31.74785,35.75484,18.6,Unknown Period,,Press/Press Element,Good,https://database.eamena.org/report/a8b774e1-7115-4916-ac1b-e9705bfa11f3
+EAMENA-0185839,Jordan,,,31.57528,35.66529,18.6,Classical/Pre-Islamic; Islamic; Iron Age,"Roman Imperial; Islamic, Early; Iron Age 2",Temple/Sanctuary/Shrine; Bath-house; Building,Good,https://database.eamena.org/report/324fc851-b890-43f2-96f6-db3de3a5259d
+EAMENA-0136908,Jordan,Madaba,,31.76592,35.75616,18.6,Unknown Period,,Building/Enclosure,Fair,https://database.eamena.org/report/9aff49b1-0d42-4e9c-a420-d35d9a131071
+EAMENA-0086021,Jordan,,,31.21148,35.62266,18.7,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/3f2f0aa4-dac0-4dce-99aa-f9819e7cc538
+EAMENA-0190403,Lebanon,,,33.43044,35.45794,18.7,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Unknown,https://database.eamena.org/report/53b40584-8e59-4032-962a-9433a64e646c
+EAMENA-0086017,Jordan,,,31.19994,35.62678,18.7,Classical/Pre-Islamic; Islamic,"Roman Imperial, Early; Islamic, Late; Islamic, Middle; Nabataean; Byzantine; Islamic, Late",Cistern; Building,Unknown,https://database.eamena.org/report/a0990d8c-f993-44df-8a6a-05447a125965
+EAMENA-0136906,Jordan,Madaba,,31.75140,35.75625,18.7,Unknown Period,,Building,Very Bad,https://database.eamena.org/report/b45ea0dd-0f55-484c-871e-17bd7f270ccc
+EAMENA-0190258,Lebanon,,,33.43177,35.46071,18.7,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Settlement/Habitation Site,,https://database.eamena.org/report/aaf3b7bc-f419-48a1-ac1a-7635ef4cfe98
+EAMENA-0179867,Jordan,"Irbid, Bait Ras",,32.59684,35.85321,18.7,Classical/Pre-Islamic,,,Poor,https://database.eamena.org/report/69983d26-7ff5-45d1-9ab1-b173e0d116c1
+EAMENA-0179823,Jordan,Irbid,,32.59755,35.85545,18.7,Classical/Pre-Islamic,"Islamic, Early",Theatre/Odeon; Church/Chapel; Cistern; Tomb/Grave/Burial; Building,Fair,https://database.eamena.org/report/142e63a7-bc59-4c3b-9612-ab6f7b790eae
+EAMENA-0179863,Jordan,"Irbid, Bait Ras",,32.59792,35.85637,18.7,Classical/Pre-Islamic,,,Good,https://database.eamena.org/report/4a4b693f-f1ec-4159-8670-6a6c1c434bc5
+EAMENA-0136909,Jordan,Madaba,,31.76715,35.75749,18.7,Unknown Period,,Building; Field System; Enclosure,Fair,https://database.eamena.org/report/b4933b67-8c3b-4eae-9670-9f751894dd4b
+EAMENA-0190284,Lebanon,,,33.42426,35.44334,18.7,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Field System,,https://database.eamena.org/report/73badf7b-7632-4299-8dbd-278c1ecf9106
+EAMENA-0185774,Jordan,,,32.39856,35.76211,18.8,Classical/Pre-Islamic,Byzantine,Church/Chapel,Fair,https://database.eamena.org/report/a08b07fe-d45a-439d-a444-08c6eb7a1549
+EAMENA-0179855,Jordan,Irbid,,32.59851,35.85848,18.8,Classical/Pre-Islamic,,,Fair,https://database.eamena.org/report/ddd606e4-ec3e-4b39-a378-e6dd8594f5eb
+EAMENA-0184857,Jordan,,,32.01062,35.73286,18.8,Iron Age; Classical/Pre-Islamic; Islamic,Iron Age; Byzantine; Roman Imperial,Settlement/Habitation Site,Good,https://database.eamena.org/report/3247b0fc-db75-4683-a048-75677f9eb8c4
+EAMENA-0086093,Jordan,,,31.09029,35.63545,18.8,Islamic; Classical/Pre-Islamic,Byzantine; Nabataean,Settlement/Habitation Site,Poor,https://database.eamena.org/report/893ef435-8626-4e77-bc12-a9b7dc2637a8
+EAMENA-0116015,Lebanon,,,33.57584,35.81431,18.8,Unknown Period,,,,https://database.eamena.org/report/ef163380-581a-45ae-9abc-d483aded2305
+EAMENA-0086088,Jordan,,,31.10196,35.63787,18.8,Islamic; Classical/Pre-Islamic,Byzantine; Nabataean,Settlement/Habitation Site; Building,Unknown,https://database.eamena.org/report/fd6207c1-8dd2-4f82-87cb-28eec5c61040
+EAMENA-0190401,Lebanon,,,33.42789,35.44851,18.8,Unknown Period,,Tell,Fair,https://database.eamena.org/report/fca2af47-ae8e-429a-8a00-e238815742de
+EAMENA-0184249,Jordan,,,32.37235,35.76612,18.8,Contemporary Islamic; Classical/Pre-Islamic,First World War; Byzantine,Flooring/Mosaic/Paving; Church/Chapel,Unknown,https://database.eamena.org/report/e118c638-691d-425b-bff0-2290bd93a311
+EAMENA-0086029,Jordan,,,31.18042,35.63357,18.8,Islamic; Classical/Pre-Islamic,"Islamic, Late; Islamic, Late; Islamic, Middle; Byzantine",Cistern; Settlement/Habitation Site,Poor,https://database.eamena.org/report/1b8f7009-8fe0-4082-bfc7-284077e2d7a4
+EAMENA-0184834,Jordan,,,29.57959,35.16750,18.8,Classical/Pre-Islamic,"Roman Imperial, Late",,Poor,https://database.eamena.org/report/5754bb3a-c9d0-4abb-a6ee-940a250f4038
+EAMENA-0206674,Lebanon,,,33.26374,35.19136,18.8,,,,,https://database.eamena.org/report/06c6ffd6-1d8f-4d88-b4f4-006f7132ee9e
+EAMENA-0086064,Jordan,,,31.13245,35.64133,18.9,Classical/Pre-Islamic; Iron Age; Bronze Age; Islamic,"Roman Imperial, Late; Late Bronze Age; Roman Imperial, Early; Iron Age 1; Islamic, Middle; Islamic, Late; Islamic, Early; Iron Age, Post-Assyrian/Achaemenid/Persian; Early Bronze Age 3; Byzantine; Early Bronze Age 2; Islamic, Late; Nabataean; Iron Age 2",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/b10dc3b0-496e-4f16-95a2-c7b3b68b62f8
+EAMENA-0274183,Lebanon,,,33.26453,35.20774,18.9,,,,,https://database.eamena.org/report/02df055f-3910-49d7-80bc-993581ca4be1
+EAMENA-0190283,Lebanon,,,33.42546,35.44261,18.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Wadi Wall,,https://database.eamena.org/report/fbc1094b-d28a-487c-b25d-4402199f50da
+EAMENA-0190287,Lebanon,,,33.42972,35.45130,18.9,Islamic,"Islamic, Late",Wadi Wall,,https://database.eamena.org/report/3d2c80fc-484d-4f7f-92c1-f5708c95893d
+EAMENA-0136899,Jordan,Madaba,,31.75823,35.75908,18.9,Islamic,"Islamic, Late",Settlement/Habitation Site,Unknown,https://database.eamena.org/report/42c0f2a1-609d-4f9e-8ad9-41437ef4a769
+EAMENA-0185996,Jordan,,,32.00613,35.73495,18.9,Iron Age; Islamic; Classical/Pre-Islamic,Iron Age; Byzantine,Settlement/Habitation Site,Good,https://database.eamena.org/report/a97d2f28-e093-4332-ba55-57a9354dd2f8
+EAMENA-0179866,Jordan,"Irbid, Bait Ras",,32.59794,35.86124,19.0,Classical/Pre-Islamic,,,Fair,https://database.eamena.org/report/5c3a6991-cba9-4fb3-91f0-e5501afa49b6
+EAMENA-0184921,Jordan,,,32.31251,35.76732,19.0,Classical/Pre-Islamic; Unknown Period; Iron Age,Byzantine; Roman Imperial; Iron Age 3,Unknown,Fair,https://database.eamena.org/report/59c41b9b-4929-4d69-8c44-d6c8c1bbc721
+EAMENA-0133960,Lebanon,,,33.26496,35.22638,19.0,Islamic,"Islamic, Middle",Fort/Fortress/Castle,Destroyed,https://database.eamena.org/report/0e6e504b-5703-410b-8232-4ec479361e39
+EAMENA-0115771,Lebanon,,,33.56119,35.90785,19.0,Unknown Period,,,,https://database.eamena.org/report/ecc3dde3-4b62-484d-8404-5273087db8c8
+EAMENA-0190405,Lebanon,,,33.43348,35.45755,19.0,Islamic; Contemporary Islamic,"Islamic, Late; Contemporary Islamic, Early 20th century",Building,Fair,https://database.eamena.org/report/7d477a7e-5d9f-46a8-b458-2640ba4da7ce
+EAMENA-0136877,Jordan,Madaba,,31.67989,35.73316,19.0,Classical/Pre-Islamic,Byzantine,Church/Chapel,,https://database.eamena.org/report/d9a720f7-004c-44d6-a59d-d1fbf04a8186
+EAMENA-0186003,Jordan,,,32.39629,35.76509,19.0,Classical/Pre-Islamic,Roman Imperial; Byzantine,Tomb/Grave/Burial,Fair,https://database.eamena.org/report/f430dd6f-2701-49a8-990f-e0929d8a4059
+EAMENA-0190404,Lebanon,,,33.43266,35.45522,19.0,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Unknown,https://database.eamena.org/report/e12f16f9-b2ff-40c2-8f9b-931e38432052
+EAMENA-0086421,Jordan,,,31.17672,35.63628,19.0,Classical/Pre-Islamic; Islamic,"Byzantine; Roman Imperial, Early; Nabataean",Inscription/Rock Art/Relief; Church/Chapel,Unknown,https://database.eamena.org/report/fce007d2-45fa-483d-8e95-f2d4ecb47184
+EAMENA-0190444,Lebanon,,,33.43297,35.45547,19.0,Islamic; Contemporary Islamic,"Islamic, Late; Contemporary Islamic, Early 20th century",Cistern,Destroyed,https://database.eamena.org/report/76cae67d-0c34-41d4-b4bf-727e374c2a16
+EAMENA-0086089,Jordan,,,31.10192,35.63996,19.0,Classical/Pre-Islamic; Iron Age,Nabataean,Building,Unknown,https://database.eamena.org/report/bd331b48-b2f5-42ad-8dcb-82eadb2695aa
+EAMENA-0086090,Jordan,,,31.10024,35.63969,19.0,Islamic; Classical/Pre-Islamic; Bronze Age,Nabataean; Early Bronze Age 3; Early Bronze Age 2; Early Bronze Age,Basin/Tank,Unknown,https://database.eamena.org/report/f4b1b0dd-b3e1-4b70-b569-47fd642a226e
+EAMENA-0206677,Lebanon,,,33.26543,35.19113,19.0,Classical/Pre-Islamic,Roman/Byzantine,Ramparts/Fortification/Defensive Earthwork; Pier/Jetty/Breakwater/Mole,,https://database.eamena.org/report/65c4674d-94f6-48eb-a044-e21a1100884f
+EAMENA-0115905,Lebanon,,,33.57744,35.83642,19.0,Unknown Period,,,,https://database.eamena.org/report/e502271e-fd65-4734-bff8-9e6033910128
+EAMENA-0206678,Lebanon,,,33.26561,35.19200,19.0,Classical/Pre-Islamic,Roman/Byzantine,Pier/Jetty/Breakwater/Mole; Ramparts/Fortification/Defensive Earthwork,,https://database.eamena.org/report/29e2e9a1-00cb-4714-b55c-81626f206695
+EAMENA-0184566,Jordan,,,32.49537,35.78309,19.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/c7ad01c2-430e-4eea-a99a-49b76a9634e6
+EAMENA-0206679,Lebanon,,,33.26573,35.19094,19.1,Classical/Pre-Islamic,Roman/Byzantine,Pier/Jetty/Breakwater/Mole; Ramparts/Fortification/Defensive Earthwork,,https://database.eamena.org/report/79b5c2ab-1d1e-4ffb-a88d-5ee87b47c3f3
+EAMENA-0184362,Jordan,,,32.53847,35.78177,19.1,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/c441f63c-9a80-444d-b229-9be648eb99c8
+EAMENA-0206680,Lebanon,,,33.26589,35.19282,19.1,Classical/Pre-Islamic,Roman/Byzantine,Pier/Jetty/Breakwater/Mole; Ramparts/Fortification/Defensive Earthwork,,https://database.eamena.org/report/1c56b577-78ee-4a0a-accb-bad3c9caf651
+EAMENA-0115907,Lebanon,,,33.57817,35.82574,19.1,Unknown Period,,,,https://database.eamena.org/report/70634c9c-162e-45ec-a8c0-77031d2651bf
+EAMENA-0086095,Jordan,,,31.08725,35.63818,19.1,Classical/Pre-Islamic; Iron Age,Byzantine; Nabataean; Iron Age 2; Iron Age 1,Unknown,Destroyed,https://database.eamena.org/report/b7bf8b15-3c7b-49ef-ba3f-39ec319d1f4b
+EAMENA-0184685,Jordan,,,32.31230,35.76875,19.1,Islamic; Iron Age; Classical/Pre-Islamic,"Islamic, Early; Iron Age; Islamic, Late; Islamic, Middle; Hellenistic/Seleucid, Late; Roman Imperial; Byzantine",Unknown,Unknown,https://database.eamena.org/report/bb5b618e-52cb-4f9f-87db-844e4581b24f
+EAMENA-0190406,Lebanon,,,33.43205,35.45159,19.1,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Building,Unknown,https://database.eamena.org/report/f0c9a889-1620-4e49-b2c3-6aedd152729f
+EAMENA-0206681,Lebanon,,,33.26604,35.19147,19.1,Classical/Pre-Islamic,Roman/Byzantine,Pier/Jetty/Breakwater/Mole; Ramparts/Fortification/Defensive Earthwork,,https://database.eamena.org/report/05685665-f7ff-41f0-abc2-e28b3c94a68b
+EAMENA-0206683,Lebanon,,,33.26608,35.19204,19.1,Iron Age,,,,https://database.eamena.org/report/8a32602c-37cf-4fab-9325-098144554cd9
+EAMENA-0136891,Jordan,Madaba,,31.77473,35.76156,19.1,Unknown Period,,Building,,https://database.eamena.org/report/f66a9fe8-5dc7-48ef-b0e7-2694e02c0c29
+EAMENA-0138638,Lebanon,,,33.26661,35.19408,19.1,Islamic; Classical/Pre-Islamic; Iron Age; Bronze Age,,Building; Gateway/Arch/Intersection; Basin/Tank; Pier/Jetty/Breakwater/Mole,Fair,https://database.eamena.org/report/6cd1a876-8f0b-413f-835c-58312e27cebb
+EAMENA-0086139,Jordan,,,31.04729,35.62838,19.1,Islamic; Classical/Pre-Islamic,Nabataean,Inscription/Rock Art/Relief; Settlement/Habitation Site,Fair,https://database.eamena.org/report/f55bcc80-4707-4e1a-978c-176d8e0c6bc5
+EAMENA-0184976,Jordan,,,31.78216,35.76099,19.1,Bronze Age; Classical/Pre-Islamic; Chalcolithic,"Middle Bronze Age; Byzantine; Early Bronze Age; Roman Imperial, Early",Unknown; Tomb/Grave/Burial; Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/8f530a09-68d8-48a1-beab-40c97b6b6e3e
+EAMENA-0136890,Jordan,Madaba,,31.77582,35.76167,19.2,Unknown Period,,Channel; Cistern; Building,,https://database.eamena.org/report/7eed50b6-14e5-47f3-aba0-1c97ecc8f7e4
+EAMENA-0190443,Lebanon,,,33.43497,35.45627,19.2,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Cistern,Good,https://database.eamena.org/report/340a5ddf-4877-495b-878b-b0e5fe75c51f
+EAMENA-0184275,Jordan,,,32.52245,35.78252,19.2,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/c4944ab4-be33-4af0-a4f3-218d199b09d9
+EAMENA-0086030,Jordan,,,31.16427,35.64142,19.2,Islamic; Classical/Pre-Islamic; Iron Age; Bronze Age,"Byzantine; Nabataean; Iron Age, Post-Assyrian/Achaemenid/Persian; Iron Age 2; Iron Age 1; Late Bronze Age",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/54ae472b-3fbe-430c-a293-58d8023675e9
+EAMENA-0206672,Lebanon,,,33.26699,35.19132,19.2,Classical/Protohistoric/Pre-Islamic,Roman/Byzantine,Fish Pond,Good,https://database.eamena.org/report/f7947d09-12be-4104-be61-4ab201103308
+EAMENA-0185604,Jordan,,,32.48415,35.78460,19.2,Unknown Period,,Wheel/Jellyfish,Poor,https://database.eamena.org/report/aa73065c-0d86-404e-8019-6a7a3c72cbf8
+EAMENA-0206682,Lebanon,,,33.26730,35.19628,19.2,,,,,https://database.eamena.org/report/8d088cb5-1b21-47d2-ba93-1204d040267a
+EAMENA-0190298,Lebanon,,,33.43714,35.46069,19.2,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Field System,,https://database.eamena.org/report/a9ca5bb4-e8c1-4e8e-a851-7c3321c97fbf
+EAMENA-0137008,Jordan,Madaba,,31.67864,35.73516,19.2,Contemporary Islamic; Islamic; Classical/Pre-Islamic,"Contemporary Islamic, Modern; Islamic, Late; Byzantine",Tomb/Grave/Burial; Cemetery; Reservoir/Birka; House/Dwelling; Church/Chapel; Settlement/Habitation Site; Tell,,https://database.eamena.org/report/2d59ef38-0bcd-4904-a22e-54ec34944a9e
+EAMENA-0274187,Lebanon,,,33.26759,35.21620,19.2,,,,,https://database.eamena.org/report/833bc3cb-c3d6-4f00-971e-3647fc2c5d17
+EAMENA-0185836,Jordan,,,31.78303,35.76192,19.2,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/73e87355-686c-4a90-b4f1-a226d037fef4
+EAMENA-0136939,Jordan,Madaba,,31.74623,35.76192,19.3,Islamic,"Islamic, Late; Islamic, Middle",Settlement/Habitation Site; Cistern; Cemetery; House/Dwelling,,https://database.eamena.org/report/429c0414-5109-4aee-a42b-c2ca7be9d5dd
+EAMENA-0136961,Jordan,Madaba,,31.74159,35.76131,19.3,Unknown Period,,Unknown,,https://database.eamena.org/report/1128d5b5-b80d-4aec-880a-e8d6617b18f7
+EAMENA-0184260,Jordan,,,32.31051,35.77082,19.3,Islamic,"Islamic, Middle; Islamic, Early; Islamic, Late",Unknown,Unknown,https://database.eamena.org/report/cd109c98-2dcb-4e8a-b763-f5345e1ca5e4
+EAMENA-0118866,Syria,,,32.74350,36.01439,19.3,,,,,https://database.eamena.org/report/83083435-c812-4a2b-9d91-4d2349d399c6
+EAMENA-0265139,Lebanon,,,33.26833,35.20976,19.3,Classical/Pre-Islamic,,Circus/Hippodrome,Good,https://database.eamena.org/report/8d6f3427-64cf-4b90-bdf0-a011f2caca10
+EAMENA-0115896,Lebanon,,,33.57138,35.75506,19.3,Unknown Period,,,,https://database.eamena.org/report/f2099742-f90c-48fc-8dd0-1ce6c5b4ab20
+EAMENA-0190299,Lebanon,,,33.43513,35.45345,19.3,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Wadi Wall,,https://database.eamena.org/report/f73a1d07-7b6c-4325-8a53-aaf50eb43dae
+EAMENA-0116019,Lebanon,,,33.54299,35.95055,19.3,Unknown Period,,,,https://database.eamena.org/report/efda9558-7bd2-4baa-b63d-6b72e21e99a1
+EAMENA-0136974,Jordan,Madaba,,31.72325,35.75781,19.3,Unknown Period,,Building/Enclosure,Destroyed,https://database.eamena.org/report/83a45f0d-31cd-4f62-bd7b-013e782aabe4
+EAMENA-0236325,Syria,,,32.69176,35.96846,19.4,Bronze Age; Bronze Age; Islamic; Islamic,"Islamic, Middle; إسلامي، متأخر (عثماني) (العراق)",,Very Bad,https://database.eamena.org/report/030816d3-8c4c-4f7d-8a8b-e3dcb23409b5
+EAMENA-0086094,Jordan,,,31.09008,35.64214,19.4,Classical/Pre-Islamic; Islamic,"Nabataean; Islamic, Late; Byzantine; Islamic, Middle; Islamic, Early",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/99f9509d-b542-405e-914b-36bab8465ac9
+EAMENA-0122297,Jordan,,,30.92335,35.58364,19.4,Islamic; Classical/Pre-Islamic; Iron Age,Byzantine; Nabataean; Iron Age 1,Field System; Farm,,https://database.eamena.org/report/a2cf5e4e-761c-4d2f-8672-9817dc8ffe9c
+EAMENA-0274193,Lebanon,,,33.27010,35.21235,19.5,,,,,https://database.eamena.org/report/191c17ef-a39b-4ab0-a213-5712f86b18c6
+EAMENA-0190288,Lebanon,,,33.43706,35.45359,19.5,Unknown Period,,Building/Enclosure,,https://database.eamena.org/report/eebb8788-1dcd-49e0-9772-46b49a1728df
+EAMENA-0190381,Lebanon,,,33.42475,35.42897,19.5,Unknown Period,,Building; Unknown,Unknown,https://database.eamena.org/report/23341fdc-953c-4578-997c-8750ecfbf64f
+EAMENA-0122296,Jordan,,,30.92581,35.58519,19.5,Classical/Pre-Islamic; Iron Age; Islamic; Contemporary Islamic,"Byzantine; Iron Age 2; Islamic, Late; Contemporary Islamic, Early 20th century; Contemporary Islamic, Modern; Iron Age 1",Settlement/Habitation Site,,https://database.eamena.org/report/442ca9a5-c0b3-4186-891c-aefa98263985
+EAMENA-0274203,Lebanon,,,33.27029,35.21388,19.5,,,,,https://database.eamena.org/report/b320ed6c-bb8c-4e5c-b4b0-e1a481df12ca
+EAMENA-0184325,Jordan,,,31.79448,35.76311,19.5,Classical/Pre-Islamic,Roman Imperial,,Poor,https://database.eamena.org/report/1887ebb6-6ebb-445c-88e5-044d2140b3cb
+EAMENA-0274204,Lebanon,,,33.27045,35.20942,19.5,,,,,https://database.eamena.org/report/1d2e5862-6d00-4ee1-81b1-9bc1f4d748c6
+EAMENA-0190282,Lebanon,,,33.43120,35.44020,19.5,Unknown Period,,Enclosure,,https://database.eamena.org/report/caf92599-da73-4beb-b3ff-193a5d0d1d72
+EAMENA-0274185,Lebanon,,,33.27052,35.21048,19.5,,,,,https://database.eamena.org/report/a1a99a96-c0b2-43c0-972f-78f604b04177
+EAMENA-0136962,Jordan,Madaba,,31.70129,35.75177,19.5,Unknown Period,,Mine/Quarry/Extraction; Cistern; Farm,,https://database.eamena.org/report/fb2c94d0-7851-4a74-a3b7-55464c22b3bc
+EAMENA-0086104,Jordan,,,31.07664,35.64136,19.6,Classical/Pre-Islamic,Byzantine; Nabataean,Settlement/Habitation Site,Very Bad,https://database.eamena.org/report/d7fd79e5-94e5-43a9-910f-df506002214b
+EAMENA-0086059,Jordan,,,31.14227,35.64863,19.6,Islamic; Classical/Pre-Islamic; Iron Age; Bronze Age,Nabataean; Iron Age 2; Iron Age 1; Late Bronze Age,Building,Unknown,https://database.eamena.org/report/507d7bce-e732-47f7-b688-c76fe15afc2a
+EAMENA-0136887,Jordan,Madaba,,31.67935,35.74010,19.6,Unknown Period,,Cistern,,https://database.eamena.org/report/5ab48938-ec9d-41fd-b7b6-3ac4ccdbbab8
+EAMENA-0136871,Jordan,Madaba,,31.72234,35.76036,19.6,Unknown Period,,Press/Press Element; Unknown; Watchtower/Observation Post,,https://database.eamena.org/report/3ce10f28-a5a3-4005-8d59-3fbeea0ff462
+EAMENA-0274189,Lebanon,,,33.27117,35.21370,19.6,,,,,https://database.eamena.org/report/20cc403a-e495-497c-b676-f4e607c047b9
+EAMENA-0086081,Jordan,,,31.11352,35.64816,19.6,Classical/Pre-Islamic,Nabataean,Clearance Pile,Unknown,https://database.eamena.org/report/ae37cab4-ea3f-4f42-af18-86b937c96978
+EAMENA-0185210,Jordan,,,32.46872,35.78746,19.6,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/0d53ccd6-b21e-4cb0-b335-e8bd01369c3e
+EAMENA-0274215,Lebanon,,,33.53094,35.66982,19.7,,,,,https://database.eamena.org/report/ee80f26a-e011-4edf-b7c9-a45cc3335b29
+EAMENA-0133971,Lebanon,,,33.27162,35.19594,19.7,Contemporary Islamic; Islamic; Classical/Pre-Islamic; Bronze Age; Iron Age,"Contemporary Islamic, Modern; Islamic, Late; Post-Achaemenid/Hellenistic/Seleucid; Roman Imperial; Late Bronze Age; Contemporary Islamic, Early 20th century; Islamic, Late; Byzantine; Middle Bronze Age; Iron Age, Post-Assyrian/Achaemenid/Persian; Islamic, Early; Islamic, Middle",Port/Harbour; Settlement/Habitation Site,Fair,https://database.eamena.org/report/5a772bf3-e711-40b5-8dd0-183fb2d46159
+EAMENA-0184305,Jordan,,,31.91280,35.75194,19.7,Classical/Pre-Islamic; Islamic; Bronze Age; Chalcolithic,"Post-Achaemenid/Hellenistic/Seleucid; Islamic, Early; Early Bronze Age 4; Chalcolithic, Late; Early Bronze Age 1; Byzantine; Roman Imperial, Late",Tomb/Grave/Burial; Sub-surface Material; Palace/High Status Complex; Dolmen,Fair,https://database.eamena.org/report/492e8636-54f6-47ed-8c9a-4858e5de08c1
+EAMENA-0185536,Jordan,,,31.87236,35.75430,19.7,Palaeolithic; Classical/Pre-Islamic; Iron Age,"Palaeolithic, Upper; Palaeolithic, Middle; Byzantine; Iron Age 2",Settlement/Habitation Site; Ramparts/Fortification/Defensive Earthwork,Very Bad,https://database.eamena.org/report/1471468d-841d-45a2-b8cd-fc45cae60f54
+EAMENA-0136892,Jordan,Madaba,,31.75481,35.76770,19.7,Contemporary Islamic; Islamic; Classical/Pre-Islamic,"Contemporary Islamic, Modern; Islamic, Late; Islamic, Middle; Byzantine; Roman Imperial",Standing Stone; Cistern; Building; Settlement/Habitation Site,,https://database.eamena.org/report/827206b1-545a-4b81-8edf-54d56727a650
+EAMENA-0185850,Jordan,,,31.91958,35.75317,19.7,Classical/Pre-Islamic; Palaeolithic,Post-Achaemenid/Hellenistic/Seleucid,Cemetery,Fair,https://database.eamena.org/report/a4caa204-c448-4690-ad2f-2f18afb33813
+EAMENA-0116011,Lebanon,,,33.58184,35.85673,19.8,Unknown Period,,,,https://database.eamena.org/report/6c0df723-8a91-4f9d-86b9-6e22999ed9b2
+EAMENA-0190397,Lebanon,,,33.42578,35.42613,19.8,Unknown Period,,Field System,Destroyed,https://database.eamena.org/report/f7bc0cb2-98c6-4625-abe8-41bd79e23f0b
+EAMENA-0190278,Lebanon,,,33.42715,35.42840,19.8,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Wadi Wall,,https://database.eamena.org/report/fe81830e-0985-418a-8e07-a3562f31a5dd
+EAMENA-0185213,Jordan,,,31.84265,35.75826,19.8,Iron Age; Classical/Pre-Islamic; Contemporary Islamic,"Iron Age 3; Byzantine; Contemporary Islamic, Modern",Sub-surface Material,Destroyed,https://database.eamena.org/report/95b9c65b-44bc-4b52-856c-0cf7f5a262a1
+EAMENA-0116010,Lebanon,,,33.58134,35.86087,19.8,Islamic,"Islamic, Early",,,https://database.eamena.org/report/5d56e014-f693-4d3f-9192-78f55f785618
+EAMENA-0122299,Jordan,,,30.93506,35.58997,19.8,Contemporary Islamic; Islamic,"Contemporary Islamic, Modern; Contemporary Islamic, Early 20th century; Islamic, Late",Building; Cistern,,https://database.eamena.org/report/2c5c73c7-2b06-425a-bd6a-1be4616676b1
+EAMENA-0086091,Jordan,,,31.09687,35.64710,19.8,Islamic; Bronze Age; Classical/Pre-Islamic,"Islamic, Late; Middle Bronze Age; Late Bronze Age; Byzantine; Post-Achaemenid/Hellenistic/Seleucid; Early Bronze Age 1; Islamic, Middle; Islamic, Late",Cistern; Settlement/Habitation Site,Unknown,https://database.eamena.org/report/ce39bba4-0b2d-43b6-9c09-b5db018779ba
+EAMENA-0136898,Jordan,Madaba,,31.76651,35.76871,19.8,Unknown Period,,Cistern; Field System; Building; Settlement/Habitation Site,Unknown,https://database.eamena.org/report/267ce7f2-df5d-4f53-a983-3bfee46fb0af
+EAMENA-0086096,Jordan,,,31.08781,35.64579,19.8,Bronze Age; Islamic,"Early Bronze Age 2; Early Bronze Age 3; Middle Bronze Age; Early Bronze Age 1; Early Bronze Age; Islamic, Middle; Late Bronze Age; Islamic, Late",Settlement/Habitation Site,Destroyed,https://database.eamena.org/report/868fadde-1dff-48d9-8620-87475c64345e
+EAMENA-0116014,Lebanon,,,33.58484,35.81739,19.8,Unknown Period,,,,https://database.eamena.org/report/0d5eed91-c4a4-44c7-bbf5-16e8435520e4
+EAMENA-0185189,Jordan,,,31.91479,35.75355,19.8,Classical/Pre-Islamic,Byzantine,Sub-surface Material,,https://database.eamena.org/report/8c1673cd-e5c5-46cd-b247-bd75ce5b8235
+EAMENA-0179415,Jordan,,,30.75684,35.50938,19.8,Unknown Period,,Tomb/Grave/Burial,Destroyed,https://database.eamena.org/report/54da2f70-acac-4c91-952b-d95b077a166a
+EAMENA-0115906,Lebanon,,,33.58467,35.83551,19.8,Unknown Period; Palaeolithic; Neolithic; Classical/Pre-Islamic,"Palaeolithic, Upper; Neolithic, Late/Ceramic/Pottery, Early; Roman Imperial; Byzantine",,,https://database.eamena.org/report/588de6a8-cba4-401e-8439-4a1d3aad001f
+EAMENA-0086103,Jordan,,,31.07313,35.64376,19.8,Islamic; Classical/Pre-Islamic; Bronze Age,"Byzantine; Roman Imperial, Early; Nabataean; Late Bronze Age",Settlement/Habitation Site; Building,Poor,https://database.eamena.org/report/ef43b87b-94c9-470c-a431-41aa5ce166bf
+EAMENA-0136882,Jordan,Madaba,,31.68289,35.74545,19.8,Unknown Period,,Cistern; Building; Enclosure,,https://database.eamena.org/report/7527d190-7e23-4fcd-99bc-4e5ba5401883
+EAMENA-0086141,Jordan,,,31.04047,35.63355,19.9,Classical/Pre-Islamic; Bronze Age,Byzantine; Nabataean; Late Bronze Age,Well,Fair,https://database.eamena.org/report/2938c5c1-92ba-44cb-b4ee-96102fdbcd7c
+EAMENA-0086140,Jordan,,,31.04497,35.63562,19.9,Classical/Pre-Islamic,Byzantine; Nabataean,Settlement/Habitation Site; House/Dwelling,Poor,https://database.eamena.org/report/0987f799-b35e-4176-a014-3cdbae4e5e96
+EAMENA-0116009,Lebanon,,,33.58130,35.86781,19.9,Islamic,"Islamic, Early",,,https://database.eamena.org/report/f40b8f0c-3879-4553-9fc0-7ed7aaaa86ba
+EAMENA-0190280,Lebanon,,,33.43591,35.44216,19.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Field System; Platform/Terrace; Wadi Wall,,https://database.eamena.org/report/9984700e-49b3-4461-aeb2-cf266463baf3
+EAMENA-0190915,Lebanon,,,33.43983,35.44971,19.9,Contemporary Islamic; Islamic,"Contemporary Islamic, Early 20th century; Islamic, Late",Field System,Poor,https://database.eamena.org/report/d2a0ba1f-1496-4881-80b3-1f865f65b562
+EAMENA-0206669,Lebanon,,,33.27395,35.19729,19.9,Iron Age; Classical/Pre-Islamic,"Iron Age, Post-Assyrian/Achaemenid/Persian; Roman/Byzantine",Pier/Jetty/Breakwater/Mole,Destroyed,https://database.eamena.org/report/36d8d55b-9c1a-4077-9168-cfed2faa6143
+EAMENA-0136884,Jordan,Madaba,,31.67906,35.74420,19.9,Unknown Period,,Settlement/Habitation Site,,https://database.eamena.org/report/4b80ff37-2be5-4239-a373-e32bd7902b0e
+EAMENA-0086138,Jordan,,,31.04785,35.63757,20.0,Bronze Age; Classical/Pre-Islamic,"Late Bronze Age; Roman Imperial, Early; Nabataean; Post-Achaemenid/Hellenistic/Seleucid",Cistern; Building,Fair,https://database.eamena.org/report/43f810a0-8be1-4e11-b86c-b30624311690
+EAMENA-0184859,Jordan,,,32.50105,35.79281,20.0,Classical/Pre-Islamic,Roman Imperial,Production/Processing (Knapping Floor/Stone Processing),Good,https://database.eamena.org/report/9916b170-217b-4a47-a72b-d79722e4e4e4
+EAMENA-0185954,Jordan,,,32.34894,35.77692,20.0,Unknown Period,,Unknown,Unknown,https://database.eamena.org/report/fafc84a8-0e9c-465e-8a5f-a39d191d6c63
+EAMENA-0274209,Lebanon,,,33.35590,35.35397,20.0,,,,,https://database.eamena.org/report/886b893c-6bfe-4dc4-9561-858f0a05b281
+EAMENA-0136895,Jordan,Madaba,,31.77044,35.77067,20.0,Islamic,"Islamic, Late",Well; Tomb/Grave/Burial,Unknown,https://database.eamena.org/report/2861f5ac-3597-4178-888b-a0b1235c7154

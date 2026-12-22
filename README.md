@@ -41,6 +41,12 @@ Without `--details`, `lcp_site_id` is matched by site name against the site list
 
 The site list now also has a `local_geology` column (filled for about a quarter of the sites).
 
+### EAMENA: sites across the border (Lebanon, Jordan, Syria)
+
+`data/eamena_border_sites_20km.csv` - 1,041 heritage places from the [EAMENA database](https://database.eamena.org) (Endangered Archaeology in the Middle East and North Africa) in Lebanon (529), Jordan (504) and Syria (8) within 20 km of the area under Israeli control (Blue Line, Golan ceasefire line, Jordan River/Arava; border outline from Natural Earth, accurate to a few hundred metres). Columns: EAMENA id, country, district, name, lat/lng, distance to the border (km), periods, sub-periods, site type, condition, link. Pulled 19 Dec 2026 through a registered EAMENA account. EAMENA does not cover Israel itself and holds no petrographic data.
+
+Licence: CC BY 4.0 - cite the EAMENA database (and the data papers behind the records used).
+
 ## Reports (work now, offline, from the site list)
 
 **1. Sites within a radius** — `scripts/nearby_sites.py`
@@ -72,6 +78,13 @@ The LCP does not record excavation squares, so this reads the excavation's own f
 python scripts/site_finds.py "Tel Shadud" --finds "path/to/registry.xlsx"
 python scripts/site_finds.py "Tel Shadud"     # reads data/finds/tel-shadud/*.xlsx|csv
 ```
+**3. Data quality check** — `scripts/data_quality_check.py`
+Possible duplicate sites, shared or rounded coordinates, missing coordinates, regions and periods; and, once `extract_petrographics.py` has been run, repeated sample numbers and samples without a fabric, provenance or photo. Findings are records to check, not confirmed LCP errors.
+
+```
+python scripts/data_quality_check.py
+```
+
 Reports are in English. Input can be Hebrew: registry column headers (ריבוע, שכבה, לוקוס...) and site names via `data/site_aliases.csv` are recognised; values inside the registry appear in the report as written.
 
 Blank registry template: `data/finds/TEMPLATE_finds_registry.csv`. Excel files need `pip install openpyxl`.
@@ -88,6 +101,7 @@ Blank registry template: `data/finds/TEMPLATE_finds_registry.csv`. Excel files n
 | [docs/06-unpublished-excavations-gap.md](docs/06-unpublished-excavations-gap.md) | Module: cross-referencing IAA excavation records with the LCP to find excavated sites whose ceramics are missing |
 | [docs/07-site-period-conflicts.md](docs/07-site-period-conflicts.md) | Module: periods the LCP records for a site that the IAA does not — conflicts to check. **Build before 06** (shares site matching + period crosswalk) |
 | [docs/08-multi-source-materials-instruments.md](docs/08-multi-source-materials-instruments.md) | (Hebrew) Proposal: sources beyond the LCP (IAA, university sites, articles), materials beyond ceramics (stone, flint, shells, metals, glass), report structure, three confidence levels, portable instruments |
+| [docs/09-thin-section-automation-feasibility.md](docs/09-thin-section-automation-feasibility.md) | (Hebrew) Feasibility question: can thin-section preparation from sherds be automated? |
 
 ## Next steps
 
