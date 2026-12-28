@@ -78,6 +78,17 @@ The LCP does not record excavation squares, so this reads the excavation's own f
 python scripts/site_finds.py "Tel Shadud" --finds "path/to/registry.xlsx"
 python scripts/site_finds.py "Tel Shadud"     # reads data/finds/tel-shadud/*.xlsx|csv
 ```
+
+**3. Period map (Bronze Age)** — `scripts/period_map.py`
+An interactive map page (`reports/period_map_bronze.html`, one file, works offline): choose a region and sub-periods (Chalcolithic, EB I-III, IBA/EB IV, MB I-III, LB I-III, plus "unspecified" datings), see the LCP sites with pottery of that time (sized by number of vessels), click sites to see their vessel shapes, functional categories and thin-section clay provenance, and compare shapes across the selected sites ("one site" = found at only one of them). Country outlines: Natural Earth 1:10m (public domain), `data/basemap_levant.json`.
+
+```
+python scripts/extract_vessels.py   # refresh the LCP vessel table (~7 minutes; cached and resumable)
+python scripts/period_map.py        # rebuild the map page (seconds, offline)
+```
+
+Without `data/lcp_vessels_*.csv` the map uses `data/lcp_vessels_bronze_agg.json`, a Bronze Age summary pulled from the same public table on 28 Dec 2026 (2,581 vessels at 88 sites). The map shows where the LCP has published pottery, not the full settlement pattern; IAA survey/excavation data is the next layer.
+
 **3. Data quality check** — `scripts/data_quality_check.py`
 Possible duplicate sites, shared or rounded coordinates, missing coordinates, regions and periods; and, once `extract_petrographics.py` has been run, repeated sample numbers and samples without a fabric, provenance or photo. Findings are records to check, not confirmed LCP errors.
 
@@ -102,6 +113,7 @@ Blank registry template: `data/finds/TEMPLATE_finds_registry.csv`. Excel files n
 | [docs/07-site-period-conflicts.md](docs/07-site-period-conflicts.md) | Module: periods the LCP records for a site that the IAA does not — conflicts to check. **Build before 06** (shares site matching + period crosswalk) |
 | [docs/08-multi-source-materials-instruments.md](docs/08-multi-source-materials-instruments.md) | (Hebrew) Proposal: sources beyond the LCP (IAA, university sites, articles), materials beyond ceramics (stone, flint, shells, metals, glass), report structure, three confidence levels, portable instruments |
 | [docs/09-thin-section-automation-feasibility.md](docs/09-thin-section-automation-feasibility.md) | (Hebrew) Feasibility question: can thin-section preparation from sherds be automated? |
+| [docs/10-iaa-online-sources-and-apis.md](docs/10-iaa-online-sources-and-apis.md) | IAA online sources checked Dec 2026: the National Archaeological Database (`discover.iaa.org.il`) and Survey of Israel JSON services, what they return, what is missing, an API wish list, handling late/missing updates, and a draft-report idea for unpublished excavations |
 
 ## Next steps
 

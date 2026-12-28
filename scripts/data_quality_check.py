@@ -23,6 +23,12 @@ PREFIX = {"tel", "tell", "khirbet", "khirbat", "kh", "horvat", "horbat", "hurvat
           "el", "al", "et", "es", "esh", "ez", "er", "ed", "ha", "the"}
 
 
+# same site + same sample number, most certain duplicates first
+SAME_NO = ["same number and vessel: identical records", "same number and vessel: one record completes the other",
+           "same number and vessel: records contradict", "same number, two vessel records: may be one sample split in two",
+           "same number, two vessel records: details differ"]
+
+
 def km(a, b):
     la, lo, lb, lp = map(math.radians, (a["lat"], a["lng"], b["lat"], b["lng"]))
     x = math.sin((lb - la) / 2) ** 2 + math.cos(la) * math.cos(lb) * math.sin((lp - lo) / 2) ** 2
@@ -131,10 +137,22 @@ def check_petro(rows):
         return [v for v in g.values() if len(v) > 1]
 
     nk = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())
+    fields = ("period", "petrofabric", "suggested_clay_provenance", "description")
+    pairs = []
     for g in groups(lambda r: nk(r["sample_no"]) and nk(r["site_name"]) and (nk(r["site_name"]), nk(r["sample_no"]))):
+        differ = [c for c in fields if len({r.get(c) or "" for r in g}) > 1]
+        clash = [c for c in fields if len({r[c] for r in g if r.get(c)}) > 1]
+        same_vessel = len({r.get("vessel_id") for r in g}) == 1
+        kind = SAME_NO[0 if same_vessel and not differ else 1 if same_vessel and not clash else 2 if same_vessel
+                       else 3 if not clash else 4]
+        if clash:
+            detail = " || ".join(f"{c}: " + " <> ".join(sorted({r[c][:120] for r in g if r[c]})) for c in clash)
+        else:
+            detail = ("filled in only one record: " + ", ".join(differ)) if differ else ""
+        pairs.append((kind, g, detail))
+    for kind, g, detail in sorted(pairs, key=lambda x: SAME_NO.index(x[0])):
         for o in g[1:]:
-            diff = [c for c in ("period", "petrofabric", "suggested_clay_provenance") if (g[0].get(c) or "") != (o.get(c) or "")]
-            add("same site and sample number", g[0], "differs in: " + ", ".join(diff) if diff else "same period, fabric and provenance", o)
+            add(kind, g[0], detail, o)
     for g in groups(lambda r: r.get("vessel_id")):
         fabrics = {r["petrofabric"] for r in g if r["petrofabric"]}
         if len(fabrics) > 1:
