@@ -115,6 +115,7 @@ The excavator (or a student working with them) checks, corrects and submits it. 
 - `discover` explicitly allows crawling; the survey site has no rules; Hadashot forbids automated fetching. Oral permission from lecturers covers the research, but not bulk downloading from IAA servers. For anything beyond light, cached querying, ask the IAA. The planned meeting with a lecturer is the place to raise it, together with the wish list in §5.
 - In scripts: at most about 1 request per second, cache everything, identify the tool with a contact address in the User-Agent, and never send many heavy queries (the period-only search above already timed out once).
 - What we sent while checking: a handful of `discover` lookups and queries (one of them returned all declared sites, a large answer); the survey map list plus one request per map sheet (153, spaced at 4 per second). Nothing was saved from either site except this description.
+- 29 Dec 2026: `scripts/extract_iaa_survey.py` downloaded the site lists of all 153 survey sheets once, English and Hebrew (307 requests, one every 1.5 s, User-Agent naming the project and the TAU address). Kept in `data/cache/iaa_survey/` for research use; later runs read the cache. Ask the IAA before publishing or sharing the texts or a page built from them.
 
 ## Next steps
 

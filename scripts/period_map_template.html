@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bronze Age settlement map</title>
-<meta name="claude:search" content="An interactive map of Bronze Age sites in Israel from the Levantine Ceramics Project. Pick a region and sub-periods from the Chalcolithic to Late Bronze III to see which sites have pottery of that time, then click sites to compare their vessel shapes, functions and thin-section clay provenance. A settlement-pattern explorer and pottery comparison tool.">
+<title>Levant settlement map</title>
+<meta name="claude:search" content="An interactive settlement map of the southern Levant from the Chalcolithic to the Late Roman period. Pick a region and sub-periods to see Archaeological Survey of Israel sites dated from their survey texts, survey settlements sized by hectares (Titolo and Palmisano 2025), Roman cities with their area, monuments and urban grids (Hanson 2016), and sites with Levantine Ceramics Project pottery; click sites to compare their phases, finds and city features.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e7f2);--mute:light-dark(#5c5f6b,#9a9db0);--line:light-dark(#dcdde3,#2a2c3d);--acc:light-dark(#1d2bd8,#8f99ff);--hot:light-dark(#c8102e,#ff6b7d);--sea:light-dark(#d7e6ef,#14233a);--land:light-dark(#f2efe8,#1c1f2e);--nb:light-dark(#e3e0d8,#161926);--chip:light-dark(#f1f2f6,#1b1d2b)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e7f2);--mute:light-dark(#5c5f6b,#9a9db0);--line:light-dark(#dcdde3,#2a2c3d);--acc:light-dark(#1d2bd8,#8f99ff);--hot:light-dark(#c8102e,#ff6b7d);--sea:light-dark(#d7e6ef,#14233a);--land:light-dark(#f2efe8,#1c1f2e);--nb:light-dark(#e3e0d8,#161926);--chip:light-dark(#f1f2f6,#1b1d2b);--set:light-dark(#9a5a00,#f0a640);--city:light-dark(#1d2bd8,#8f99ff);--iaa:light-dark(#1f7a3a,#5fd07e);--ca:light-dark(#c2410c,#fb923c);--cb:light-dark(#0e7490,#22d3ee);--cab:light-dark(#6d28d9,#b197fc)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -36,14 +36,44 @@ select{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius
 .chip.g{font-weight:600;background:transparent}
 .chip.g.on{background:transparent;color:var(--acc);border-color:var(--acc)}
 .chip small{opacity:.75;margin-left:4px}
+.lay{display:inline-flex!important;align-items:center;gap:6px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;font-size:14px!important;color:var(--ink)!important;margin:0!important;cursor:pointer}
+.lay input{width:18px;height:18px;margin:0;accent-color:var(--acc)}
+.lay i{display:inline-block;width:10px;height:10px;border-radius:50%}
+.chip.a{background:var(--ca);border-color:var(--ca);color:#fff}.chip.b{background:var(--cb);border-color:var(--cb);color:#fff}
+.chip.g.a,.chip.g.b{background:transparent}.chip.g.a{color:var(--ca);border-color:var(--ca)}.chip.g.b{color:var(--cb);border-color:var(--cb)}
+#cmpbar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:0 0 10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-size:14px}
+#cmpbar .side{min-height:36px;padding:0 12px;border-radius:18px;border:2px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+#cmpbar .side.on.A{border-color:var(--ca);color:var(--ca)}#cmpbar .side.on.B{border-color:var(--cb);color:var(--cb)}
+#cmpbar .lay{min-height:36px}
+#cmpbtn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cmpt td,.cmpt th{text-align:right}.cmpt td:first-child,.cmpt th:first-child{text-align:left}
+.sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
 </style>
 <header>
-  <h1>Bronze Age sites and their pottery</h1>
-  <p id="lead">Levantine Ceramics Project data for Israel. Choose a region and sub-periods, then click sites on the map.</p>
+  <h1>Settlements of the southern Levant, Chalcolithic to Roman</h1>
+  <p id="lead">Choose a region and sub-periods, then click sites on the map.</p>
 </header>
 <div class="ctl">
   <div><label for="region">Region</label><select id="region"></select></div>
-  <div style="flex:1 1 520px"><label>Sub-periods <span id="pnote"></span></label><div id="chips"></div></div>
+  <div><label>Layers</label><div class="grp" id="layers">
+    <label class="lay"><input type="checkbox" data-l="set" checked><i style="background:var(--set)"></i>Settlements (Titolo)</label>
+    <label class="lay"><input type="checkbox" data-l="iaa" checked><i style="background:var(--iaa)"></i>IAA survey</label>
+    <label class="lay"><input type="checkbox" data-l="city" checked><i style="background:var(--city);border-radius:2px"></i>Roman cities</label>
+    <label class="lay"><input type="checkbox" data-l="lcp" checked><i style="background:var(--hot)"></i>LCP pottery</label></div></div>
+  <div id="iaopt"><label>IAA survey sites</label><div class="grp">
+    <label class="lay"><input type="checkbox" id="iaset" checked>settlement-like only</label>
+    <label class="lay"><input type="checkbox" id="iain">also inside Titolo areas</label></div></div>
+  <div><label for="minha">Settlement size</label><select id="minha"><option value="0">any size</option><option value="1">1 ha or more</option><option value="5">5 ha or more</option><option value="10">10 ha or more</option><option value="20">20 ha or more</option></select></div>
+  <div style="flex:1 1 100%"><div style="display:flex;align-items:center;gap:8px;margin-bottom:4px"><span style="font-size:13px;color:var(--mute)">Sub-periods</span><button id="cmpbtn" class="chip" aria-pressed="false" style="min-height:30px">Compare two periods</button></div>
+    <div id="cmpbar" hidden>
+      <span>Clicks add to</span><button class="side A" data-side="A">Period A</button><button class="side B" data-side="B">Period B</button>
+      <span style="color:var(--mute)">Show:</span>
+      <label class="lay"><input type="checkbox" data-c="a" checked><i style="background:var(--ca)"></i>only in A</label>
+      <label class="lay"><input type="checkbox" data-c="ab" checked><i style="background:var(--cab)"></i>in both</label>
+      <label class="lay"><input type="checkbox" data-c="b" checked><i style="background:var(--cb)"></i>only in B</label>
+      <label class="lay" title="A site dated only broadly (e.g. 'Iron II', or an IAA site dated only from its description) would count in both periods and look continuous"><input type="checkbox" id="cbroad">count broad datings</label>
+    </div>
+    <div id="chips"></div></div>
 </div>
 
 <style>
@@ -64,7 +94,7 @@ svg text{font-family:Inter,sans-serif;pointer-events:none}
 <div id="mapwrap">
   <svg id="map" role="img" aria-label="Map of sites"></svg>
   <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Fit region" style="font-size:14px">fit</button></div>
-  <div class="key"><div><i style="background:var(--hot)"></i>vessels of the chosen period (size = number)</div><div><i style="border:2px solid var(--hot);background:transparent"></i>thin sections only</div><div><i style="background:var(--mute);width:6px;height:6px"></i>other LCP sites</div><div style="color:var(--mute)">Click sites to select or drop them</div></div>
+  <div class="key" id="key"></div>
   <div id="tip"></div>
 </div>
 
@@ -92,6 +122,12 @@ th:first-child,td:first-child{text-align:left}
 th{font-weight:600;font-size:13px;vertical-align:bottom}
 td.one{color:var(--hot);font-weight:600}
 .tag{display:inline-block;font-size:12px;padding:1px 6px;border-radius:9px;background:var(--hot);color:#fff;margin-left:6px}
+.tag.c{background:var(--city)}.tag.s{background:var(--set)}
+tr.on td{background:color-mix(in srgb,var(--set) 14%,transparent)}
+td.nw{white-space:nowrap}
+.mon{display:flex;flex-wrap:wrap;gap:4px 6px;margin:4px 0}.mon span{font-size:13px;padding:2px 8px;border-radius:10px;background:var(--chip)}
+.mon span.k{background:var(--city);color:#fff}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
 .note{font-size:13px;color:var(--mute);margin-top:26px;border-top:1px solid var(--line);padding-top:10px}
 .empty{color:var(--mute)}
 </style>
@@ -105,51 +141,101 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P=D.periods, PK=P.map(p=>p.k), LBL=Object.fromEntries(P.map(p=>[p.k,p.l]));
 const IMPORT=/cyprus|egypt|aegean|myc|anatol|syria|leban|phoenic|import|nile|crete/i;
+const O=D.open; // open settlement layers (may be null)
+const yr=y=>y<0?`${-y} BC`:`AD ${y}`;
 
 // ---------- state
-let S={region:'all',per:['MB2'],sel:[]};
+let S={region:'all',per:['MB2'],sel:[],lay:{set:true,iaa:true,city:true,lcp:true},minha:0,iaSet:true,iaIn:false,cmp:false,A:[],B:[],side:'A',cshow:{a:true,ab:true,b:true},cbroad:false};
 const H=window.claude?.hot;
 
 // ---------- projection
 const LAT0=31.5,K=Math.cos(LAT0*Math.PI/180);
 const px=x=>(x-35)*K*100, py=y=>-(y-LAT0)*100;
 
-// ---------- regions
-const regions=[...new Set(D.sites.map(s=>s.r).filter(r=>r&&r!=='all'))].sort();
-$('region').innerHTML='<option value="all">All of Israel</option>'+regions.map(r=>`<option>${esc(r)}</option>`).join('');
+// ---------- the three layers, one list of map objects
+const LCP=D.sites.map(s=>({...s,kind:'L',key:'L'+s.id}));
+const TP=O?O.tp.map(([id,n,an,alt,y,x,rg,p,ph])=>({kind:'T',key:id,n,an,alt,y,x,rg,p,ph})):[];
+const HN=O?O.hn.map(c=>({...c,kind:'H',key:c.id})):[];
+const IA=O&&O.ia?O.ia.map(([id,n,nh,y,x,sh,shn,st,k,ha,hb,inT,lg,f,p,db])=>({kind:'I',key:id,n:n||nh||'(no name)',nh,y,x,sh,shn,st,k,ha,hb,inT,lg,f,p,db})):[];
+const byKey=Object.fromEntries([...LCP,...TP,...HN,...IA].map(o=>[o.key,o]));
+const LUT=O?O.lut:{};
+
+// ---------- regions (LCP regions; other layers use the region's bounding box)
+const regions=[...new Set(LCP.map(s=>s.r).filter(r=>r&&r!=='all'))].sort();
+$('region').innerHTML='<option value="all">Whole map</option>'+regions.map(r=>`<option>${esc(r)}</option>`).join('');
+const BOX={};
+for(const r of regions){const ss=LCP.filter(s=>s.r===r); BOX[r]=[Math.min(...ss.map(s=>s.x))-.05,Math.max(...ss.map(s=>s.x))+.05,Math.min(...ss.map(s=>s.y))-.05,Math.max(...ss.map(s=>s.y))+.05];}
+const inRegion=o=>{if(S.region==='all') return true; if(o.kind==='L') return o.r===S.region; const b=BOX[S.region]; return o.x>=b[0]&&o.x<=b[1]&&o.y>=b[2]&&o.y<=b[3];};
 
 // ---------- period chips
 const groups=[...new Set(P.map(p=>p.g))];
 function chips(){
   $('chips').innerHTML=groups.map(g=>{
     const ks=P.filter(p=>p.g===g).map(p=>p.k), all=ks.every(k=>S.per.includes(k));
-    const head=ks.length>1?`<button class="chip g${all?' on':''}" data-g="${esc(g)}">${esc(g)}</button>`:'';
-    return `<div class="grp">${head}${P.filter(p=>p.g===g).map(p=>`<button class="chip${S.per.includes(p.k)?' on':''}" data-k="${p.k}" aria-pressed="${S.per.includes(p.k)}">${esc(p.l)}</button>`).join('')}</div>`;
+    const cls=k=>S.cmp?(S.A.includes(k)?' a':S.B.includes(k)?' b':''):(S.per.includes(k)?' on':'');
+    const gcls=S.cmp?(ks.every(k=>S.A.includes(k))?' a':ks.every(k=>S.B.includes(k))?' b':''):(all?' on':'');
+    const head=ks.length>1?`<button class="chip g${gcls}" data-g="${esc(g)}">${esc(g)}</button>`:'';
+    return `<div class="grp">${head}${P.filter(p=>p.g===g).map(p=>`<button class="chip${cls(p.k)}" data-k="${p.k}" aria-pressed="${S.per.includes(p.k)}"${S.cmp&&cls(p.k)?` title="period ${cls(p.k).trim().toUpperCase()}"`:''}>${esc(p.l)}${S.cmp&&cls(p.k)?` <small>${cls(p.k).trim().toUpperCase()}</small>`:''}</button>`).join('')}</div>`;
   }).join('');
 }
 $('chips').addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b) return;
+  if(S.cmp){
+    const ks=b.dataset.g?P.filter(p=>p.g===b.dataset.g).map(p=>p.k):[b.dataset.k];
+    const mine=S[S.side], other=S.side==='A'?'B':'A';
+    const all=ks.every(k=>mine.includes(k));
+    S[S.side]=all?mine.filter(k=>!ks.includes(k)):[...new Set([...mine,...ks])];
+    S[other]=S[other].filter(k=>!ks.includes(k));
+    S.A=PK.filter(k=>S.A.includes(k)); S.B=PK.filter(k=>S.B.includes(k)); S.per=PK.filter(k=>S.A.includes(k)||S.B.includes(k));
+    render(); return;
+  }
   if(b.dataset.g){const ks=P.filter(p=>p.g===b.dataset.g).map(p=>p.k); const all=ks.every(k=>S.per.includes(k)); S.per=all?S.per.filter(k=>!ks.includes(k)):[...new Set([...S.per,...ks])];}
   else{const k=b.dataset.k; S.per=S.per.includes(k)?S.per.filter(x=>x!==k):[...S.per,k];}
   S.per=PK.filter(k=>S.per.includes(k)); render();
 });
 $('region').addEventListener('change',e=>{S.region=e.target.value; fit(); render();});
+$('cmpbtn').addEventListener('click',()=>{
+  if(!S.cmp){
+    const gs=[...new Set(S.per.map(k=>P.find(p=>p.k===k).g))];
+    if(gs.length>1){S.A=S.per.filter(k=>P.find(p=>p.k===k).g===gs[0]); S.B=S.per.filter(k=>!S.A.includes(k));}
+    else{S.A=S.per.slice(0,1); S.B=S.per.slice(1);}
+    S.side=S.B.length?'A':'B'; S.cmp=true;
+  } else {S.cmp=false;}
+  S.per=PK.filter(k=>S.per.includes(k)||S.A.includes(k)||S.B.includes(k)); if(!S.cmp) S.per=PK.filter(k=>S.A.includes(k)||S.B.includes(k)||S.per.includes(k));
+  render();
+});
+$('cmpbar').addEventListener('click',e=>{const b=e.target.closest('[data-side]'); if(b){S.side=b.dataset.side; render();}});
+$('cmpbar').addEventListener('change',e=>{const c=e.target.dataset.c; if(c){S.cshow={...S.cshow,[c]:e.target.checked}; render();} else if(e.target.id==='cbroad'){S.cbroad=e.target.checked; render();}});
+$('minha').addEventListener('change',e=>{S.minha=+e.target.value; render();});
+$('layers').addEventListener('change',e=>{const l=e.target.dataset.l; if(l){S.lay={...S.lay,[l]:e.target.checked}; render();}});
+$('iaset').addEventListener('change',e=>{S.iaSet=e.target.checked; render();});
+$('iain').addEventListener('change',e=>{S.iaIn=e.target.checked; render();});
+if(!IA.length){const i=document.querySelector('[data-l=iaa]'); i.checked=false; i.disabled=true; i.closest('label').title='Run scripts/extract_iaa_survey.py, then import_open_settlements.py and rebuild'; S.lay.iaa=false;}
+if(!O){ for(const i of document.querySelectorAll('[data-l=set],[data-l=city]')){i.checked=false; i.disabled=true; i.closest('label').title='Run scripts/import_open_settlements.py, then rebuild the page';} S.lay.set=S.lay.city=false; $('minha').disabled=true; }
 
 // ---------- data helpers
-function sum(site,src){ // merge counts over chosen periods: [n, {shape:n}, {fn:n}]
+function sum(site,src){ // LCP: merge counts over chosen periods: [n, {shape:n}, {fn:n}]
   let n=0; const a={},b={};
   for(const k of S.per){const e=site[src][k]; if(!e) continue; n+=e[0]; for(const [x,c] of e[1]) a[x]=(a[x]||0)+c; for(const [x,c] of e[2]) b[x]=(b[x]||0)+c;}
   return [n,a,b];
 }
-const inRegion=s=>S.region==='all'||s.r===S.region;
+function tpNow(s){ // settlement in chosen periods: {ha, broad, fort} or null
+  let ha=-1,broad=true,fort=false,hit=false;
+  for(const k of S.per){const e=s.p[k]; if(!e) continue; hit=true; ha=Math.max(ha,e[0]); broad=broad&&!!e[1]; fort=fort||!!e[2];}
+  return hit?{ha,broad,fort}:null;
+}
+const tpShow=v=>v&&(S.minha===0||v.ha>=S.minha);
+const iaShow=s=>(!S.iaSet||s.k==='settlement')&&(S.iaIn||!s.inT);
+const hnNow=c=>S.per.some(k=>c.p.includes(k));
 const rank=o=>Object.entries(o).sort((x,y)=>y[1]-x[1]||x[0].localeCompare(y[0]));
 const nice=x=>x==='?'?'not recorded':x;
+const haTxt=h=>h==null||h<0?'size not given':(h>=10?Math.round(h):+h.toFixed(2))+' ha';
 
 // ---------- map drawing
 const svg=$('map'), NS='http://www.w3.org/2000/svg';
 const el=(t,a)=>{const e=document.createElementNS(NS,t); for(const k in a) e.setAttribute(k,a[k]); return e;};
-const gBase=el('g',{}), gDots=el('g',{}), gSites=el('g',{}), gLab=el('g',{});
-svg.append(gBase,gDots,gSites,gLab);
+const gBase=el('g',{}), gCov=el('g',{}), gDots=el('g',{}), gTp=el('g',{}), gIa=el('g',{}), gSites=el('g',{}), gHn=el('g',{}), gLab=el('g',{});
+svg.append(gBase,gCov,gDots,gTp,gIa,gSites,gHn,gLab);
 const ring=r=>'M'+r.map(([x,y])=>px(x).toFixed(1)+','+py(y).toFixed(1)).join('L')+'Z';
 const LAKES=[[[35.52,32.88],[35.57,32.89],[35.63,32.85],[35.65,32.78],[35.63,32.72],[35.58,32.7],[35.54,32.74],[35.51,32.8]],
  [[35.47,31.75],[35.52,31.78],[35.56,31.76],[35.59,31.7],[35.58,31.55],[35.55,31.45],[35.53,31.35],[35.5,31.3],[35.46,31.38],[35.42,31.48],[35.4,31.58],[35.43,31.7]]];
@@ -158,10 +244,12 @@ for(const c of D.basemap){
   gBase.append(el('path',{d:c.rings.map(ring).join(''),fill:home?'var(--land)':'var(--nb)',stroke:'var(--line)','stroke-width':0.4,'vector-effect':'non-scaling-stroke'}));
 }
 for(const l of LAKES) gBase.append(el('path',{d:ring(l),fill:'var(--sea)',stroke:'var(--line)','vector-effect':'non-scaling-stroke','stroke-width':0.6}));
+if(O) for(const a of O.areas) gCov.append(el('path',{d:a.rings.map(ring).join(''),fill:'var(--set)','fill-opacity':0.05,stroke:'var(--set)','stroke-opacity':0.55,'stroke-width':1,'stroke-dasharray':'4 3','vector-effect':'non-scaling-stroke'}));
 const NAMES=[['Mediterranean Sea',34.35,32.3],['Lebanon',35.75,33.45],['Syria',36.35,33.05],['Jordan',36.1,31.6],['Egypt',33.95,30.4]];
 const nameEls=NAMES.map(([t,x,y])=>{const e=el('text',{x:px(x),y:py(y),fill:'var(--mute)','text-anchor':'middle','font-style':t.includes('Sea')?'italic':'normal'}); e.textContent=t; gBase.append(e); return e;});
 
-let V={x:px(34.15),y:py(33.45),w:px(36.0)-px(34.15),h:py(29.45)-py(33.45)};
+const HOME={x:px(34.15),y:py(33.45),w:px(36.0)-px(34.15),h:py(29.45)-py(33.45)};
+let V={...HOME};
 function scale(){return V.w/Math.max(svg.clientWidth,1);} // svg units per screen px
 function setView(){
   const cw=svg.clientWidth||600,ch=svg.clientHeight||500, ar=cw/ch;
@@ -169,16 +257,13 @@ function setView(){
   V={x,y,w,h}; svg.setAttribute('viewBox',`${x} ${y} ${w} ${h}`); restyle();
 }
 function fit(){
-  const ss=D.sites.filter(inRegion); if(!ss.length) return;
-  const xs=ss.map(s=>px(s.x)), ys=ss.map(s=>py(s.y));
-  let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
-  const pad=Math.max(x1-x0,y1-y0,12)*0.18; V={x:x0-pad,y:y0-pad,w:x1-x0+2*pad,h:y1-y0+2*pad};
-  if(S.region==='all') V={x:px(34.15),y:py(33.45),w:px(36.0)-px(34.15),h:py(29.45)-py(33.45)};
-  setView();
+  if(S.region==='all'){V={...HOME}; setView(); return;}
+  const b=BOX[S.region]; const x0=px(b[0]),x1=px(b[1]),y0=py(b[3]),y1=py(b[2]);
+  const pad=Math.max(x1-x0,y1-y0,12)*0.12; V={x:x0-pad,y:y0-pad,w:x1-x0+2*pad,h:y1-y0+2*pad}; setView();
 }
 function zoom(f,cx,cy){
   cx??=V.x+V.w/2; cy??=V.y+V.h/2;
-  const w=Math.min(Math.max(V.w*f,8),400), h=V.h*w/V.w;
+  const w=Math.min(Math.max(V.w*f,4),400), h=V.h*w/V.w;
   V={x:cx-(cx-V.x)*w/V.w,y:cy-(cy-V.y)*h/V.h,w,h}; setView();
 }
 $('zin').onclick=()=>zoom(0.7); $('zout').onclick=()=>zoom(1/0.7); $('zfit').onclick=fit;
@@ -189,38 +274,103 @@ svg.addEventListener('pointermove',e=>{
   if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y; if(Math.abs(dx)+Math.abs(dy)>4){drag.moved=true; svg.classList.add('drag');}
     if(drag.moved){const k=V.w/svg.getBoundingClientRect().width; V={...V,x:drag.v.x-dx*k,y:drag.v.y-dy*k}; svg.setAttribute('viewBox',`${V.x} ${V.y} ${V.w} ${V.h}`);}}
 });
-svg.addEventListener('pointerup',e=>{const d=drag; drag=null; svg.classList.remove('drag'); if(d&&!d.moved){const t=document.elementFromPoint(e.clientX,e.clientY); const id=t?.dataset?.id; if(id) toggle(+id);} });
+svg.addEventListener('pointerup',e=>{const d=drag; drag=null; svg.classList.remove('drag'); if(d&&!d.moved){const t=document.elementFromPoint(e.clientX,e.clientY); const id=t?.dataset?.id; if(id) toggle(id);} });
 const tip=$('tip');
-svg.addEventListener('pointerover',e=>{const id=e.target.dataset?.id; if(!id) return; const s=byId[id]; const v=sum(s,'v')[0], t=sum(s,'t')[0];
-  tip.textContent=`${s.n} · ${v} vessel${v===1?'':'s'}${t?` · ${t} thin section${t===1?'':'s'}`:''}`; tip.style.display='block';});
+function tipText(o){
+  if(o.kind==='L'){const v=sum(o,'v')[0], t=sum(o,'t')[0]; return `${o.n} · LCP: ${v} vessel${v===1?'':'s'}${t?` · ${t} thin section${t===1?'':'s'}`:''}`;}
+  if(o.kind==='I'){const v=tpNow(o); return `${o.n} · IAA survey map ${o.sh}, site ${o.st}${v&&v.ha>0?' · '+haTxt(v.ha):''}${v&&v.broad?' · broadly dated':''}`;}
+  if(o.kind==='T'){const v=tpNow(o); return `${o.n}${o.an?` (${o.an})`:''} · ${v?haTxt(v.ha)+(v.broad?' · broadly dated':''):'not settled in the chosen periods'}`;}
+  return `${o.n} (${o.mod}) · Roman city${o.ha?` · ${o.ha} ha`:''}${o.grid?' · urban grid':''}`;
+}
+svg.addEventListener('pointerover',e=>{const id=e.target.dataset?.id; if(!id) return; tip.textContent=tipText(byKey[id]); tip.style.display='block';});
 svg.addEventListener('pointermove',e=>{if(tip.style.display==='block'){const r=$('mapwrap').getBoundingClientRect(); tip.style.left=(e.clientX-r.left+12)+'px'; tip.style.top=(e.clientY-r.top+12)+'px';}});
 svg.addEventListener('pointerout',e=>{if(e.target.dataset?.id) tip.style.display='none';});
 
-const byId=Object.fromEntries(D.sites.map(s=>[s.id,s]));
 function toggle(id){S.sel=S.sel.includes(id)?S.sel.filter(x=>x!==id):[...S.sel,id]; render();}
+const rHa=h=>h>0?Math.min(2.2+1.5*Math.sqrt(h),16):2.2; // screen px, area grows with hectares
+const rCity=h=>h>0?Math.min(3+0.75*Math.sqrt(h),12):4;
 
+function inSet(o,keys){ // presence of a site in a set of periods, with its size (or count of LCP finds)
+  if(!keys.length) return null;
+  if(o.kind==='L'){let n=0; for(const k of keys){const v=o.v[k],t=o.t[k]; n+=(v?v[0]:0)+(t?t[0]:0);} return n?{ha:n}:null;}
+  if(o.kind==='H') return keys.some(k=>o.p.includes(k))?{ha:o.ha||-1}:null;
+  let ha=-1,hit=false; for(const k of keys){const e=o.p[k]; if(!e||(e[1]&&!S.cbroad)) continue; hit=true; ha=Math.max(ha,e[0]);}
+  return hit?{ha}:null;
+}
+const STC={a:'var(--ca)',b:'var(--cb)',ab:'var(--cab)'};
+function drawCompare(){
+  for(const g of [gDots,gTp,gIa,gSites,gHn,gLab]) g.replaceChildren();
+  gCov.style.display=S.lay.set?'':'none'; $('iaopt').style.display=S.lay.iaa?'':'none';
+  const out=[];
+  const take=(o,sizeFilter)=>{ if(!inRegion(o)) return; const a=inSet(o,S.A), b=inSet(o,S.B); if(!a&&!b) return;
+    const st=a&&b?'ab':a?'a':'b'; if(!S.cshow[st]) return; const ha=Math.max(a?a.ha:-1,b?b.ha:-1);
+    if(sizeFilter&&S.minha&&!(ha>=S.minha)) return; out.push({o,st,ha,haA:a?a.ha:-1,haB:b?b.ha:-1}); };
+  if(S.lay.set) for(const o of TP) take(o,true);
+  if(S.lay.iaa) for(const o of IA) if(iaShow(o)) take(o,true);
+  if(S.lay.lcp) for(const o of LCP) take(o,false);
+  if(S.lay.city) for(const o of HN) take(o,false);
+  out.sort((x,y)=>y.ha-x.ha);
+  for(const r of out){const o=r.o, sel=S.sel.includes(o.key), c=STC[r.st];
+    if(o.kind==='T'||o.kind==='I') gTp.append(el('circle',{cx:px(o.x),cy:py(o.y),'data-r':r.ha>0?rHa(r.ha):2.6,fill:c,'fill-opacity':0.7,stroke:sel?'var(--ink)':'var(--bg)','data-sw':sel?3:0.6,'data-id':o.key,style:'cursor:pointer'}));
+    else if(o.kind==='L') gSites.append(el('circle',{cx:px(o.x),cy:py(o.y),'data-r':Math.min(4+1.5*Math.sqrt(r.ha),14),fill:'none',stroke:sel?'var(--ink)':c,'data-sw':sel?3:2.2,'data-id':o.key,style:'cursor:pointer'}));
+    else gHn.append(el('rect',{'data-cx':px(o.x),'data-cy':py(o.y),'data-r':rCity(o.ha),fill:c,'fill-opacity':0.6,stroke:sel?'var(--ink)':'var(--bg)','data-sw':sel?3:1,'data-id':o.key,style:'cursor:pointer'}));}
+  for(const id of S.sel){const s=byKey[id]; if(!s) continue;
+    const t=el('text',{x:px(s.x),y:py(s.y),fill:'var(--ink)','font-weight':600,'paint-order':'stroke',stroke:'var(--bg)','data-dy':-14,'text-anchor':'middle'}); t.textContent=s.n; gLab.append(t);}
+  restyle(); return {cmp:out,act:[],tps:[],hns:[],ias:[]};
+}
 function drawSites(){
-  gDots.replaceChildren(); gSites.replaceChildren(); gLab.replaceChildren();
-  const act=[];
-  for(const s of D.sites){
+  if(S.cmp) return drawCompare();
+  for(const g of [gDots,gTp,gIa,gSites,gHn,gLab]) g.replaceChildren();
+  $('iaopt').style.display=S.lay.iaa?'':'none';
+  gCov.style.display=S.lay.set?'':'none';
+  const act=[], tps=[], hns=[], ias=[];
+  if(S.lay.lcp) for(const s of LCP){
     const v=sum(s,'v')[0], t=sum(s,'t')[0], here=inRegion(s);
     if((v||t)&&here) act.push([s,v,t]);
-    else gDots.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':2.2,fill:'var(--mute)',opacity:here?0.55:0.2,'data-id':s.id}));
+    else if(!S.lay.set) gDots.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':2.2,fill:'var(--mute)',opacity:here?0.55:0.2,'data-id':s.key}));
+  }
+  if(S.lay.set){
+    for(const s of TP){const v=tpNow(s); if(tpShow(v)&&inRegion(s)) tps.push([s,v]);}
+    tps.sort((a,b)=>b[1].ha-a[1].ha);
+    for(const [s,v] of tps){const sel=S.sel.includes(s.key);
+      gTp.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':rHa(v.ha),fill:v.broad?'none':'var(--set)','fill-opacity':0.6,stroke:sel?'var(--acc)':(v.broad?'var(--set)':'var(--bg)'),'data-sw':sel?3:(v.broad?1.4:0.7),'data-id':s.key,style:'cursor:pointer'}));}
+  }
+  if(S.lay.iaa){
+    for(const s of IA){const v=tpNow(s); if(tpShow(v)&&iaShow(s)&&inRegion(s)) ias.push([s,v]);}
+    ias.sort((a,b)=>b[1].ha-a[1].ha);
+    for(const [s,v] of ias){const sel=S.sel.includes(s.key);
+      gIa.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':v.ha>0?rHa(v.ha):2.6,fill:v.broad?'none':'var(--iaa)','fill-opacity':0.65,stroke:sel?'var(--acc)':(v.broad?'var(--iaa)':'var(--bg)'),'data-sw':sel?3:(v.broad?1.3:0.6),'data-id':s.key,style:'cursor:pointer'}));}
   }
   act.sort((a,b)=>b[1]-a[1]);
   for(const [s,v,t] of act){
-    const sel=S.sel.includes(s.id), r=v?Math.min(4+2.1*Math.sqrt(v),20):5;
-    gSites.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':r,fill:v?'var(--hot)':'var(--bg)','fill-opacity':v?0.78:1,stroke:sel?'var(--acc)':(v?'var(--bg)':'var(--hot)'),'data-sw':sel?3:(v?1:2),'data-id':s.id,style:'cursor:pointer'}));
+    const sel=S.sel.includes(s.key), r=v?Math.min(4+2.1*Math.sqrt(v),20):5;
+    gSites.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':r,fill:v?'var(--hot)':'var(--bg)','fill-opacity':v?0.78:1,stroke:sel?'var(--acc)':(v?'var(--bg)':'var(--hot)'),'data-sw':sel?3:(v?1:2),'data-id':s.key,style:'cursor:pointer'}));
   }
-  for(const id of S.sel){const s=byId[id]; if(!s) continue;
+  if(S.lay.city){
+    for(const c of HN) if(hnNow(c)&&inRegion(c)) hns.push(c);
+    hns.sort((a,b)=>(b.ha||0)-(a.ha||0));
+    for(const c of hns){const sel=S.sel.includes(c.key);
+      gHn.append(el('rect',{'data-cx':px(c.x),'data-cy':py(c.y),'data-r':rCity(c.ha),fill:'var(--city)','fill-opacity':0.55,stroke:sel?'var(--hot)':'var(--bg)','data-sw':sel?3:1,'data-id':c.key,style:'cursor:pointer'}));}
+  }
+  for(const id of S.sel){const s=byKey[id]; if(!s) continue;
     const t=el('text',{x:px(s.x),y:py(s.y),fill:'var(--ink)','font-weight':600,'paint-order':'stroke',stroke:'var(--bg)','data-dy':-14,'text-anchor':'middle'}); t.textContent=s.n; gLab.append(t);}
-  restyle(); return act;
+  restyle(); return {act,tps,hns,ias};
 }
 function restyle(){
   const k=scale();
   for(const c of svg.querySelectorAll('circle')){c.setAttribute('r',c.dataset.r*k); if(c.dataset.sw) c.setAttribute('stroke-width',c.dataset.sw*k);}
+  for(const r of gHn.children){const h=r.dataset.r*k; r.setAttribute('x',r.dataset.cx-h); r.setAttribute('y',r.dataset.cy-h); r.setAttribute('width',2*h); r.setAttribute('height',2*h); r.setAttribute('stroke-width',r.dataset.sw*k);}
   for(const t of gLab.children){t.setAttribute('font-size',13*k); t.setAttribute('stroke-width',3*k); t.setAttribute('dy',t.dataset.dy*k);}
   for(const t of nameEls) t.setAttribute('font-size',13*k);
+}
+function key(){
+  if(S.cmp){$('key').innerHTML=`<div><i style="background:var(--ca)"></i>only in period A</div><div><i style="background:var(--cab)"></i>in both periods</div><div><i style="background:var(--cb)"></i>only in period B</div><div style="color:var(--mute)">● settlement (size = ha) · ○ LCP finds · ■ Roman city</div><div style="color:var(--mute)">Click sites to select or drop them</div>`; return;}
+  const rows=[];
+  if(S.lay.iaa) rows.push('<div><i style="background:var(--iaa)"></i>IAA survey site (size = hectares where the text gives one)</div>');
+  if(S.lay.set) rows.push('<div><i style="background:var(--set)"></i>Titolo settlement (size = hectares)</div><div><i style="border:1.5px solid var(--set);background:transparent"></i>dated only broadly (e.g. "Iron II"), or for IAA sites only from the description</div><div><i style="border:1px dashed var(--set);border-radius:2px;background:transparent"></i>area covered by the surveys</div>');
+  if(S.lay.city) rows.push('<div><i style="background:var(--city);border-radius:2px"></i>Roman city (size = hectares)</div>');
+  if(S.lay.lcp) rows.push('<div><i style="background:var(--hot)"></i>LCP vessels (size = number)</div><div><i style="border:2px solid var(--hot);background:transparent"></i>LCP thin sections only</div>');
+  $('key').innerHTML=rows.join('')+'<div style="color:var(--mute)">Click sites to select or drop them</div>';
 }
 
 // ---------- panel
@@ -230,61 +380,159 @@ function bars(entries,total,max=12,flag){
     (entries.length>max?`<p class="sub">+ ${entries.length-max} more</p>`:'');
 }
 const perTxt=()=>S.per.length?S.per.map(k=>LBL[k]).join(', '):'no sub-period';
-const regTxt=()=>S.region==='all'?'Israel':S.region;
+const regTxt=()=>S.region==='all'?'the whole map':S.region;
+const CLASSES=[['under 1 ha',0,1],['1–5 ha',1,5],['5–10 ha',5,10],['10–20 ha',10,20],['20 ha or more',20,1e9]];
 
-function panel(act){
-  const p=$('panel');
-  if(!S.per.length){p.innerHTML='<h2>Choose a sub-period</h2><p class="sub">Pick one or more sub-periods above.</p>'+footer(); return;}
-  const regV={},regF={},regProv={}; let nv=0,nt=0; const shapeSites={};
-  for(const [s] of act){const [n,a,b]=sum(s,'v'); nv+=n; for(const x in a){regV[x]=(regV[x]||0)+a[x]; (shapeSites[x]??=new Set()).add(s.id);} for(const x in b) regF[x]=(regF[x]||0)+b[x];
+function setSummary(tps){
+  if(!S.lay.set||!O) return '';
+  const sized=tps.filter(([,v])=>v.ha>0), tot=sized.reduce((t,[,v])=>t+v.ha,0);
+  const cls=CLASSES.map(([l,a,b])=>[l,sized.filter(([,v])=>v.ha>=a&&v.ha<b).length]);
+  const big=tps.filter(([,v])=>v.ha>0).slice(0,15);
+  return `<h3><span class="dot" style="background:var(--set)"></span>Settlements in the survey data</h3>
+   <div class="figs"><div><b>${tps.length}</b>sites</div><div><b>${Math.round(tot)}</b>hectares in all</div><div><b>${tps.filter(([,v])=>v.fort).length}</b>fortified</div></div>
+   ${tps.length?`<p class="sub">Size classes${S.minha?` (only sites of ${S.minha} ha or more shown)`:''}</p>${bars(cls.filter(c=>c[1]),tps.length,6)}
+   <h3>Largest settlements</h3><div class="list">${big.map(([s,v])=>`<button data-sel="${s.key}">${esc(s.n)}${s.an?` <em>(${esc(s.an)})</em>`:''}<em>${haTxt(v.ha)}${v.broad?' · broad date':''}</em></button>`).join('')}</div>`
+   :'<p class="empty">No settlements of these periods here. The survey data covers only Samaria and Judah (dashed outlines on the map).</p>'}`;
+}
+function iaSummary(ias){
+  if(!S.lay.iaa||!IA.length) return '';
+  const sized=ias.filter(([,v])=>v.ha>0).sort((a,b)=>b[1].ha-a[1].ha).slice(0,12);
+  return `<h3><span class="dot" style="background:var(--iaa)"></span>Archaeological Survey of Israel (IAA)</h3>
+   <div class="figs"><div><b>${ias.length}</b>sites</div><div><b>${ias.filter(([s])=>s.k==='settlement').length}</b>settlement-like</div><div><b>${ias.filter(([,v])=>v.ha>0).length}</b>with a size</div></div>
+   <p class="sub">${S.iaSet?'Settlement-like sites only. ':''}${S.iaIn?'':'Sites inside the Titolo areas are hidden (they are mostly the same surveys). '}Periods were read automatically from each site's text: check the card before relying on one.</p>
+   ${sized.length?`<h3>Largest by stated size</h3><div class="list">${sized.map(([s,v])=>`<button data-sel="${s.key}">${esc(s.n)}<em>${haTxt(v.ha)}${v.broad?' · broad date':''}</em></button>`).join('')}</div>`:''}`;
+}
+function citySummary(hns){
+  if(!S.lay.city||!O||!S.per.some(k=>k==='ER'||k==='LR'||k==='RO')) return '';
+  return `<h3><span class="dot" style="background:var(--city);border-radius:2px"></span>Roman cities (Hanson 2016)</h3>
+   <p class="sub">${hns.length} cities${S.region==='all'?' in view of the whole map':''}; ${hns.filter(c=>c.grid).length} with a known urban grid. Area = inhabited area as Hanson measured it.</p>
+   <div class="list">${hns.map(c=>`<button data-sel="${c.key}">${esc(c.n)} <em>(${esc(c.mod)})</em><em>${c.ha?c.ha+' ha':'area unknown'}${c.grid?' · grid':''}</em></button>`).join('')||'<p class="empty">None here.</p>'}</div>`;
+}
+function lcpSummary(act){
+  if(!S.lay.lcp) return '';
+  const regV={},regF={},regProv={}; let nv=0,nt=0;
+  for(const [s] of act){const [n,a,b]=sum(s,'v'); nv+=n; for(const x in a) regV[x]=(regV[x]||0)+a[x]; for(const x in b) regF[x]=(regF[x]||0)+b[x];
     const [m,,c]=sum(s,'t'); nt+=m; for(const x in c) regProv[x]=(regProv[x]||0)+c[x];}
-  $('lead').innerHTML=`<b>${perTxt()}</b> in <b>${esc(regTxt())}</b>: ${act.length} site${act.length===1?'':'s'} with LCP pottery, ${nv} vessels, ${nt} thin sections.`;
-
-  if(!S.sel.length){
-    p.innerHTML=`<h2>${esc(regTxt())}, ${esc(perTxt())}</h2><p class="sub">What the LCP holds for this region and time. Click a site to see its finds.</p>
+  return `<h3><span class="dot" style="background:var(--hot)"></span>Pottery in the LCP</h3>
      <div class="figs"><div><b>${act.length}</b>sites</div><div><b>${nv}</b>vessels</div><div><b>${nt}</b>thin sections</div></div>
-     ${nv?`<h3>Vessel shapes in the region</h3>${bars(rank(regV),nv,14)}<h3>Functional categories</h3>${bars(rank(regF),nv,8)}`:''}
+     ${nv?`<h3>Vessel shapes</h3>${bars(rank(regV),nv,12)}<h3>Functional categories</h3>${bars(rank(regF),nv,8)}`:''}
      ${nt?`<h3>Suggested clay provenance (thin sections)</h3>${bars(rank(regProv),nt,10,x=>IMPORT.test(x))}<p class="sub">Red: provenance outside the southern Levant (possible imports).</p>`:''}
-     <h3>Sites</h3><div class="list">${act.map(([s,v,t])=>`<button data-sel="${s.id}">${esc(s.n)}<em>${v} vessels${t?`, ${t} thin s.`:''}</em></button>`).join('')||'<p class="empty">No LCP sites for this choice.</p>'}</div>`+footer();
-    return;
-  }
-  let h=`<h2>${S.sel.length} site${S.sel.length>1?'s':''} selected</h2><p class="sub">${esc(perTxt())}. Click a site again on the map to drop it. <button class="x" data-clear="1">Clear all</button></p>`;
-  if(S.sel.length>1) h+=compare(shapeSites,act.length);
-  for(const id of S.sel){
-    const s=byId[id]; const [n,a,b]=sum(s,'v'); const [m,f,c]=sum(s,'t');
-    const all=PK.filter(k=>s.v[k]||s.t[k]).map(k=>LBL[k]);
-    const rare=Object.keys(a).filter(x=>x!=='?'&&shapeSites[x]&&shapeSites[x].size===1&&act.length>2);
-    h+=`<div class="card"><h3>${esc(s.n)} <a href="${esc(s.u)}" target="_blank" rel="noopener">LCP page ↗</a></h3>
-      <p class="sub">${esc(s.r)} · all Bronze Age periods at the site in the LCP: ${esc(all.join(', ')||'none')} <button class="x" data-sel="${s.id}">drop</button></p>
+     <div class="list">${act.map(([s,v,t])=>`<button data-sel="${s.key}">${esc(s.n)}<em>${v} vessels${t?`, ${t} thin s.`:''}</em></button>`).join('')||'<p class="empty">No LCP finds for this choice.</p>'}</div>`;
+}
+
+function cardL(s,shapeSites,nact){
+  const [n,a,b]=sum(s,'v'); const [m,f,c]=sum(s,'t');
+  const all=PK.filter(k=>s.v[k]||s.t[k]).map(k=>LBL[k]);
+  const rare=Object.keys(a).filter(x=>x!=='?'&&shapeSites[x]&&shapeSites[x].size===1&&nact>2);
+  return `<div class="card"><h3>${esc(s.n)} <span class="tag">LCP</span> <a href="${esc(s.u)}" target="_blank" rel="noopener">LCP page ↗</a></h3>
+      <p class="sub">${esc(s.r)} · periods with LCP finds: ${esc(all.join(', ')||'none')} <button class="x" data-sel="${s.key}">drop</button></p>
       ${n?`<div class="figs"><div><b>${n}</b>vessels</div>${m?`<div><b>${m}</b>thin sections</div>`:''}</div><h3>Shapes</h3>${bars(rank(a),n,12,x=>rare.includes(x))}
       ${rare.length?`<p class="sub">Red: shapes found at no other site of the region in this period: ${esc(rare.join(', '))}.</p>`:''}
       <h3>Functions</h3>${bars(rank(b),n,6)}`:`<p class="empty">No vessels of ${esc(perTxt())} at this site in the LCP.</p>`}
       ${m?`<h3>Thin sections: suggested clay provenance</h3>${bars(rank(c),m,8,x=>IMPORT.test(x))}<h3>Petro-fabrics</h3>${bars(rank(f),m,6)}`:''}
     </div>`;
+}
+function cardT(s){
+  const rows=s.ph.slice().sort((x,y)=>x[1]-y[1]).map(([pi,a,b,ha,q,ti,mi,si,ri,pg])=>{
+    const on=S.per.some(k=>{const d=PD[k]; if(!d) return false; const ov=Math.min(b,d[1])-Math.max(a,d[0]); return ov>0&&ov>=0.5*(d[1]-d[0]);});
+    return `<tr class="${on?'on':''}"><td>${esc(LUT.per[pi])}</td><td class="nw">${yr(a)} – ${yr(b)}</td><td>${ha==null?'':haTxt(ha)}${q?` <small title="size quality">${esc(q)}</small>`:''}</td><td>${esc(LUT.ty[ti])}</td><td>${esc(LUT.mo[mi])}</td><td>${esc(LUT.st[si])}</td><td>${esc(LUT.src[ri])}${pg?`, ${/^https?:/.test(pg)?`<a href="${esc(pg)}" target="_blank" rel="noopener">link</a>`:'p. '+esc(pg)}`:''}</td></tr>`;}).join('');
+  return `<div class="card"><h3>${esc(s.n)} <span class="tag s">survey</span> <button class="x" data-sel="${s.key}">drop</button></h3>
+    <p class="sub">${s.an?`Ancient name: <b>${esc(s.an)}</b> · `:''}${s.alt?`also ${esc(s.alt)} · `:''}${esc(s.rg)} · ${s.y.toFixed(4)}, ${s.x.toFixed(4)}</p>
+    <div class="scroll"><table><thead><tr><th>Phase</th><th>Dates</th><th>Size</th><th>Type</th><th>Morphology</th><th>Status</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="sub">Shaded: phases in the chosen periods. Size quality: A careful per-phase estimate, B rough, C one size for all phases, D the dataset authors' guess.</p></div>`;
+}
+function cardI(s){
+  const ks=PK.filter(k=>s.p[k]);
+  return `<div class="card"><h3>${esc(s.n)} <span class="tag" style="background:var(--iaa)">IAA survey</span> <button class="x" data-sel="${s.key}">drop</button></h3>
+    <p class="sub">${s.nh?`<span dir="rtl">${esc(s.nh)}</span> · `:''}Survey map ${esc(s.sh)} (${esc(s.shn)}), site ${esc(s.st)} · ${esc(s.k||'kind not clear')} · ${s.y.toFixed(4)}, ${s.x.toFixed(4)}</p>
+    <div class="figs"><div><b>${s.ha??'–'}</b>hectares</div><div><b>${ks.length}</b>periods read</div></div>
+    ${s.ha?`<p class="sub">Size basis: ${esc(s.hb)}.</p>`:''}
+    <h3>Periods read from the ${s.db==='description'?'description':'finds line'}</h3><p>${ks.map(k=>esc(LBL[k])+(s.p[k][1]?'<sup title="dated only broadly in the text">≈</sup>':'')).join(', ')}</p>${s.db==='description'?'<p class="sub">≈ No finds line names a period, so these were read from the description, which also tells the history of research and later events: less certain.</p>':ks.some(k=>s.p[k][1])?'<p class="sub">≈ the text dates it only broadly (e.g. "Iron II"), so it counts in each of these sub-periods.</p>':''}
+    ${s.f?`<h3>Finds (as written)</h3><p${s.lg==='he'?' dir="rtl"':''}>${esc(s.f)}</p>`:''}
+    <p class="sub">Read automatically from the ${s.lg==='he'?'Hebrew':'English'} site text of the Archaeological Survey of Israel. Open the map sheet at survey.iaa.org.il for the full description and bibliography.</p></div>`;
+}
+const KEYMON=/urban grid|colonnaded|walls|agora|forum|tetrapylon/i;
+function cardH(c){
+  const mon=Object.entries(c.mo.reduce((o,m)=>(o[m]=(o[m]||0)+1,o),{}));
+  return `<div class="card"><h3>${esc(c.n)} <span class="tag c">Roman city</span> <button class="x" data-sel="${c.key}">drop</button></h3>
+    <p class="sub">${esc(c.mod)}, ${esc(c.co)} · province ${esc(c.pr)} · urban from ${yr(c.s)} (Hanson's date)</p>
+    <div class="figs"><div><b>${c.ha??'–'}</b>hectares</div><div><b>${c.mo.length}</b>monuments</div></div>
+    ${c.ar.length?`<p class="sub">Area basis: ${esc(c.ar.join('; '))}</p>`:''}
+    ${c.cs.length?`<p class="sub">Civic status: ${esc(c.cs.join('; '))}</p>`:''}
+    <h3>Monuments and city plan</h3><div class="mon">${mon.map(([m,n])=>`<span class="${KEYMON.test(m)?'k':''}">${esc(m)}${n>1?` ×${n}`:''}</span>`).join('')||'<span>none recorded</span>'}</div>
+    <p class="sub">Blue: elements of the city plan (grid, colonnaded streets, walls, agora or forum). Bibliography in Hanson: ${esc(c.bib)}</p></div>`;
+}
+const PD=O?Object.fromEntries(O.pd.map(p=>[p.k,[p.a,p.b]])):{};
+
+const setTxt=ks=>ks.length?ks.map(k=>LBL[k]).join(', '):'nothing yet';
+function cmpPanel(L){
+  const p=$('panel'), R=L.cmp;
+  const A=`<b style="color:var(--ca)">A: ${esc(setTxt(S.A))}</b>`, B=`<b style="color:var(--cb)">B: ${esc(setTxt(S.B))}</b>`;
+  if(!S.A.length||!S.B.length){$('lead').innerHTML=`Comparing ${A} with ${B}.`; p.innerHTML=`<h2>Choose two periods</h2><p class="sub">Pick sub-periods (or a whole group) for period A, switch to "Period B" in the bar above the chips, and pick the second period.</p>`+footer(); return;}
+  const cnt=(f)=>({a:R.filter(r=>f(r)&&r.st==='a').length,ab:R.filter(r=>f(r)&&r.st==='ab').length,b:R.filter(r=>f(r)&&r.st==='b').length});
+  const LAY=[['T','Settlements (Titolo)',S.lay.set],['I','IAA survey sites',S.lay.iaa],['L','LCP sites with finds',S.lay.lcp],['H','Roman cities',S.lay.city]].filter(x=>x[2]);
+  const rows=LAY.map(([k,l])=>{const c=cnt(r=>r.o.kind===k); return c.a+c.ab+c.b?`<tr><td>${l}</td><td>${c.a}</td><td>${c.ab}</td><td>${c.b}</td></tr>`:'';}).join('');
+  const set=R.filter(r=>r.o.kind==='T'||r.o.kind==='I');
+  const haA=set.reduce((t,r)=>t+(r.haA>0?r.haA:0),0), haB=set.reduce((t,r)=>t+(r.haB>0?r.haB:0),0);
+  const nA=set.filter(r=>r.st!=='b').length, nB=set.filter(r=>r.st!=='a').length, both=set.filter(r=>r.st==='ab').length;
+  const list=(st,title,c)=>{const xs=set.filter(r=>r.st===st).slice(0,12); return xs.length?`<h3><span class="sw" style="background:${c}"></span>${title}</h3><div class="list">${xs.map(r=>`<button data-sel="${r.o.key}">${esc(r.o.n)}${r.o.an?` <em>(${esc(r.o.an)})</em>`:''}<em>${r.ha>0?haTxt(r.ha):'size not given'} · ${r.o.kind==='T'?'Titolo':'IAA'}</em></button>`).join('')}</div>`:'';};
+  $('lead').innerHTML=`Comparing ${A} with ${B} in <b>${esc(regTxt())}</b>: ${R.filter(r=>r.st==='a').length} sites only in A, ${R.filter(r=>r.st==='ab').length} in both, ${R.filter(r=>r.st==='b').length} only in B.`;
+  p.innerHTML=`<h2>Continuity and change</h2><p class="sub">${A}<br>${B}<br>${S.cbroad?'Broad datings are counted, so sites dated only to e.g. "Iron II" count in every sub-period they cover and can look continuous.':'Sites dated only broadly (or IAA sites dated only from the description) are left out, so that "in both" means dated to both.'} Click a site for its card.</p>
+   <div class="scroll"><table class="cmpt"><thead><tr><th>Layer</th><th><span class="sw" style="background:var(--ca)"></span>only A</th><th><span class="sw" style="background:var(--cab)"></span>both</th><th><span class="sw" style="background:var(--cb)"></span>only B</th></tr></thead><tbody>${rows||'<tr><td colspan="4" class="empty">No sites for this choice.</td></tr>'}</tbody></table></div>
+   ${set.length?`<h3>Settlements in numbers</h3><div class="figs"><div><b>${nA}</b>sites in A</div><div><b>${nB}</b>sites in B</div><div><b>${nA?Math.round(100*both/nA):0}%</b>of A's sites go on into B</div><div><b>${nB?Math.round(100*(nB-both)/nB):0}%</b>of B's sites are new</div></div>
+   <p class="sub">Stated hectares: ${Math.round(haA)} ha in A, ${Math.round(haB)} ha in B (sites with a size only${S.minha?`, ${S.minha} ha or more`:''}).</p>`:''}
+   ${list('a','Largest sites only in A (abandoned or not yet dated in B)','var(--ca)')}${list('ab','Largest sites in both','var(--cab)')}${list('b','Largest sites only in B (new or not dated in A)','var(--cb)')}`+footer();
+}
+function panel(L){
+  if(S.cmp&&!S.sel.length) return cmpPanel(L);
+  const p=$('panel'), {act,tps,hns,ias}=L;
+  if(!S.per.length){$('lead').textContent='Choose one or more sub-periods.'; p.innerHTML='<h2>Choose a sub-period</h2><p class="sub">Pick one or more sub-periods above.</p>'+footer(); return;}
+  const bits=[]; if(S.lay.iaa&&IA.length) bits.push(`${ias.length} IAA survey sites`); if(S.lay.set&&O) bits.push(`${tps.length} Titolo settlements`); if(S.lay.city&&O&&hns.length) bits.push(`${hns.length} Roman cities`); if(S.lay.lcp) bits.push(`${act.length} sites with LCP pottery`);
+  $('lead').innerHTML=`<b>${esc(perTxt())}</b> in <b>${esc(regTxt())}</b>: ${bits.join(', ')||'no layer switched on'}.`;
+  if(!S.sel.length){
+    p.innerHTML=`<h2>${esc(S.region==='all'?'Whole map':S.region)}, ${esc(perTxt())}</h2><p class="sub">Click a site on the map or in a list to see its details.</p>`+iaSummary(ias)+setSummary(tps)+citySummary(hns)+lcpSummary(act)+footer();
+    return;
   }
+  const shapeSites={}; for(const [s] of act){const [,a]=sum(s,'v'); for(const x in a)(shapeSites[x]??=new Set()).add(s.key);}
+  let h=`<h2>${S.sel.length} site${S.sel.length>1?'s':''} selected</h2><p class="sub">${esc(perTxt())}. Click a site again on the map to drop it. <button class="x" data-clear="1">Clear all</button></p>`;
+  if(S.sel.filter(k=>k[0]==='L').length>1) h+=compare(shapeSites,act.length);
+  for(const id of S.sel){const s=byKey[id]; if(!s) continue; h+=s.kind==='L'?cardL(s,shapeSites,act.length):s.kind==='T'?cardT(s):s.kind==='I'?cardI(s):cardH(s);}
   p.innerHTML=h+footer();
 }
 function compare(shapeSites,nsites){
-  const sel=S.sel.map(id=>byId[id]); const cols=sel.map(s=>sum(s,'v')[1]);
+  const sel=S.sel.filter(k=>k[0]==='L').map(id=>byKey[id]); const cols=sel.map(s=>sum(s,'v')[1]);
   const shapes=[...new Set(cols.flatMap(o=>Object.keys(o)))].filter(x=>x!=='?')
     .sort((x,y)=>cols.reduce((t,o)=>t+(o[y]||0),0)-cols.reduce((t,o)=>t+(o[x]||0),0));
   if(!shapes.length) return '';
   const rows=shapes.slice(0,30).map(x=>{const n=cols.filter(o=>o[x]).length;
     return `<tr><td class="name">${esc(x)}${n===1?'<span class="tag">one site</span>':''}</td>${cols.map(o=>`<td class="${o[x]&&n===1?'one':''}">${o[x]||''}</td>`).join('')}<td>${shapeSites[x]?shapeSites[x].size:0}/${nsites}</td></tr>`;}).join('');
-  return `<h3>Shapes compared</h3><div class="scroll"><table><thead><tr><th>Shape</th>${sel.map(s=>`<th>${esc(s.n)}</th>`).join('')}<th>Sites in region</th></tr></thead><tbody>${rows}</tbody></table></div>
+  return `<h3>LCP shapes compared</h3><div class="scroll"><table><thead><tr><th>Shape</th>${sel.map(s=>`<th>${esc(s.n)}</th>`).join('')}<th>Sites in region</th></tr></thead><tbody>${rows}</tbody></table></div>
    <p class="sub">"One site": the shape appears at only one of the selected sites. The last column counts how many sites of the region have it in this period.</p>`;
 }
 function footer(){
-  return `<p class="note">Source: Levantine Ceramics Project (levantineceramics.org), public vessel and thin-section tables; ${esc(D.sources.vessels)}; page built ${esc(D.sources.built)}. The map shows where the LCP has published pottery of the period, not the full settlement pattern: survey and excavation records (IAA) are the next layer. Vessels dated to several sub-periods count in each.${D.noxy.length?` Not on the map (no coordinates): ${esc(D.noxy.join(', '))}.`:''}</p>`;
+  const o=O?`Settlements: ${esc(O.src.titolo)}. Survey coverage is Samaria and Judah only (dashed outlines); a blank area elsewhere means no data, not no sites. Sizes are as published, often one size for every phase of a site (quality C). Roman cities: ${esc(O.src.hanson)}, provinces Syria, Syria Palestina and Arabia. `:'Settlement layers not built: run scripts/import_open_settlements.py. ';
+  const ia=IA.length?`IAA survey sites: ${esc(O.src.iaa||'survey.iaa.org.il')}, fetched ${esc(O.iaf)}; periods, sizes and kinds were read from the site texts by a script and can be wrong. `:'';
+  return `<p class="note">${ia}${o}Pottery: Levantine Ceramics Project (levantineceramics.org), public vessel and thin-section tables; ${esc(D.sources.vessels)}. Page built ${esc(D.sources.built)}. Vessels dated to several sub-periods count in each; a settlement phase counts in every map period it covers by at least half.${D.noxy.length?` LCP sites not on the map (no coordinates): ${esc(D.noxy.join(', '))}.`:''}</p>`;
 }
-$('panel').addEventListener('click',e=>{const b=e.target.closest('[data-sel],[data-clear]'); if(!b) return; if(b.dataset.clear) S.sel=[]; else toggle(+b.dataset.sel); render();});
+$('panel').addEventListener('click',e=>{const b=e.target.closest('[data-sel],[data-clear]'); if(!b) return; if(b.dataset.clear) S.sel=[]; else toggle(b.dataset.sel); render();});
 
 function render(){
-  $('region').value=S.region; chips(); const act=drawSites(); panel(act);
+  $('region').value=S.region; $('minha').value=S.minha;
+  for(const i of document.querySelectorAll('[data-l]')) i.checked=!!S.lay[i.dataset.l];
+  $('iaset').checked=S.iaSet; $('iain').checked=S.iaIn;
+  $('cmpbtn').classList.toggle('on',S.cmp); $('cmpbtn').setAttribute('aria-pressed',S.cmp); $('cmpbtn').textContent=S.cmp?'Comparing: click to stop':'Compare two periods';
+  $('cmpbar').hidden=!S.cmp; for(const b of $('cmpbar').querySelectorAll('.side')) b.classList.toggle('on',b.dataset.side===S.side);
+  for(const i of $('cmpbar').querySelectorAll('[data-c]')) i.checked=!!S.cshow[i.dataset.c]; $('cbroad').checked=S.cbroad;
+  chips(); key(); const L=drawSites(); panel(L);
   H?.snapshot(()=>S);
 }
 const ro=new ResizeObserver(()=>setView()); ro.observe(svg);
-function start(d){ if(d&&d.per) S={...S,...d}; fit(); render(); }
+function start(d){
+  if(d&&d.per){ S={...S,...d,lay:{...S.lay,...(d.lay||{})},cshow:{...S.cshow,...(d.cshow||{})},A:d.A||[],B:d.B||[]}; S.sel=(S.sel||[]).map(x=>typeof x==='number'?'L'+x:x).filter(k=>byKey[k]); if(!byKey[S.region]&&S.region!=='all'&&!regions.includes(S.region)) S.region='all'; }
+  if(!O){S.lay.set=S.lay.city=false;}
+  if(!IA.length) S.lay.iaa=false;
+  fit(); render();
+}
 H?.ready?H.ready(start):start(H?.data);
 }
 </script>
