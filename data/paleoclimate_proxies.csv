@@ -1,0 +1,31 @@
+period,from_bce,to_bce,signal,archive,record,evidence,source,doi,read
+CH,4600,4150,wet,lake level,Dead Sea,"Highest Holocene lake stand (about 372 m below sea level) at about 6.5-6.1 kyr BP, followed by a large drop at about 6.1 kyr BP",Goldsmith et al. 2023,10.1016/j.quascirev.2023.108312,full
+CH,4600,4500,wet,speleothem,Soreq Cave,"Major wet phase at 6550-6450 yr BP",Bar-Matthews & Ayalon 2011,10.1177/0959683610384165,abstract
+CH,4300,4230,dry,speleothem,Soreq Cave,"Dry phase at 6250-6180 yr BP",Bar-Matthews & Ayalon 2011,10.1177/0959683610384165,abstract
+CH,3750,3650,dry,speleothem,Soreq Cave,"Dry phase at 5700-5600 yr BP, at the late Chalcolithic to Early Bronze I transition",Bar-Matthews & Ayalon 2011,10.1177/0959683610384165,abstract
+EB,4150,2050,dry,lake level,Dead Sea,"Middle Holocene (6.1-4 kyr BP): lake most likely low, near 420 m below sea level, possibly somewhat higher at about 4.6 kyr BP; the Dead Sea pollen record of Litt et al. 2012 shows this interval as the wettest, a conflict the authors leave unresolved",Goldsmith et al. 2023,10.1016/j.quascirev.2023.108312,full
+EB,3300,3220,dry,speleothem,Soreq Cave,"Dry phase at 5250-5170 yr BP",Bar-Matthews & Ayalon 2011,10.1177/0959683610384165,abstract
+EB,2850,2750,wet,speleothem,Soreq Cave,"Major wet phase at 4800-4700 yr BP",Bar-Matthews & Ayalon 2011,10.1177/0959683610384165,abstract
+IB,2450,2350,dry,lake level and pollen,Dead Sea (lake level; Ze'elim and Ein Gedi pollen),"First arid phase of a W-shaped 4.2 ka event: lake drop at about 4400 BP and drier pollen signal at about 4400-4300 BP",Kaniewski et al. 2018,10.5194/cp-14-1529-2018,full
+IB,2250,2200,wet,lake level and pollen,Dead Sea (lake level; Ein Gedi pollen),"Short wetter interval within the 4.2 ka event (about 4200-4150 BP)",Kaniewski et al. 2018,10.5194/cp-14-1529-2018,full
+IB,2150,1950,dry,lake level and pollen,Dead Sea; Ze'elim; Soreq Cave,"Second arid phase (about 4100-3900 BP); Soreq rainfall about 30% lower at 4200-4050 BP",Kaniewski et al. 2018,10.5194/cp-14-1529-2018,full
+IB,2500,1950,moderate,pollen,Sea of Galilee; Dead Sea,"Intermediate Bronze Age described as moderate climate conditions",Langgut et al. 2015,10.2458/azu_rc.57.18555,abstract
+MB,1950,1750,dry,pollen,Sea of Galilee; Dead Sea,"Drier conditions from about 2000 BCE and during Middle Bronze I",Langgut et al. 2015,10.2458/azu_rc.57.18555,abstract
+MB,2000,1550,wet,lake level and pollen,Dead Sea western shore,"High lake level and high olive pollen: more rain and more cultivation",Neumann et al. 2010,10.1016/j.jaridenv.2009.04.015,full
+MB,2050,1550,wetter,lake level,Dead Sea,"Lake begins rising from about 4 kyr BP",Goldsmith et al. 2023,10.1016/j.quascirev.2023.108312,full
+LB,1250,1100,dry,pollen,Sea of Galilee; Dead Sea,"Driest event of the Bronze and Iron Ages at about 1250-1100 BCE, at the end of the Late Bronze Age",Langgut et al. 2013,10.1179/033443513X13753505864205,abstract
+LB,1550,1200,dry,lake level and pollen,Dead Sea western shore,"Lake down to about 417 m below sea level, a beach ridge; low olive and oak, high chenopods",Neumann et al. 2010,10.1016/j.jaridenv.2009.04.015,full
+LB,1550,1150,uncertain,lake level,Dead Sea,"The lake passed the sill at about 3.1 kyr BP; an older date of about 3.6 kyr BP that had tied the lake rise to the Late Bronze collapse is rejected",Goldsmith et al. 2023,10.1016/j.quascirev.2023.108312,full
+IA1,1150,980,wet,pollen,Sea of Galilee,"Strong recovery after the Late Bronze dry event: more Mediterranean trees and cultivated olive",Langgut et al. 2013,10.1179/033443513X13753505864205,abstract
+IA1,1100,750,wet,pollen,Sea of Galilee; Dead Sea,"More Mediterranean trees about 1100-750 BCE (most of Iron I and Iron IIA): wetter conditions",Langgut et al. 2015,10.2458/azu_rc.57.18555,abstract
+IA1,1200,332,mixed,lake level and pollen,Dead Sea western shore,"Iron Age: dry episodes (low lake, sand and salt layers, chenopod peaks); late in the period olive and lake level rise",Neumann et al. 2010,10.1016/j.jaridenv.2009.04.015,full
+IA2,1100,750,wet,pollen,Sea of Galilee; Dead Sea,"Wetter conditions continue through Iron IIA",Langgut et al. 2015,10.2458/azu_rc.57.18555,abstract
+IA2,780,586,uncertain,pollen,Sea of Galilee; Dead Sea,"Fewer trees in Iron IIB-IIC: human impact and/or slightly drier conditions",Langgut et al. 2015,10.2458/azu_rc.57.18555,abstract
+IA2,1200,332,mixed,lake level and pollen,Dead Sea western shore,"Dry episodes within the Iron Age, wetter toward its end",Neumann et al. 2010,10.1016/j.jaridenv.2009.04.015,full
+PER,1000,1,wet,lake level,Dead Sea,"Two anchorage sites of the 1st millennium BCE at about 393 m below sea level (a high lake)",Goldsmith et al. 2023,10.1016/j.quascirev.2023.108312,full
+PER,1200,332,mixed,lake level and pollen,Dead Sea western shore,"End of the Iron Age (to 332 BCE): olive and lake level rising",Neumann et al. 2010,10.1016/j.jaridenv.2009.04.015,full
+HEL,332,63,wet,lake level and pollen,Dead Sea western shore,"Lake rises; olive, vine and walnut pollen increase",Neumann et al. 2010,10.1016/j.jaridenv.2009.04.015,full
+HEL,250,-750,wet,lake level,Dead Sea,"Lacustrine sediments at Darga mark high water at about 2.2-1.2 kyr BP",Goldsmith et al. 2023,10.1016/j.quascirev.2023.108312,full
+RO,63,-324,wet,lake level and pollen,Dead Sea western shore,"High lake; olive, vine and date palm pollen peak",Neumann et al. 2010,10.1016/j.jaridenv.2009.04.015,full
+RO,250,-750,wet,lake level,Dead Sea,"High water at about 2.2-1.2 kyr BP",Goldsmith et al. 2023,10.1016/j.quascirev.2023.108312,full
+RO,250,-1050,drying trend,speleothem,Soreq Cave,"Seasonal isotope bands from 2.2 to 0.9 kyr BP point to a long-term drying trend through the Roman and Byzantine periods",Orland et al. 2009,10.1016/j.yqres.2008.08.005,abstract

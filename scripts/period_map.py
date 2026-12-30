@@ -71,6 +71,57 @@ BRONZE = [
 PERIODS = BRONZE  # Chalcolithic to Roman; the name BRONZE is kept for older imports
 
 
+def regions_and_topography():
+    """Region (nearest LCP site, as in settlement_continuity.py), topography read from the
+    survey texts, and the continuity tables, if those scripts have been run."""
+    try:
+        import settlement_continuity as SC
+    except Exception:
+        return None
+    pts = SC.lcp_regions()
+    topo = {}
+    path = os.path.join(C.DATA, "iaa_survey_sites.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for r in json.load(f)["sites"]:
+                t = SC.topo_text(r.get("desc", ""))
+                topo[r["id"]] = [t[0], t[1], int(t[3]), int(t[2])]
+    tpath = os.path.join(C.DATA, "site_topography.csv")  # full-text reading for the settlements: use it where it exists
+    if os.path.exists(tpath):
+        with open(tpath, encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                if r["source"] == "IAA":
+                    topo[r["id"]] = [r["topography_text"], [w for w in r["location_words"].split("; ") if w],
+                                     int(r["tell"]), int(r["acropolis_lower_city"])]
+    cont = []
+    cpath = os.path.join(C.REPORTS, "settlement_continuity.csv")
+    if os.path.exists(cpath):
+        with open(cpath, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                cont.append([r["version"][0], r["region"], r["period"], int(r["total"]),
+                             *(int(r[k]) if r[k] not in ("", None) else None for k in ("continuing", "new", "gone"))])
+    dem = {}
+    dpath = os.path.join(C.DATA, "site_dem.csv")
+    if os.path.exists(dpath):
+        with open(dpath, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                rel = float(r["relief"]) if r["relief"] else None
+                dem[r["id"]] = [r["dem_class"], round(float(r["elev"])), round(float(r["slope"]), 1),
+                                round(rel) if rel is not None else None, 1 if r["hill_and_slopes"] == "True" else 0]
+    clim = {"sum": {}, "rows": []}
+    for name, key in (("paleoclimate_summary.csv", "sum"), ("paleoclimate_proxies.csv", "rows")):
+        path = os.path.join(C.DATA, name)
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                for r in csv.DictReader(f):
+                    if key == "sum":
+                        clim["sum"][r["period"]] = [r["label"], r["summary"]]
+                    else:
+                        clim["rows"].append([r["period"], r["signal"], r["record"], r["evidence"], r["source"], r["doi"], r["read"]])
+    return {"region": lambda lat, lng: SC.nearest_region(pts, lat, lng)[0], "topo": topo, "cont": cont, "dem": dem, "clim": clim,
+            "mps": [[k, l] for k, l, _, _ in SC.MPS]}
+
+
 def open_layers():
     """Settlement layers from scripts/import_open_settlements.py, packed for the page.
     Phase fields are dictionary-coded to keep the page small."""
@@ -87,18 +138,26 @@ def open_layers():
         if v not in idx[f]:
             idx[f][v] = len(lut[f]); lut[f].append(v)
         return idx[f][v]
+    rt = regions_and_topography()
+    reg = rt["region"] if rt else (lambda lat, lng: "")
     tp = []
     for s in d["titolo"]:
         ph = [[code("per", p["per"]), p["a"], p["b"], p["ha"], p["q"], code("ty", p["ty"]),
                code("mo", p["mo"]), code("st", p["st"]), code("src", p["src"]), (p["pg"] or "")[:60]]
               for p in s["ph"]]
-        tp.append([s["id"], s["n"], s["an"], s["alt"], s["y"], s["x"], s["rg"], s["p"], ph])
+        tell = int(any(LUT_MO == "Mound/Tell" for LUT_MO in (p["mo"] for p in s["ph"])))
+        tp.append([s["id"], s["n"], s["an"], s["alt"], s["y"], s["x"], s["rg"], s["p"], ph, reg(s["y"], s["x"]), tell,
+                   (rt["dem"].get(s["id"]) if rt else None)])
     ia = None
     if d.get("iaa"):
+        tt = rt["topo"] if rt else {}
         ia = [[s["id"], s["n"], s["nh"], s["y"], s["x"], s["sh"], s["shn"], s["st"], s["k"], s["ha"], s["hb"],
-               s["in"], s["lg"], s["f"], s["p"], s.get("db", "")] for s in d["iaa"]["sites"]]
+               s["in"], s["lg"], s["f"], s["p"], s.get("db", ""), reg(s["y"], s["x"]), *(tt.get(s["id"]) or ["", [], 0, 0]),
+               rt["dem"].get(s["id"]) if rt else None]
+              for s in d["iaa"]["sites"]]
     return {"tp": tp, "lut": lut, "areas": d["areas"], "hn": d["hanson"], "src": d["sources"], "pd": d["periods"],
-            "ia": ia, "iaf": (d.get("iaa") or {}).get("fetched", "")}
+            "ia": ia, "iaf": (d.get("iaa") or {}).get("fetched", ""),
+            "cont": rt["cont"] if rt else [], "mps": rt["mps"] if rt else [], "clim": rt["clim"] if rt else None}
 
 
 def period_keys(text, table):

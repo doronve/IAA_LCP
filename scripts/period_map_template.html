@@ -46,7 +46,7 @@ select{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius
 #cmpbar .side.on.A{border-color:var(--ca);color:var(--ca)}#cmpbar .side.on.B{border-color:var(--cb);color:var(--cb)}
 #cmpbar .lay{min-height:36px}
 #cmpbtn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.cmpt td,.cmpt th{text-align:right}.cmpt td:first-child,.cmpt th:first-child{text-align:left}
+.cmpt td,.cmpt th{text-align:right;padding:4px 5px;font-size:13px}.cmpt td:first-child,.cmpt th:first-child{text-align:left}
 .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
 </style>
 <header>
@@ -63,6 +63,7 @@ select{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius
   <div id="iaopt"><label>IAA survey sites</label><div class="grp">
     <label class="lay"><input type="checkbox" id="iaset" checked>settlement-like only</label>
     <label class="lay"><input type="checkbox" id="iain">also inside Titolo areas</label></div></div>
+  <div><label for="loc">Location (settlements)</label><select id="loc"><option value="">any location</option><option value="summit">hilltop / summit</option><option value="ridge/spur">ridge or spur</option><option value="slope">slope</option><option value="foot of hill">foot of a hill</option><option value="valley/wadi">valley or wadi</option><option value="plain/plateau">plain or plateau</option><option value="coast/kurkar">coast / kurkar ridge</option><option value="tell">a tell</option><option value="acro">acropolis / upper or lower city</option><optgroup label="From the elevation model"><option value="d:ridge/hilltop">hilltop or ridge</option><option value="d:upper slope">upper slope</option><option value="d:middle slope">middle slope</option><option value="d:flat">flat ground</option><option value="d:lower slope">lower slope</option><option value="d:valley">valley</option><option value="d:hill">spans a hill and its slopes (20 m+)</option></optgroup></select></div>
   <div><label for="minha">Settlement size</label><select id="minha"><option value="0">any size</option><option value="1">1 ha or more</option><option value="5">5 ha or more</option><option value="10">10 ha or more</option><option value="20">20 ha or more</option></select></div>
   <div style="flex:1 1 100%"><div style="display:flex;align-items:center;gap:8px;margin-bottom:4px"><span style="font-size:13px;color:var(--mute)">Sub-periods</span><button id="cmpbtn" class="chip" aria-pressed="false" style="min-height:30px">Compare two periods</button></div>
     <div id="cmpbar" hidden>
@@ -145,7 +146,7 @@ const O=D.open; // open settlement layers (may be null)
 const yr=y=>y<0?`${-y} BC`:`AD ${y}`;
 
 // ---------- state
-let S={region:'all',per:['MB2'],sel:[],lay:{set:true,iaa:true,city:true,lcp:true},minha:0,iaSet:true,iaIn:false,cmp:false,A:[],B:[],side:'A',cshow:{a:true,ab:true,b:true},cbroad:false};
+let S={region:'all',per:['MB2'],sel:[],lay:{set:true,iaa:true,city:true,lcp:true},minha:0,iaSet:true,iaIn:false,cmp:false,A:[],B:[],side:'A',cshow:{a:true,ab:true,b:true},cbroad:false,loc:'',cver:'s'};
 const H=window.claude?.hot;
 
 // ---------- projection
@@ -154,9 +155,9 @@ const px=x=>(x-35)*K*100, py=y=>-(y-LAT0)*100;
 
 // ---------- the three layers, one list of map objects
 const LCP=D.sites.map(s=>({...s,kind:'L',key:'L'+s.id}));
-const TP=O?O.tp.map(([id,n,an,alt,y,x,rg,p,ph])=>({kind:'T',key:id,n,an,alt,y,x,rg,p,ph})):[];
+const TP=O?O.tp.map(([id,n,an,alt,y,x,rg,p,ph,reg,tell,dem])=>({kind:'T',key:id,n,an,alt,y,x,rg,p,ph,reg,tell,dem})):[];
 const HN=O?O.hn.map(c=>({...c,kind:'H',key:c.id})):[];
-const IA=O&&O.ia?O.ia.map(([id,n,nh,y,x,sh,shn,st,k,ha,hb,inT,lg,f,p,db])=>({kind:'I',key:id,n:n||nh||'(no name)',nh,y,x,sh,shn,st,k,ha,hb,inT,lg,f,p,db})):[];
+const IA=O&&O.ia?O.ia.map(([id,n,nh,y,x,sh,shn,st,k,ha,hb,inT,lg,f,p,db,reg,topo,tw,tell,acro,dem])=>({kind:'I',key:id,n:n||nh||'(no name)',nh,y,x,sh,shn,st,k,ha,hb,inT,lg,f,p,db,reg,topo,tw,tell,acro,dem})):[];
 const byKey=Object.fromEntries([...LCP,...TP,...HN,...IA].map(o=>[o.key,o]));
 const LUT=O?O.lut:{};
 
@@ -165,7 +166,7 @@ const regions=[...new Set(LCP.map(s=>s.r).filter(r=>r&&r!=='all'))].sort();
 $('region').innerHTML='<option value="all">Whole map</option>'+regions.map(r=>`<option>${esc(r)}</option>`).join('');
 const BOX={};
 for(const r of regions){const ss=LCP.filter(s=>s.r===r); BOX[r]=[Math.min(...ss.map(s=>s.x))-.05,Math.max(...ss.map(s=>s.x))+.05,Math.min(...ss.map(s=>s.y))-.05,Math.max(...ss.map(s=>s.y))+.05];}
-const inRegion=o=>{if(S.region==='all') return true; if(o.kind==='L') return o.r===S.region; const b=BOX[S.region]; return o.x>=b[0]&&o.x<=b[1]&&o.y>=b[2]&&o.y<=b[3];};
+const inRegion=o=>{if(S.region==='all') return true; if(o.kind==='L') return o.r===S.region; if(o.reg) return o.reg===S.region; const b=BOX[S.region]; return o.x>=b[0]&&o.x<=b[1]&&o.y>=b[2]&&o.y<=b[3];};
 
 // ---------- period chips
 const groups=[...new Set(P.map(p=>p.g))];
@@ -207,6 +208,7 @@ $('cmpbtn').addEventListener('click',()=>{
 $('cmpbar').addEventListener('click',e=>{const b=e.target.closest('[data-side]'); if(b){S.side=b.dataset.side; render();}});
 $('cmpbar').addEventListener('change',e=>{const c=e.target.dataset.c; if(c){S.cshow={...S.cshow,[c]:e.target.checked}; render();} else if(e.target.id==='cbroad'){S.cbroad=e.target.checked; render();}});
 $('minha').addEventListener('change',e=>{S.minha=+e.target.value; render();});
+$('loc').addEventListener('change',e=>{S.loc=e.target.value; render();});
 $('layers').addEventListener('change',e=>{const l=e.target.dataset.l; if(l){S.lay={...S.lay,[l]:e.target.checked}; render();}});
 $('iaset').addEventListener('change',e=>{S.iaSet=e.target.checked; render();});
 $('iain').addEventListener('change',e=>{S.iaIn=e.target.checked; render();});
@@ -224,6 +226,8 @@ function tpNow(s){ // settlement in chosen periods: {ha, broad, fort} or null
   for(const k of S.per){const e=s.p[k]; if(!e) continue; hit=true; ha=Math.max(ha,e[0]); broad=broad&&!!e[1]; fort=fort||!!e[2];}
   return hit?{ha,broad,fort}:null;
 }
+const locOK=o=>!S.loc||(S.loc.startsWith('d:')?(!!o.dem&&(S.loc==='d:hill'?!!o.dem[4]:o.dem[0]===S.loc.slice(2))):S.loc==='tell'?!!o.tell:S.loc==='acro'?!!o.acro:o.kind==='I'&&o.topo===S.loc);
+const demTxt=o=>o.dem?`<p><b>Elevation model:</b> ${esc(o.dem[0])} · ${o.dem[1]} m above sea level · slope ${o.dem[2]}°${o.dem[3]!=null?` · ${o.dem[3]} m of relief within the site's area${o.dem[4]?' (<b>spans a hill and its slopes</b>)':''}`:''}</p>`:'';
 const tpShow=v=>v&&(S.minha===0||v.ha>=S.minha);
 const iaShow=s=>(!S.iaSet||s.k==='settlement')&&(S.iaIn||!s.inT);
 const hnNow=c=>S.per.some(k=>c.p.includes(k));
@@ -305,8 +309,8 @@ function drawCompare(){
   const take=(o,sizeFilter)=>{ if(!inRegion(o)) return; const a=inSet(o,S.A), b=inSet(o,S.B); if(!a&&!b) return;
     const st=a&&b?'ab':a?'a':'b'; if(!S.cshow[st]) return; const ha=Math.max(a?a.ha:-1,b?b.ha:-1);
     if(sizeFilter&&S.minha&&!(ha>=S.minha)) return; out.push({o,st,ha,haA:a?a.ha:-1,haB:b?b.ha:-1}); };
-  if(S.lay.set) for(const o of TP) take(o,true);
-  if(S.lay.iaa) for(const o of IA) if(iaShow(o)) take(o,true);
+  if(S.lay.set) for(const o of TP) if(locOK(o)) take(o,true);
+  if(S.lay.iaa) for(const o of IA) if(iaShow(o)&&locOK(o)) take(o,true);
   if(S.lay.lcp) for(const o of LCP) take(o,false);
   if(S.lay.city) for(const o of HN) take(o,false);
   out.sort((x,y)=>y.ha-x.ha);
@@ -330,13 +334,13 @@ function drawSites(){
     else if(!S.lay.set) gDots.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':2.2,fill:'var(--mute)',opacity:here?0.55:0.2,'data-id':s.key}));
   }
   if(S.lay.set){
-    for(const s of TP){const v=tpNow(s); if(tpShow(v)&&inRegion(s)) tps.push([s,v]);}
+    for(const s of TP){const v=tpNow(s); if(tpShow(v)&&inRegion(s)&&locOK(s)) tps.push([s,v]);}
     tps.sort((a,b)=>b[1].ha-a[1].ha);
     for(const [s,v] of tps){const sel=S.sel.includes(s.key);
       gTp.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':rHa(v.ha),fill:v.broad?'none':'var(--set)','fill-opacity':0.6,stroke:sel?'var(--acc)':(v.broad?'var(--set)':'var(--bg)'),'data-sw':sel?3:(v.broad?1.4:0.7),'data-id':s.key,style:'cursor:pointer'}));}
   }
   if(S.lay.iaa){
-    for(const s of IA){const v=tpNow(s); if(tpShow(v)&&iaShow(s)&&inRegion(s)) ias.push([s,v]);}
+    for(const s of IA){const v=tpNow(s); if(tpShow(v)&&iaShow(s)&&inRegion(s)&&locOK(s)) ias.push([s,v]);}
     ias.sort((a,b)=>b[1].ha-a[1].ha);
     for(const [s,v] of ias){const sel=S.sel.includes(s.key);
       gIa.append(el('circle',{cx:px(s.x),cy:py(s.y),'data-r':v.ha>0?rHa(v.ha):2.6,fill:v.broad?'none':'var(--iaa)','fill-opacity':0.65,stroke:sel?'var(--acc)':(v.broad?'var(--iaa)':'var(--bg)'),'data-sw':sel?3:(v.broad?1.3:0.6),'data-id':s.key,style:'cursor:pointer'}));}
@@ -394,6 +398,27 @@ function setSummary(tps){
    <h3>Largest settlements</h3><div class="list">${big.map(([s,v])=>`<button data-sel="${s.key}">${esc(s.n)}${s.an?` <em>(${esc(s.an)})</em>`:''}<em>${haTxt(v.ha)}${v.broad?' · broad date':''}</em></button>`).join('')}</div>`
    :'<p class="empty">No settlements of these periods here. The survey data covers only Samaria and Judah (dashed outlines on the map).</p>'}`;
 }
+const LOCN={'summit':'hilltop / summit','ridge/spur':'ridge or spur','slope':'slope','foot of hill':'foot of a hill','valley/wadi':'valley or wadi','plain/plateau':'plain or plateau','coast/kurkar':'coast / kurkar ridge'};
+function climList(){
+  const C=O&&O.clim; if(!C||!C.rows.length) return '';
+  const name=Object.fromEntries(O.mps);
+  const by=O.mps.map(([k])=>[k,C.rows.filter(r=>r[0]===k)]).filter(x=>x[1].length);
+  return `<details><summary><h3 style="display:inline">Climate evidence by period</h3></summary>
+   <p class="sub">Proxy records for the southern Levant as a whole (Dead Sea lake levels, pollen, Soreq Cave). Dates BCE converted from years before 1950. "abstract" = only the paper's abstract was read; check it in the paper.</p>
+   ${by.map(([k,rs])=>`<p style="margin:10px 0 2px"><b>${esc(name[k])}</b>${C.sum[k]?` · <span style="color:var(--mute)">${esc(C.sum[k][1])}</span>`:''}</p><ul style="margin:0 0 6px 18px;padding:0;font-size:14px">${rs.map(([,sig,rec,ev,src,doi,rd])=>`<li><b>${esc(sig)}</b> (${esc(rec)}): ${esc(ev)} <a href="https://doi.org/${esc(doi)}" target="_blank" rel="noopener">${esc(src)}</a>${rd==='abstract'?' <span class="sub">(abstract)</span>':''}</li>`).join('')}</ul>`).join('')}</details>`;
+}
+function contTable(){
+  if(!O||!O.cont||!O.cont.length) return '';
+  const reg=S.region==='all'?'ALL REGIONS':S.region;
+  const rows=O.cont.filter(r=>r[0]===S.cver&&r[1]===reg); if(!rows.length) return '';
+  const name=Object.fromEntries(O.mps), mx=Math.max(...rows.map(r=>r[3]),1);
+  const CL=(O.clim&&O.clim.sum)||{}, ccol=v=>{const w=/wet|recovery/.test(v),d=/dry|drier|drying/.test(v); return w&&!d?'var(--cb)':d&&!w?'var(--ca)':'var(--mute)';};
+  const tr=rows.map(([,,m,t,c,n,g])=>`<tr><td>${esc(name[m])}</td><td><div style="display:flex;align-items:center;gap:6px;justify-content:flex-end"><span class="bar" style="width:${Math.round(28*t/mx)}px;background:var(--ink);opacity:.35"></span><b>${t}</b></div></td><td>${c??''}</td><td>${n??''}</td><td>${g??''}</td>${Object.keys(CL).length?`<td style="text-align:left;color:${CL[m]?ccol(CL[m][0]):'inherit'}" title="${esc(CL[m]?CL[m][1]:'')}">${esc(CL[m]?CL[m][0]:'')}</td>`:''}</tr>`).join('');
+  return `<details open><summary><h3 style="display:inline">Settlement continuity, ${esc(S.region==='all'?'all regions':S.region)}</h3></summary>
+   <p class="sub"><label class="lay" style="min-height:32px;display:inline-flex"><input type="checkbox" id="cver" ${S.cver==='l'?'checked':''}>count broad datings</label> Settlements from Titolo & Palmisano and the IAA survey (settlement-like, outside the Titolo areas), by main period. Continuing / new / gone compare with the period before.</p>
+   <div class="scroll"><table class="cmpt"><thead><tr><th>Period</th><th>Total</th><th title="continuing from the period before"><span class="sw" style="background:var(--cab)"></span>cont.</th><th><span class="sw" style="background:var(--cb)"></span>new</th><th><span class="sw" style="background:var(--ca)"></span>gone</th>${Object.keys(CL).length?'<th style="text-align:left;min-width:7em" title="Proxy evidence for the southern Levant as a whole">climate*</th>':''}</tr></thead><tbody>${tr}</tbody></table></div>
+   <p class="sub">Absence from survey data does not prove a site was empty. Full table for every region: reports/settlement_continuity.xlsx. * Climate: proxy evidence for the whole southern Levant (blue wetter, red drier, grey mixed); hover a label for its summary, sources below.</p></details>${climList()}`;
+}
 function iaSummary(ias){
   if(!S.lay.iaa||!IA.length) return '';
   const sized=ias.filter(([,v])=>v.ha>0).sort((a,b)=>b[1].ha-a[1].ha).slice(0,12);
@@ -437,8 +462,8 @@ function cardT(s){
     const on=S.per.some(k=>{const d=PD[k]; if(!d) return false; const ov=Math.min(b,d[1])-Math.max(a,d[0]); return ov>0&&ov>=0.5*(d[1]-d[0]);});
     return `<tr class="${on?'on':''}"><td>${esc(LUT.per[pi])}</td><td class="nw">${yr(a)} – ${yr(b)}</td><td>${ha==null?'':haTxt(ha)}${q?` <small title="size quality">${esc(q)}</small>`:''}</td><td>${esc(LUT.ty[ti])}</td><td>${esc(LUT.mo[mi])}</td><td>${esc(LUT.st[si])}</td><td>${esc(LUT.src[ri])}${pg?`, ${/^https?:/.test(pg)?`<a href="${esc(pg)}" target="_blank" rel="noopener">link</a>`:'p. '+esc(pg)}`:''}</td></tr>`;}).join('');
   return `<div class="card"><h3>${esc(s.n)} <span class="tag s">survey</span> <button class="x" data-sel="${s.key}">drop</button></h3>
-    <p class="sub">${s.an?`Ancient name: <b>${esc(s.an)}</b> · `:''}${s.alt?`also ${esc(s.alt)} · `:''}${esc(s.rg)} · ${s.y.toFixed(4)}, ${s.x.toFixed(4)}</p>
-    <div class="scroll"><table><thead><tr><th>Phase</th><th>Dates</th><th>Size</th><th>Type</th><th>Morphology</th><th>Status</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="sub">${s.an?`Ancient name: <b>${esc(s.an)}</b> · `:''}${s.alt?`also ${esc(s.alt)} · `:''}${esc(s.rg)}${s.reg?` (${esc(s.reg)})`:''} · ${s.y.toFixed(4)}, ${s.x.toFixed(4)}</p>
+    ${demTxt(s)}<div class="scroll"><table><thead><tr><th>Phase</th><th>Dates</th><th>Size</th><th>Type</th><th>Morphology</th><th>Status</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="sub">Shaded: phases in the chosen periods. Size quality: A careful per-phase estimate, B rough, C one size for all phases, D the dataset authors' guess.</p></div>`;
 }
 function cardI(s){
@@ -446,7 +471,8 @@ function cardI(s){
   return `<div class="card"><h3>${esc(s.n)} <span class="tag" style="background:var(--iaa)">IAA survey</span> <button class="x" data-sel="${s.key}">drop</button></h3>
     <p class="sub">${s.nh?`<span dir="rtl">${esc(s.nh)}</span> · `:''}Survey map ${esc(s.sh)} (${esc(s.shn)}), site ${esc(s.st)} · ${esc(s.k||'kind not clear')} · ${s.y.toFixed(4)}, ${s.x.toFixed(4)}</p>
     <div class="figs"><div><b>${s.ha??'–'}</b>hectares</div><div><b>${ks.length}</b>periods read</div></div>
-    ${s.ha?`<p class="sub">Size basis: ${esc(s.hb)}.</p>`:''}
+    <p><b>Location:</b> ${s.topo?esc(LOCN[s.topo]||s.topo):'not stated in the text'}${s.tw&&s.tw.length>1?` <span class="sub">(the text also mentions: ${esc(s.tw.filter(w=>w!==s.topo).map(w=>LOCN[w]||w).join(', '))})</span>`:''}${s.tell?' · a tell':''}${s.acro?' · <b>acropolis / upper or lower city mentioned</b>':''}</p>
+    ${s.ha?`<p class="sub">Size basis: ${esc(s.hb)}.</p>`:''}${demTxt(s)}
     <h3>Periods read from the ${s.db==='description'?'description':'finds line'}</h3><p>${ks.map(k=>esc(LBL[k])+(s.p[k][1]?'<sup title="dated only broadly in the text">≈</sup>':'')).join(', ')}</p>${s.db==='description'?'<p class="sub">≈ No finds line names a period, so these were read from the description, which also tells the history of research and later events: less certain.</p>':ks.some(k=>s.p[k][1])?'<p class="sub">≈ the text dates it only broadly (e.g. "Iron II"), so it counts in each of these sub-periods.</p>':''}
     ${s.f?`<h3>Finds (as written)</h3><p${s.lg==='he'?' dir="rtl"':''}>${esc(s.f)}</p>`:''}
     <p class="sub">Read automatically from the ${s.lg==='he'?'Hebrew':'English'} site text of the Archaeological Survey of Israel. Open the map sheet at survey.iaa.org.il for the full description and bibliography.</p></div>`;
@@ -490,7 +516,7 @@ function panel(L){
   const bits=[]; if(S.lay.iaa&&IA.length) bits.push(`${ias.length} IAA survey sites`); if(S.lay.set&&O) bits.push(`${tps.length} Titolo settlements`); if(S.lay.city&&O&&hns.length) bits.push(`${hns.length} Roman cities`); if(S.lay.lcp) bits.push(`${act.length} sites with LCP pottery`);
   $('lead').innerHTML=`<b>${esc(perTxt())}</b> in <b>${esc(regTxt())}</b>: ${bits.join(', ')||'no layer switched on'}.`;
   if(!S.sel.length){
-    p.innerHTML=`<h2>${esc(S.region==='all'?'Whole map':S.region)}, ${esc(perTxt())}</h2><p class="sub">Click a site on the map or in a list to see its details.</p>`+iaSummary(ias)+setSummary(tps)+citySummary(hns)+lcpSummary(act)+footer();
+    p.innerHTML=`<h2>${esc(S.region==='all'?'Whole map':S.region)}, ${esc(perTxt())}</h2><p class="sub">Click a site on the map or in a list to see its details.</p>`+contTable()+iaSummary(ias)+setSummary(tps)+citySummary(hns)+lcpSummary(act)+footer();
     return;
   }
   const shapeSites={}; for(const [s] of act){const [,a]=sum(s,'v'); for(const x in a)(shapeSites[x]??=new Set()).add(s.key);}
@@ -514,10 +540,11 @@ function footer(){
   const ia=IA.length?`IAA survey sites: ${esc(O.src.iaa||'survey.iaa.org.il')}, fetched ${esc(O.iaf)}; periods, sizes and kinds were read from the site texts by a script and can be wrong. `:'';
   return `<p class="note">${ia}${o}Pottery: Levantine Ceramics Project (levantineceramics.org), public vessel and thin-section tables; ${esc(D.sources.vessels)}. Page built ${esc(D.sources.built)}. Vessels dated to several sub-periods count in each; a settlement phase counts in every map period it covers by at least half.${D.noxy.length?` LCP sites not on the map (no coordinates): ${esc(D.noxy.join(', '))}.`:''}</p>`;
 }
+$('panel').addEventListener('change',e=>{if(e.target.id==='cver'){S.cver=e.target.checked?'l':'s'; render();}});
 $('panel').addEventListener('click',e=>{const b=e.target.closest('[data-sel],[data-clear]'); if(!b) return; if(b.dataset.clear) S.sel=[]; else toggle(b.dataset.sel); render();});
 
 function render(){
-  $('region').value=S.region; $('minha').value=S.minha;
+  $('region').value=S.region; $('minha').value=S.minha; $('loc').value=S.loc;
   for(const i of document.querySelectorAll('[data-l]')) i.checked=!!S.lay[i.dataset.l];
   $('iaset').checked=S.iaSet; $('iain').checked=S.iaIn;
   $('cmpbtn').classList.toggle('on',S.cmp); $('cmpbtn').setAttribute('aria-pressed',S.cmp); $('cmpbtn').textContent=S.cmp?'Comparing: click to stop':'Compare two periods';
